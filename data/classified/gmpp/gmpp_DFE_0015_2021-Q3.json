@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DFE_0015_2021-Q3",
+ "input_sha": "d1b935282f3f6a35",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The project's end-date at 25/26-Q4 has changed to 30/09/2029 reflecting the timelines of the small number of remaining multifaceted projects.",
+  "dca_commentary@2026-03-31": "The delivery confidence is Amber and is moving towards Green. With the majority of projects completed or in contract, the risk of procurement pressures across the programme due to inflationary and market pressures has been reduced. This change in delivery confidence is driven by sustained progress in progressing projects into contract and to completion. Active engagement with FE colleges and key stakeholders remains critical to managing any affordability challenges in the projects that are not yet in contract. Looking ahead, progressing the small number of remaining projects into contract is the key priority. These tend to be the most multifaceted projects. Delivery confidence will become green when these schemes proceed into contract mitigating the risk of cost escalation."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

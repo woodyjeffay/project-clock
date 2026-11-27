@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DECC_0005_1112-Q1",
+ "input_sha": "5d8657a0f110e59c",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the project's end-date remains in the range 2050-2060. This is primarily due to the following factors‚  the programme has continued to progress the site evaluation and community willingness activities during 25/26. The programme continues to prioritise activities in line with the available SR settlement funding.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 the NISTA Delivery confidence assessment (DCA) rating at 25/26 remained at 'Red'.  This is primarily due to the following factors, withdrawal of one of the remaining three community partnerships reducing the portfolio diversity, outcome of the full spending review settlement resulting in reduced programme scope delivery over the next few years and deferral of critical path activities in the move to the next phase.  An action plan is in place to address the next steps as identified."
+ },
+ "result": {
+  "blocker": "funding_spending_review",
+  "quote": "outcome of the full spending review settlement resulting in reduced programme scope delivery over the next few years and deferral of critical path activities in the move to the next phase",
+  "field": "dca_commentary@2026-03-31",
+  "confidence": "medium",
+  "rationale": "Spending review settlement deferred critical-path work; a community partnership withdrawal is also cited.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

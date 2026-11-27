@@ -1,0 +1,17 @@
+{
+ "id": "gmpp:HO_0330_2324-Q4",
+ "input_sha": "8c99d29d4040bad5",
+ "inputs": {
+  "dca_commentary@2026-03-31": "Delivery Confidence: Amber. Campsfield IRC Phase 1 - successfully accepted its first detained individual on 03/12/2025, with Optimal Occupancy achieved on 20/03/26, providing 160 beds in total. Haslar IRC Phase 1 - remains on track to complete construction in late 2026, with first detained individuals being accepted in 2027. Phase 2 - Main contractor contract award has been executed 21/04/2026 (for technical design initially), with RIBA 3 & 4 design activity commencing in 05/2026. Outline Crown Development application for Campsfield Phase 2 was submitted 13/03/26, alongside the Statement of National Importance. The Haslar Crown Development Application Notification of Intent and Ministerial ITN is on track for submission in 05/2026. IRCEP Programme - Following a NISTA Gateway 0 review in February 2025, IRCEP achieved an Amber rating. Since then 100% of NISTA's Gateway 0 recommendations have been formally discharged."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

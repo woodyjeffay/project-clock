@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:MOJ_0053_2021-Q4",
+ "input_sha": "7961d7c5dbebc5b0",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4 the programme’s end date changed from 10/07/28 to 01/11/30. This is primarily due to scope increases within the project resulting in more time required to achieve overall programme completion.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25-Q4, the NISTA Delivery Confidence Assessment remains at Amber. This is primarily due to inflation and increasing cost maturity resulting in increasing cost estimates and other market risks."
+ },
+ "result": {
+  "blocker": "delivery_contractor",
+  "quote": "This is primarily due to scope increases within the project resulting in more time required to achieve overall programme completion.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "low",
+  "rationale": "Scope increase; the fixed list has no scope-change category.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

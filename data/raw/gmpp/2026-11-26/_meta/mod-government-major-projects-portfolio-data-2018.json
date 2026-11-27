@@ -1,0 +1,318 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/government/publications/mod-government-major-projects-portfolio-data-2018",
+  "content_id": "40802f89-ee5e-4fcc-8ac5-12ecca95d758",
+  "description": "Ministry of Defence September 2017 Government Major Projects Portfolio data that supports the 2018 Infrastructure and Projects Authority (IPA) annual report.",
+  "details": {
+    "attachments": [
+      {
+        "accessible": true,
+        "alternative_format_contact_email": "ddc-modinternet@mod.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "5b32513de5274a55cdf21b4f",
+            "filename": "MOD_Government_Major_Projects_Portfolio_data__September_2017__XLS_.xlsx"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "file_size": 34640,
+        "filename": "MOD_Government_Major_Projects_Portfolio_data__September_2017__XLS_.xlsx",
+        "hoc_paper_number": "",
+        "id": "2795405",
+        "isbn": "",
+        "title": "MOD Government Major Project Portfolio data, September 2017 (XLS)",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/5b32513de5274a55cdf21b4f/MOD_Government_Major_Projects_Portfolio_data__September_2017__XLS_.xlsx"
+      },
+      {
+        "accessible": true,
+        "alternative_format_contact_email": "ddc-modinternet@mod.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "5b325119e5274a55d4c296b5",
+            "filename": "MOD_Government_Major_Projects_Portfolio_data__September_2017__ODS_.ods"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+        "file_size": 32453,
+        "filename": "MOD_Government_Major_Projects_Portfolio_data__September_2017__ODS_.ods",
+        "hoc_paper_number": "",
+        "id": "2795406",
+        "isbn": "",
+        "title": "MOD Government Major Project Portfolio data, September 2017 (ODS)",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/5b325119e5274a55d4c296b5/MOD_Government_Major_Projects_Portfolio_data__September_2017__ODS_.ods"
+      },
+      {
+        "accessible": true,
+        "alternative_format_contact_email": "ddc-modinternet@mod.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "5b32514ded915d58784caa76",
+            "filename": "MOD_Government_Major_Projects_Portfolio_data__September_2017__CSV_.csv"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "text/csv",
+        "file_size": 57780,
+        "filename": "MOD_Government_Major_Projects_Portfolio_data__September_2017__CSV_.csv",
+        "hoc_paper_number": "",
+        "id": "2795407",
+        "isbn": "",
+        "title": "MOD Government Major Project Portfolio data, September 2017 (CSV)",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/5b32514ded915d58784caa76/MOD_Government_Major_Projects_Portfolio_data__September_2017__CSV_.csv"
+      }
+    ],
+    "body": "<div class=\"govspeak\"><p>Each government department has published detailed information about projects on the Government Major Projects Portfolio (GMPP). This includes a Delivery Confidence Assessment rating, financial information (whole life cost, annual budget and forecast spend), project schedule and project narrative.</p>\n\n<p>The data reflects the status of the GMPP as at 30 September 2017 and is published in support of the <a href=\"https://www.gov.uk/government/publications/infrastructure-and-projects-authority-annual-report-2018\">2018 Infrastructure and Projects Authority (IPA) annual report</a>.</p>\n</div>",
+    "change_history": [
+      {
+        "note": "First published.",
+        "public_timestamp": "2018-07-04T08:30:00Z"
+      }
+    ],
+    "document_type_label": "Transparency data",
+    "documents": [
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5b32513de5274a55cdf21b4f/MOD_Government_Major_Projects_Portfolio_data__September_2017__XLS_.xlsx\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5b32513de5274a55cdf21b4f/MOD_Government_Major_Projects_Portfolio_data__September_2017__XLS_.xlsx\">MOD Government Major Project Portfolio data, September 2017 (XLS)</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\">MS Excel Spreadsheet</span>, <span class=\"gem-c-attachment__attribute\">33.8 KB</span></p>\n\n\n\n\n</div></section>",
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5b325119e5274a55d4c296b5/MOD_Government_Major_Projects_Portfolio_data__September_2017__ODS_.ods\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5b325119e5274a55d4c296b5/MOD_Government_Major_Projects_Portfolio_data__September_2017__ODS_.ods\">MOD Government Major Project Portfolio data, September 2017 (ODS)</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\"><abbr title=\"OpenDocument Spreadsheet\" class=\"gem-c-attachment__abbr\">ODS</abbr></span>, <span class=\"gem-c-attachment__attribute\">31.7 KB</span></p>\n\n\n\n        <p class=\"gem-c-attachment__metadata\">\n          This file is in an <a href='https://www.gov.uk/guidance/using-open-document-formats-odf-in-your-organisation' target=_self class='govuk-link'>OpenDocument</a> format\n</p>\n</div></section>",
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5b32514ded915d58784caa76/MOD_Government_Major_Projects_Portfolio_data__September_2017__CSV_.csv\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5b32514ded915d58784caa76/MOD_Government_Major_Projects_Portfolio_data__September_2017__CSV_.csv\">MOD Government Major Project Portfolio data, September 2017 (CSV)</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\"><abbr title=\"Comma-separated Values\" class=\"gem-c-attachment__abbr\">CSV</abbr></span>, <span class=\"gem-c-attachment__attribute\">56.4 KB</span></p>\n\n      <p class=\"gem-c-attachment__metadata\"><a class=\"govuk-link\" aria-label=\"View MOD Government Major Project Portfolio data, September 2017 (CSV) online\" href=\"/csv-preview/5b32514ded915d58784caa76/MOD_Government_Major_Projects_Portfolio_data__September_2017__CSV_.csv\">View online</a></p>\n\n\n\n</div></section>"
+    ],
+    "emphasised_organisations": [
+      "d994e55c-48c9-4795-b872-58d8ec98af12"
+    ],
+    "featured_attachments": [
+      "2795405",
+      "2795406",
+      "2795407"
+    ],
+    "first_public_at": "2018-07-04T09:30:00.000+01:00",
+    "political": false,
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "transparency",
+  "first_published_at": "2018-07-04T09:30:00+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/government/publications/mod-government-major-projects-portfolio-data-2018",
+        "api_url": "https://www.gov.uk/api/content/government/publications/mod-government-major-projects-portfolio-data-2018",
+        "base_path": "/government/publications/mod-government-major-projects-portfolio-data-2018",
+        "content_id": "40802f89-ee5e-4fcc-8ac5-12ecca95d758",
+        "document_type": "transparency",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2018-07-04T08:30:00Z",
+        "schema_name": "publication",
+        "title": "MOD Government Major Projects Portfolio data, 2018",
+        "web_url": "https://www.gov.uk/government/publications/mod-government-major-projects-portfolio-data-2018",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/major-projects-data",
+        "api_url": "https://www.gov.uk/api/content/government/collections/major-projects-data",
+        "base_path": "/government/collections/major-projects-data",
+        "content_id": "5eb849f0-7631-11e4-a3cb-005056011aef",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/government/publications/mod-government-major-projects-portfolio-data-2018",
+              "api_url": "https://www.gov.uk/api/content/government/publications/mod-government-major-projects-portfolio-data-2018",
+              "base_path": "/government/publications/mod-government-major-projects-portfolio-data-2018",
+              "content_id": "40802f89-ee5e-4fcc-8ac5-12ecca95d758",
+              "document_type": "transparency",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2018-07-04T08:30:00Z",
+              "schema_name": "publication",
+              "title": "MOD Government Major Projects Portfolio data, 2018",
+              "web_url": "https://www.gov.uk/government/publications/mod-government-major-projects-portfolio-data-2018",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-07-13T07:30:03Z",
+        "schema_name": "document_collection",
+        "title": "Major projects data",
+        "web_url": "https://www.gov.uk/government/collections/major-projects-data",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2016-to-2019-may-conservative-government",
+        "api_url": "https://www.gov.uk/api/content/government/2016-to-2019-may-conservative-government",
+        "base_path": "/government/2016-to-2019-may-conservative-government",
+        "content_id": "2255f51d-aff3-4854-8f66-8e4021d29f08",
+        "details": {
+          "current": false,
+          "ended_on": "2016-07-24T00:00:00+00:00",
+          "started_on": "2016-07-13T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2016 to 2019 May Conservative government",
+        "web_url": "https://www.gov.uk/government/2016-to-2019-may-conservative-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D17",
+        "api_path": "/api/content/government/organisations/ministry-of-defence",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/ministry-of-defence",
+        "base_path": "/government/organisations/ministry-of-defence",
+        "content_id": "d994e55c-48c9-4795-b872-58d8ec98af12",
+        "details": {
+          "acronym": "MOD",
+          "brand": "ministry-of-defence",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/63495d46d3bf7f618eda94d2/s960_ministry-of-defence-building.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg"
+          },
+          "logo": {
+            "crest": "mod",
+            "formatted_title": "Ministry<br/>of Defence"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Ministry of Defence",
+        "web_url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+        "withdrawn": false
+      },
+      {
+        "analytics_identifier": "OT1166",
+        "api_path": "/api/content/government/organisations/infrastructure-and-projects-authority",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/infrastructure-and-projects-authority",
+        "base_path": "/government/organisations/infrastructure-and-projects-authority",
+        "content_id": "28fbe4cf-7848-4e77-9ed2-e71935fb5bf1",
+        "details": {
+          "acronym": "IPA",
+          "brand": "cabinet-office",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5a37daf4e5274a79051c9210/s960_1HGR_3821_960x640.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5a37daf4e5274a7908e3528a/s300_1HGR_3821_960x640.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Infrastructure <br/>and Projects  <br/>Authority"
+          },
+          "organisation_govuk_status": {
+            "status": "replaced",
+            "updated_at": "2025-04-01T00:00:00.000+01:00",
+            "url": ""
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Infrastructure and Projects Authority",
+        "web_url": "https://www.gov.uk/government/organisations/infrastructure-and-projects-authority",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D17",
+        "api_path": "/api/content/government/organisations/ministry-of-defence",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/ministry-of-defence",
+        "base_path": "/government/organisations/ministry-of-defence",
+        "content_id": "d994e55c-48c9-4795-b872-58d8ec98af12",
+        "details": {
+          "acronym": "MOD",
+          "brand": "ministry-of-defence",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/63495d46d3bf7f618eda94d2/s960_ministry-of-defence-building.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg"
+          },
+          "logo": {
+            "crest": "mod",
+            "formatted_title": "Ministry<br/>of Defence"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Ministry of Defence",
+        "web_url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D17",
+        "api_path": "/api/content/government/organisations/ministry-of-defence",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/ministry-of-defence",
+        "base_path": "/government/organisations/ministry-of-defence",
+        "content_id": "d994e55c-48c9-4795-b872-58d8ec98af12",
+        "details": {
+          "acronym": "MOD",
+          "brand": "ministry-of-defence",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/63495d46d3bf7f618eda94d2/s960_ministry-of-defence-building.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg"
+          },
+          "logo": {
+            "crest": "mod",
+            "formatted_title": "Ministry<br/>of Defence"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Ministry of Defence",
+        "web_url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2018-07-04T09:30:00+01:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1763996290.565-10.13.22.247-2506",
+  "publishing_scheduled_at": "2018-07-04T12:30:00+01:00",
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": 9,
+  "schema_name": "publication",
+  "title": "MOD Government Major Projects Portfolio data, 2018",
+  "updated_at": "2026-11-09T09:47:08+00:00",
+  "withdrawn_notice": {}
+}

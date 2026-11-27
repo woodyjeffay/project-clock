@@ -1,0 +1,72 @@
+{
+ "https://api.nationalgrideso.com/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-05-12-2023.csv@20231208074434": {
+  "filename": "tec-register-05-12-2023.csv",
+  "sha256": "595e842feee25923a693aa2221810979859a82bfa423485f29756af0bd4ff918",
+  "verdict": "duplicate"
+ },
+ "https://api.nationalgrideso.com/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-17-09-2021.csv@20230619145527": {
+  "filename": "tec-register-16-06-2023.csv",
+  "sha256": "98a604da1e6df0f0f883b0e9a20e5fbb971c11d67d0d125050d5e15c93d6754c",
+  "verdict": "duplicate"
+ },
+ "https://api.nationalgrideso.com/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-19-01-2021.csv@20230214141429": {
+  "filename": "tec-register-14-02-2023.csv",
+  "sha256": "80482aa39dfa512b4c318718f1ac85bc0bef03b162331b97301024c01f17b07f",
+  "verdict": "duplicate"
+ },
+ "https://api.nationalgrideso.com/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-31-05-2024.csv@20240601174100": {
+  "filename": "tec-register-31-05-2024.csv",
+  "sha256": "3fc4851ca611557a604094d537a8b51000393bdbd72492806b69d949a65ce83d",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-05-october-2026.csv@20261007010853": {
+  "filename": "tec-register-05-october-2026.csv",
+  "sha256": "9f1a922c8f2406f0b1e66f4db0f127b3cfc53ce52d4801af13267ee1d736c421",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-08-september-2026.csv@20260911003148": {
+  "filename": "tec-register-08-september-2026.csv",
+  "sha256": "2cff7b2cdd4c9d80fd31cd0687a58e4450e953edf8bf3f70beab5a40aa938cfa",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-17-april-2026.csv@20260420160455": {
+  "filename": "tec-register-17-april-2026.csv",
+  "sha256": "60b227bccda6a42fa8421f84545e2a67aa7eb5b4378fec89527140ee44b29714",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-20-december-2024.csv@20241225010702": {
+  "filename": "tec-register-20-december-2024.csv",
+  "sha256": "f56108a13e0b80d768ce1ba12889deb2eac4ac879aae7f5026eb28e7d86b03f4",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-21-march-2025.csv@20250322204557": {
+  "filename": "tec-register-21-march-2025.csv",
+  "sha256": "9abe6c4b379ce4071c37f73839194ed2311001d5f35c3684a7bc2917e415a411",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-22-july-2025.csv@20250724152627": {
+  "filename": "tec-register-22-july-2025.csv",
+  "sha256": "d875470279cc562b07fbe128ecc66f6215711614eee8bf5134012dbbec97bde3",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-27-09-2024.csv@20241002211617": {
+  "filename": "tec-register-27-09-2024.csv",
+  "sha256": "6d67b93c46956218ba9acb334ee538037e0c7782519e703faf8ef2c74646bd8d",
+  "verdict": "duplicate"
+ },
+ "https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-27-march-2026.csv@20260327174652": {
+  "filename": "tec-register-27-march-2026.csv",
+  "sha256": "7d670c7e551825ad4d91cefa5b735374751b50d367343b7b9b02ffe6d752b761",
+  "verdict": "duplicate"
+ },
+ "https://data.nationalgrideso.com/backend/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-17-09-2021.csv@20230619145526": {
+  "filename": "tec-register-16-06-2023.csv",
+  "sha256": "98a604da1e6df0f0f883b0e9a20e5fbb971c11d67d0d125050d5e15c93d6754c",
+  "verdict": "duplicate"
+ },
+ "https://data.nationalgrideso.com/backend/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-19-01-2021.csv@20230214141427": {
+  "filename": "tec-register-14-02-2023.csv",
+  "sha256": "80482aa39dfa512b4c318718f1ac85bc0bef03b162331b97301024c01f17b07f",
+  "verdict": "duplicate"
+ }
+}

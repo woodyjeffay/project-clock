@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DFT_0141_2223-Q1",
+ "input_sha": "18d0bf308cf057b8",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to the financial year 24/25 Q4 the NPR project end date has increased from December 2045 to December 2051. This reflects updates to the scope of the programme which had not been updated since the previous government's Network North Command Paper, and takes into account the planning which is forming the Programme Business Case.",
+  "dca_commentary@2026-03-31": "Compared to the financial year 24/25 Q4, the NISTA Delivery Confidence Assessment rating at 25/26 Q4 has improved from Red to Amber. This improvement is primary a result of NPR receiving an agreed funding commitment in January 2026 of up to £45bn in 2025 prices, along with decisions on the single biggest scope choice in terms of the approach between Manchester and Liverpool and use of the Crewe-Manchester hybrid Bill."
+ },
+ "result": {
+  "blocker": "policy_political",
+  "quote": "This reflects updates to the scope of the programme which had not been updated since the previous government's Network North Command Paper",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "medium",
+  "rationale": "End date moved with a politically set programme scope.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

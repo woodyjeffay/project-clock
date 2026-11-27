@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DCMS_0020_2122-Q1",
+ "input_sha": "cd576769ba38d5ba",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The Grant Agreement allocates funding up to and including FY 2040/41. The Transparency Notice was published on 11/03/2021, stating that SRN will start in February 2021 and is a 20-year programme. Publication of the Transparency Notice was delayed due to ongoing Brexit negotiations spilling over from 2020 to 2021. Funding could not be released until the Notice had been published and this in turn required changes to the Grant Agreement.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 Q4, the NISTA/SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 increased to Green. This is primarily due to the programme having delivered its overarching objectives for coverage, premises and roads‚ a year ahead of schedule. The SRN Programme team has completed actions to implement the recommendations of the January 2025 Gateway 0 Review. These focused on refining the remaining delivery of the programme (given achievement of the overall objectives) to maximise effectiveness of the governance and value derived from the programme, improving communications to further align and strengthen stakeholder support, and ensuring the team's operating model is ready for the longer-term grant funding claims operation. The revised, targeted portfolio agreed with the MNOs in July 2025 is now in delivery alongside enhanced reporting requirements to monitor delivery progress effectively. BDUK has implemented a plan to support an increased volume of grant claims, which was informed by findings from a GIAA audit of the SRN programme’s grant management processes."
+ },
+ "result": {
+  "blocker": "policy_political",
+  "quote": "Publication of the Transparency Notice was delayed due to ongoing Brexit negotiations spilling over from 2020 to 2021.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "low",
+  "rationale": "Explains a delayed start rather than a later end date.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

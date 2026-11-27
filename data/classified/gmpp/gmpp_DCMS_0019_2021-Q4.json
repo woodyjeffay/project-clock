@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DCMS_0019_2021-Q4",
+ "input_sha": "dedf0a368441d7a9",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the project's end-date at 25/26-Q4 has been extended to 31/12/2032. This is to reflect a revised delivery timeline.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 Q4, the NISTA/SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 remained at AMBER. UK Gigabit coverage reached 90.76% in June 2026, according to ThinkBroadband. The programme is progressing largely to plan but there are some concerns over supplier access to finance and supply chain risks which may impact delivery."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

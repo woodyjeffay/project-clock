@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vercel/
+# Raw snapshots are the archive — committed on purpose. Large files may move to LFS later.

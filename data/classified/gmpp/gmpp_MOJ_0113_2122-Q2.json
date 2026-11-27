@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:MOJ_0113_2122-Q2",
+ "input_sha": "9265583e5aa97e3f",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the project's end-date at 25/26-Q4 changed from 05/08/29 to 05/02/31. This is primarily due to delays emerging from a key delivery supplier entering into administration.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25-Q4, the NISTA Delivery Confidence Assessment (DCA) rating at 25/26-Q4 remains at Red. This is primarily due to the administration of a key supplier."
+ },
+ "result": {
+  "blocker": "delivery_contractor",
+  "quote": "This is primarily due to delays emerging from a key delivery supplier entering into administration.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "high",
+  "rationale": "Key supplier entered administration.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

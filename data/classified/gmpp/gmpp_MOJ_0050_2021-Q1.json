@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:MOJ_0050_2021-Q1",
+ "input_sha": "2cfd15810acadc7c",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The project's end date remains scheduled to finish on 31/05/32. The project remains on track to deliver against the baseline schedule.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 Q4, the NISTA Delivery Confidence Assessment rating at 25/26 Q4 remains at Amber. This is primarily due to the following factors, HMP Millsike delivered to time and budget. HMP Welland Oaks is in main construction and delivery is on track. The remaining two sites have not yet entered main works contract and carry delivery risks that are being actively managed"
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

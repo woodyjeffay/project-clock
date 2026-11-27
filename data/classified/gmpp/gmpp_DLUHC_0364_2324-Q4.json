@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DLUHC_0364_2324-Q4",
+ "input_sha": "fe2f1a4c2a3de099",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the programme's end-date at 25/26-Q4 increased from 31/03/2029 to 31/03/2031. The extension is isolated rather than programme-wide is driven by a single BIL National Project, which has received approval to spend BIL funds in 2029/30 and 2030/31. All other BIL projects remain on track to complete construction and spend by the original end date of 31 March 2029.",
+  "dca_commentary@2026-03-31": "The SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 increased to Green. This uplift is driven by BIL meeting and exceeding its target metrics (67k housing capacity unlocked against a 65.5k target, 500k sqm employment floorspace unlocked against a 200k sqm target, and 78% funding used on brownfield projects against a 72% target). Furthermore, all delivery partners have established strong delivery pipelines, providing a clear and credible route to future delivery. Key risks remain, particularly around cost pressures, contractor capacity and the Building Safety Act - particularly for higher-risk and more complex developments, which are generating additional design costs, extending pre-commencement timescales, and increased regulatory burden for developers."
+ },
+ "result": {
+  "blocker": "funding_spending_review",
+  "quote": "driven by a single BIL National Project, which has received approval to spend BIL funds in 2029/30 and 2030/31",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "low",
+  "rationale": "End date follows a funding approval for one project; other projects on time.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

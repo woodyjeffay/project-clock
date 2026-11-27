@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DFT_0043_2021-Q2",
+ "input_sha": "da167e3e9bf64915",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the project's end-date at 25/26-Q4 remained at 31/12/2040. This is primarily due to the following factors‚ The West Scope is on-track to be in service in the early 2030s. Development of later phases of the scheme, to the East Midlands and between Worcester and Hereford, is continuing and will be used to inform future investment decisions.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24-25-Q4, the NISTA Delivery Confidence Assessment rating at 25/26-Q4 remained at AMBER. This is due to the following factors: the confirmation by the Chancellor of funding to progress the next stage of Midlands Rail Hub at the 2025 Spending Review, and Network Rail’s recent appointment and mobilisation of the Alliance contractor who will design and build the Western scope, represent a significant step forward for the programme. However, we continue to manage a number of significant risks, including affordability of operational expenditure and rolling stock choices, as well as new potential risks associated with the proposed transfer of MRH sponsorship from DfT into Network Rail. We are also continuing to examine the value for money and affordability of accelerating delivery and progressing the Eastern and Hereford scope."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

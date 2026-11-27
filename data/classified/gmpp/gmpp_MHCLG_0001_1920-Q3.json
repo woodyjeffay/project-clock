@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:MHCLG_0001_1920-Q3",
+ "input_sha": "3e2e39e2b0c20dde",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "There has been no change to the schedule for the programme.",
+  "dca_commentary@2026-03-31": "The SRO Delivery Confidence Assessment rating at 25/26-Q4 remained at Amber. Delivery across the programme remains achievable, with active management of risks and issues. In November 2025, Freehaus was selected as the new Multi-Disciplinary Design Team (MDDT). The MDDT is in the process of developing a Memorial Design in collaboration with the community. Engagement with internal and external stakeholders remains critical and a core focus for the programme team."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

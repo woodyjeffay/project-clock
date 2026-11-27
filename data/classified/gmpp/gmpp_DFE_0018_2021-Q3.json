@@ -1,0 +1,17 @@
+{
+ "id": "gmpp:DFE_0018_2021-Q3",
+ "input_sha": "b5e9576cc2ca93d6",
+ "inputs": {
+  "dca_commentary@2026-03-31": "Delivery confidence is Amber and is moving towards Green, reflecting strong performance against the programme’s key delivery metrics in 2025–26, including exceeding targets for both contract awards and project commencements, both by more than 10%.\nThe government is investing almost £20 billion in the School Rebuilding Programme through to 2034–35, rebuilding or refurbishing buildings at over 750 schools and sixth-form colleges across England, with more than 500 projects already in the programme. The nomination round for the next 250 projects has now closed, and we will work closely with local authorities and other key stakeholders to assess applications, prioritising schools and sixth-form colleges in the worst condition and in areas where places are needed. Schools and sixth-form colleges selected for the School Rebuilding Programme will be confirmed by early 2027."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:MOD_0011_2122-Q2",
+ "input_sha": "463aa1e8a61afedf",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the programme's end-date at 25/26-Q4 remains undetermined. The programme will be reset during FY26.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 Q4, the NISTA/SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 remained at Red.  This is primarily due to the following factors.\n1. Despite positive progress, there are still many challenges in the delivery environment which will prevent completion within the approved time and cost envelope.\n2.  The main focus across the projects continues to be design completion, recent interventions have been targeted at pace of design decision making and proportionate approvals. \n3. Whilst DCA remains Red there are early positive signs of the interventions, and the leadership are focussed on embedding these targeted interventions into normal business. \n4. Significant levels of risk/uncertainty in the programme remain with a reset underway."
+ },
+ "result": {
+  "blocker": "delivery_contractor",
+  "quote": "Despite positive progress, there are still many challenges in the delivery environment which will prevent completion within the approved time and cost envelope.",
+  "field": "dca_commentary@2026-03-31",
+  "confidence": "medium",
+  "rationale": "Delivery and design-completion problems; programme being reset.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DLUHC_0135_2223-Q1",
+ "input_sha": "211e061f3a6dc751",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "There has been no change to the schedule for the programme.",
+  "dca_commentary@2026-03-31": "The SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 remained at Green. Most funding has been committed, with enough headroom to support projects that need further investment. Delivery is on track to meet or exceed the c.54,000 homes target, with revised forecasts increasing expected delivery to around 69,000 homes. This reflects strong progress in securing new commitments during 2025/26."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

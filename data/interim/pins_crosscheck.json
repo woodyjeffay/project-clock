@@ -1,0 +1,138 @@
+{
+ "planning_data_snapshot": "data/raw/planning_data/2026-11-26/infrastructure-project__223746.csv",
+ "pins_projects": 292,
+ "planning_data_rows": 294,
+ "matched": 291,
+ "only_in_pins": [
+  "TR020004"
+ ],
+ "only_in_planning_data": [
+  "EN010164",
+  "EN0110003",
+  "EN0110022"
+ ],
+ "stage_mismatch": [
+  {
+   "ref": "EN010141",
+   "pins": "Decision",
+   "planning_data": "recommendation"
+  }
+ ],
+ "start_date_vs_application_date_mismatch": [],
+ "point_more_than_5km_apart": [
+  {
+   "ref": "EN0210005",
+   "km": 194.1
+  },
+  {
+   "ref": "EN0210006",
+   "km": 159.9
+  },
+  {
+   "ref": "EN0210003",
+   "km": 142.5
+  },
+  {
+   "ref": "EN0110036",
+   "km": 54.1
+  },
+  {
+   "ref": "EN0210010",
+   "km": 53.9
+  },
+  {
+   "ref": "WA010002",
+   "km": 49.1
+  },
+  {
+   "ref": "EN0210008",
+   "km": 41.8
+  },
+  {
+   "ref": "EN010130",
+   "km": 38.8
+  },
+  {
+   "ref": "EN010125",
+   "km": 34.3
+  },
+  {
+   "ref": "EN0710008",
+   "km": 34.3
+  },
+  {
+   "ref": "WA0210003",
+   "km": 26.5
+  },
+  {
+   "ref": "EN0610001",
+   "km": 25.8
+  },
+  {
+   "ref": "EN0210007",
+   "km": 24.9
+  },
+  {
+   "ref": "WA0210001",
+   "km": 22.5
+  },
+  {
+   "ref": "EN0710010",
+   "km": 20.8
+  },
+  {
+   "ref": "EN010137",
+   "km": 20.7
+  },
+  {
+   "ref": "EN020036",
+   "km": 19.4
+  },
+  {
+   "ref": "EN020034",
+   "km": 12.2
+  },
+  {
+   "ref": "EN0110018",
+   "km": 9.1
+  },
+  {
+   "ref": "EN010136",
+   "km": 9.0
+  },
+  {
+   "ref": "EN0110023",
+   "km": 7.7
+  },
+  {
+   "ref": "EN0110032",
+   "km": 7.6
+  },
+  {
+   "ref": "EN0110012",
+   "km": 7.1
+  },
+  {
+   "ref": "EN0710001",
+   "km": 6.8
+  },
+  {
+   "ref": "EN0110031",
+   "km": 6.7
+  },
+  {
+   "ref": "EN0110037",
+   "km": 6.1
+  },
+  {
+   "ref": "EN010165",
+   "km": 5.4
+  },
+  {
+   "ref": "EN0110008",
+   "km": 5.3
+  }
+ ],
+ "coords_filled_from_planning_data": [],
+ "with_boundary_geometry": 271
+}

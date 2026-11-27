@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DHSC_0066_2021-Q2",
+ "input_sha": "748fce1a38d84262",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The programme end-date at 25/26-Q4 is 05/04/2046.\n\nThe NHP continues to work closely with Trusts to progress their schemes in line with the timelines set out in the published Plan for Implementation.\n\nThe latest agreed version of the Programme Business Case was fully approved in February 2025; the Hospital 2.0 standardised system is well advanced; and the Hospital 2.0 Alliance procurement has been concluded successfully. \n\nThe hospitals that are being replaced due to being constructed wholly or mostly from Reinforced Autoclaved Aerated Concrete (RAAC) remain a programme priority.",
+  "dca_commentary@2026-03-31": "As with financial year 24/25-Q4, NISTA’s Delivery Confidence Assessment rating at 25/26-Q4 remained at AMBER. \n\nThis is primarily due to the following factors which have strengthened governance and assurance: working towards finalising a three-year Business Plan that will enable clearer spend decisions; strengthening capital delegations to allow higher value business case approvals e.g. for enabling works; strengthening governance and assurance; and prioritising recruitment to senior delivery team roles.  \n\nThe procurement of the Hospital 2.0 Alliance (H2A) was successfully completed, with the \nH2A Framework and Alliance Joining Agreements fully executed."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

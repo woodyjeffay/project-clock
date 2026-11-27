@@ -1,0 +1,55 @@
+# Scheduled refresh of every Project Clock source.
+# TEC updates twice weekly, PINS is live, REPD quarterly, GMPP annual: a daily run
+# catches all of them; unchanged sources only add an "unchanged" manifest line.
+name: refresh
+
+on:
+  schedule:
+    # 06:30 UK. GitHub cron is UTC: 06:30 UTC is 06:30 GMT (winter) / 07:30 BST (summer).
+    - cron: "30 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q -r requirements.txt
+
+      - name: Refresh (fetch, normalise, build)
+        run: scripts/refresh.sh
+
+      - name: Commit data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw data/interim site/data
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "data: scheduled refresh $(TZ=Europe/London date +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Preview deploy (only if VERCEL_TOKEN is set)
+        if: ${{ env.VERCEL_TOKEN != '' }}
+        run: npx --yes vercel@latest deploy --cwd site --yes --archive=tgz --token "$VERCEL_TOKEN"

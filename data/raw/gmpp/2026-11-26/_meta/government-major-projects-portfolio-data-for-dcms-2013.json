@@ -1,0 +1,347 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+  "content_id": "5e300159-7631-11e4-a3cb-005056011aef",
+  "description": "Publication of Quarter 2 2012-13 Government Major Projects Portfolio (GMPP) data as part of the Major Projects Authority Annual Report.",
+  "details": {
+    "attachments": [
+      {
+        "accessible": false,
+        "alternative_format_contact_email": "enquiries@dcms.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "5a7c2548ed915d1b3a307b33",
+            "filename": "gmpp-data-DCMS-q2-2012-13.xls"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "application/vnd.ms-excel",
+        "file_size": 34304,
+        "filename": "gmpp-data-DCMS-q2-2012-13.xls",
+        "id": "2270648",
+        "isbn": "",
+        "title": "Government Major Projects Portfolio data for DCMS 2013",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/5a7c2548ed915d1b3a307b33/gmpp-data-DCMS-q2-2012-13.xls"
+      },
+      {
+        "accessible": false,
+        "alternative_format_contact_email": "enquiries@dcms.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "5a7bffe7ed915d01ba1ca7f4",
+            "filename": "gmpp-data-DCMS-q2-2012-13.csv"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "application/vnd.ms-excel",
+        "file_size": 7775,
+        "filename": "gmpp-data-DCMS-q2-2012-13.csv",
+        "id": "2270649",
+        "isbn": "",
+        "title": "Government Major Projects Portfolio data for DCMS 2013",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/5a7bffe7ed915d01ba1ca7f4/gmpp-data-DCMS-q2-2012-13.csv"
+      },
+      {
+        "accessible": false,
+        "alternative_format_contact_email": "enquiries@dcms.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "5a7c73efed915d6969f44f91",
+            "filename": "gmpp-data-DCMS-q2-2012-13.ods"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+        "file_size": 10125,
+        "filename": "gmpp-data-DCMS-q2-2012-13.ods",
+        "id": "2270650",
+        "isbn": "",
+        "title": "Government Major Projects Portfolio data for DCMS 2013",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/5a7c73efed915d6969f44f91/gmpp-data-DCMS-q2-2012-13.ods"
+      }
+    ],
+    "body": "<div class=\"govspeak\"><p>As part of the transparency policy for publication of major projects data the Major Projects Authority (MPA) has published its first Annual Report. It includes a set of combined data of the Government’s Major Projects Portfolio, progress and future priorities. In addition, each government department has published detailed information about their Government Major Project Portfolio (GMPP). This includes the MPA RAG rating, key project data including financial information (whole life cost, annual budget and forecast spend) and timetable. This data is six months in arrears and will be updated every twelve months.</p>\n\n<p>The publication of this data represents a fundamental step forward in the government’s drive for transparency.</p>\n</div>",
+    "change_history": [
+      {
+        "note": "First published.",
+        "public_timestamp": "2013-05-24T08:54:00Z"
+      }
+    ],
+    "document_type_label": "Transparency data",
+    "documents": [
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5a7c2548ed915d1b3a307b33/gmpp-data-DCMS-q2-2012-13.xls\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5a7c2548ed915d1b3a307b33/gmpp-data-DCMS-q2-2012-13.xls\">Government Major Projects Portfolio data for DCMS 2013</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\">MS Excel Spreadsheet</span>, <span class=\"gem-c-attachment__attribute\">33.5 KB</span></p>\n\n\n\n\n      <p class=\"gem-c-attachment__metadata\">This file may not be suitable for users of assistive technology.</p>\n      <details data-module=\"ga4-event-tracker\" data-ga4-event=\"{&quot;event_name&quot;:&quot;select_content&quot;,&quot;type&quot;:&quot;detail&quot;,&quot;text&quot;:&quot;Request an accessible format.&quot;,&quot;section&quot;:&quot;Request an accessible format.&quot;,&quot;index_section&quot;:1}\" class=\"gem-c-details govuk-details govuk-!-margin-bottom-0\" title=\"Request an accessible format.\">\n  <summary class=\"govuk-details__summary\">\n    <span class=\"govuk-details__summary-text\"  data-ga4-expandable>\n      Request an accessible format.\n    </span>\n</summary>  <div class=\"govuk-details__text\">\n    \n        If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email <a href='mailto:enquiries@dcms.gov.uk' target='_blank' class='govuk-link'>enquiries@dcms.gov.uk</a>. Please tell us what format you need. It will help us if you say what assistive technology you use.\n\n  </div>\n</details></div></section>",
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5a7bffe7ed915d01ba1ca7f4/gmpp-data-DCMS-q2-2012-13.csv\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5a7bffe7ed915d01ba1ca7f4/gmpp-data-DCMS-q2-2012-13.csv\">Government Major Projects Portfolio data for DCMS 2013</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\">MS Excel Spreadsheet</span>, <span class=\"gem-c-attachment__attribute\">7.59 KB</span></p>\n\n      <p class=\"gem-c-attachment__metadata\"><a class=\"govuk-link\" aria-label=\"View Government Major Projects Portfolio data for DCMS 2013 online\" href=\"/csv-preview/5a7bffe7ed915d01ba1ca7f4/gmpp-data-DCMS-q2-2012-13.csv\">View online</a></p>\n\n\n\n      <p class=\"gem-c-attachment__metadata\">This file may not be suitable for users of assistive technology.</p>\n      <details data-module=\"ga4-event-tracker\" data-ga4-event=\"{&quot;event_name&quot;:&quot;select_content&quot;,&quot;type&quot;:&quot;detail&quot;,&quot;text&quot;:&quot;Request an accessible format.&quot;,&quot;section&quot;:&quot;Request an accessible format.&quot;,&quot;index_section&quot;:1}\" class=\"gem-c-details govuk-details govuk-!-margin-bottom-0\" title=\"Request an accessible format.\">\n  <summary class=\"govuk-details__summary\">\n    <span class=\"govuk-details__summary-text\"  data-ga4-expandable>\n      Request an accessible format.\n    </span>\n</summary>  <div class=\"govuk-details__text\">\n    \n        If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email <a href='mailto:enquiries@dcms.gov.uk' target='_blank' class='govuk-link'>enquiries@dcms.gov.uk</a>. Please tell us what format you need. It will help us if you say what assistive technology you use.\n\n  </div>\n</details></div></section>",
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5a7c73efed915d6969f44f91/gmpp-data-DCMS-q2-2012-13.ods\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/5a7c73efed915d6969f44f91/gmpp-data-DCMS-q2-2012-13.ods\">Government Major Projects Portfolio data for DCMS 2013</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\"><abbr title=\"OpenDocument Spreadsheet\" class=\"gem-c-attachment__abbr\">ODS</abbr></span>, <span class=\"gem-c-attachment__attribute\">9.89 KB</span></p>\n\n\n\n        <p class=\"gem-c-attachment__metadata\">\n          This file is in an <a href='https://www.gov.uk/guidance/using-open-document-formats-odf-in-your-organisation' target=_self class='govuk-link'>OpenDocument</a> format\n</p>\n      <p class=\"gem-c-attachment__metadata\">This file may not be suitable for users of assistive technology.</p>\n      <details data-module=\"ga4-event-tracker\" data-ga4-event=\"{&quot;event_name&quot;:&quot;select_content&quot;,&quot;type&quot;:&quot;detail&quot;,&quot;text&quot;:&quot;Request an accessible format.&quot;,&quot;section&quot;:&quot;Request an accessible format.&quot;,&quot;index_section&quot;:1}\" class=\"gem-c-details govuk-details govuk-!-margin-bottom-0\" title=\"Request an accessible format.\">\n  <summary class=\"govuk-details__summary\">\n    <span class=\"govuk-details__summary-text\"  data-ga4-expandable>\n      Request an accessible format.\n    </span>\n</summary>  <div class=\"govuk-details__text\">\n    \n        If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email <a href='mailto:enquiries@dcms.gov.uk' target='_blank' class='govuk-link'>enquiries@dcms.gov.uk</a>. Please tell us what format you need. It will help us if you say what assistive technology you use.\n\n  </div>\n</details></div></section>"
+    ],
+    "emphasised_organisations": [
+      "fd62c5a4-714d-47fe-a612-595d1739251c"
+    ],
+    "featured_attachments": [
+      "2270648",
+      "2270649",
+      "2270650"
+    ],
+    "first_public_at": "2013-05-24T09:54:00.000+01:00",
+    "political": false,
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "transparency",
+  "first_published_at": "2013-05-24T09:54:00+01:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+        "api_url": "https://www.gov.uk/api/content/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+        "base_path": "/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+        "content_id": "5e300159-7631-11e4-a3cb-005056011aef",
+        "document_type": "transparency",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2013-05-24T08:54:00Z",
+        "schema_name": "publication",
+        "title": "Government Major Projects Portfolio data for DCMS 2013",
+        "web_url": "https://www.gov.uk/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/major-projects-data",
+        "api_url": "https://www.gov.uk/api/content/government/collections/major-projects-data",
+        "base_path": "/government/collections/major-projects-data",
+        "content_id": "5eb849f0-7631-11e4-a3cb-005056011aef",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+              "api_url": "https://www.gov.uk/api/content/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+              "base_path": "/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+              "content_id": "5e300159-7631-11e4-a3cb-005056011aef",
+              "document_type": "transparency",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2013-05-24T08:54:00Z",
+              "schema_name": "publication",
+              "title": "Government Major Projects Portfolio data for DCMS 2013",
+              "web_url": "https://www.gov.uk/government/publications/government-major-projects-portfolio-data-for-dcms-2013",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-07-13T07:30:03Z",
+        "schema_name": "document_collection",
+        "title": "Major projects data",
+        "web_url": "https://www.gov.uk/government/collections/major-projects-data",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "api_url": "https://www.gov.uk/api/content/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "base_path": "/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government",
+        "content_id": "591c83aa-3b74-437d-a342-612bddd97572",
+        "details": {
+          "current": false,
+          "ended_on": "2015-05-08T00:00:00+00:00",
+          "started_on": "2010-05-12T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2010 to 2015 Conservative and Liberal Democrat coalition government",
+        "web_url": "https://www.gov.uk/government/2010-to-2015-conservative-and-liberal-democrat-coalition-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D5",
+        "api_path": "/api/content/government/organisations/department-for-digital-culture-media-sport",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/department-for-digital-culture-media-sport",
+        "base_path": "/government/organisations/department-for-digital-culture-media-sport",
+        "content_id": "fd62c5a4-714d-47fe-a612-595d1739251c",
+        "details": {
+          "acronym": "",
+          "brand": "department-for-culture-media-sport",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5a37daeded915d5a62fdc709/s960_100PS_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5a37daeeed915d5a62fdc70a/s300_100PS_960.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Department for<br/>Digital, Culture,<br/>Media &amp; Sport<br/>(2017 to 2023)"
+          },
+          "organisation_govuk_status": {
+            "status": "split",
+            "updated_at": "2023-02-07T00:00:00.000+00:00",
+            "url": ""
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Department for Digital, Culture, Media & Sport (2017 to 2023)",
+        "web_url": "https://www.gov.uk/government/organisations/department-for-digital-culture-media-sport",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D5",
+        "api_path": "/api/content/government/organisations/department-for-digital-culture-media-sport",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/department-for-digital-culture-media-sport",
+        "base_path": "/government/organisations/department-for-digital-culture-media-sport",
+        "content_id": "fd62c5a4-714d-47fe-a612-595d1739251c",
+        "details": {
+          "acronym": "",
+          "brand": "department-for-culture-media-sport",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5a37daeded915d5a62fdc709/s960_100PS_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5a37daeeed915d5a62fdc70a/s300_100PS_960.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Department for<br/>Digital, Culture,<br/>Media &amp; Sport<br/>(2017 to 2023)"
+          },
+          "organisation_govuk_status": {
+            "status": "split",
+            "updated_at": "2023-02-07T00:00:00.000+00:00",
+            "url": ""
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Department for Digital, Culture, Media & Sport (2017 to 2023)",
+        "web_url": "https://www.gov.uk/government/organisations/department-for-digital-culture-media-sport",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D5",
+        "api_path": "/api/content/government/organisations/department-for-digital-culture-media-sport",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/department-for-digital-culture-media-sport",
+        "base_path": "/government/organisations/department-for-digital-culture-media-sport",
+        "content_id": "fd62c5a4-714d-47fe-a612-595d1739251c",
+        "details": {
+          "acronym": "",
+          "brand": "department-for-culture-media-sport",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/5a37daeded915d5a62fdc709/s960_100PS_960.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/5a37daeeed915d5a62fdc70a/s300_100PS_960.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Department for<br/>Digital, Culture,<br/>Media &amp; Sport<br/>(2017 to 2023)"
+          },
+          "organisation_govuk_status": {
+            "status": "split",
+            "updated_at": "2023-02-07T00:00:00.000+00:00",
+            "url": ""
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Department for Digital, Culture, Media & Sport (2017 to 2023)",
+        "web_url": "https://www.gov.uk/government/organisations/department-for-digital-culture-media-sport",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/government/government-efficiency-transparency-and-accountability",
+        "api_url": "https://www.gov.uk/api/content/government/government-efficiency-transparency-and-accountability",
+        "base_path": "/government/government-efficiency-transparency-and-accountability",
+        "content_id": "f3f4b5d3-49c4-487b-bd5b-be75f11ec8c5",
+        "details": {
+          "internal_name": "Government efficiency, transparency and accountability [PA] (level 2)",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/government/all",
+              "api_url": "https://www.gov.uk/api/content/government/all",
+              "base_path": "/government/all",
+              "content_id": "e48ab80a-de80-4e83-bf59-26316856a5f9",
+              "description": "",
+              "details": {
+                "internal_name": "Government",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": true
+              },
+              "document_type": "taxon",
+              "links": {
+                "root_taxon": [
+                  {
+                    "api_path": "/api/content/",
+                    "api_url": "https://www.gov.uk/api/content/",
+                    "base_path": "/",
+                    "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                    "document_type": "homepage",
+                    "links": {},
+                    "locale": "en",
+                    "public_updated_at": "2026-02-18T13:00:23Z",
+                    "schema_name": "homepage",
+                    "title": "GOV.UK homepage",
+                    "web_url": "https://www.gov.uk/",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-09-16T20:29:39Z",
+              "schema_name": "taxon",
+              "title": "Government",
+              "web_url": "https://www.gov.uk/government/all",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-08-17T15:32:41Z",
+        "schema_name": "taxon",
+        "title": "Government efficiency, transparency and accountability",
+        "web_url": "https://www.gov.uk/government/government-efficiency-transparency-and-accountability",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2013-05-24T09:54:00+01:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1763996290.565-10.13.22.247-2506",
+  "publishing_scheduled_at": null,
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": null,
+  "schema_name": "publication",
+  "title": "Government Major Projects Portfolio data for DCMS 2013",
+  "updated_at": "2026-07-22T08:28:07+01:00",
+  "withdrawn_notice": {}
+}

@@ -1,0 +1,816 @@
+source_ref,name,register_stage,stage,start,deadline,end,state,days_taken,days_vs_deadline,overrun_days
+BC0410001,East Midlands Gateway Phase 2,Recommendation,acceptance,2025-10-15,2025-11-12,2025-11-12,complete,28,0,0
+BC0410001,East Midlands Gateway Phase 2,Recommendation,examination,2026-03-10,2026-09-10,2026-09-10,complete,184,0,0
+BC0410001,East Midlands Gateway Phase 2,Recommendation,recommendation,2026-09-10,2026-12-10,,running,78,-13,0
+EN010001,Hinkley Point C New Nuclear Power Station,Post-decision,acceptance,2011-10-31,2011-11-28,2011-11-24,complete,24,-4,0
+EN010001,Hinkley Point C New Nuclear Power Station,Post-decision,examination,2012-03-22,2012-09-22,2012-09-21,complete,183,-1,0
+EN010001,Hinkley Point C New Nuclear Power Station,Post-decision,recommendation,2012-09-21,2012-12-21,2012-12-19,complete,89,-2,0
+EN010001,Hinkley Point C New Nuclear Power Station,Post-decision,decision,2012-12-19,2013-03-19,2013-03-19,complete,90,0,0
+EN010003,Galloper Offshore Wind Farm,Post-decision,acceptance,2011-11-21,2011-12-19,2011-12-19,complete,28,0,0
+EN010003,Galloper Offshore Wind Farm,Post-decision,examination,2012-05-30,2012-11-30,2012-11-29,complete,183,-1,0
+EN010003,Galloper Offshore Wind Farm,Post-decision,recommendation,2012-11-29,2013-02-28,2013-02-27,complete,90,-1,0
+EN010003,Galloper Offshore Wind Farm,Post-decision,decision,2013-02-27,2013-05-27,2013-05-24,complete,86,-3,0
+EN010005,Triton Knoll Offshore Wind Farm,Post-decision,acceptance,2012-01-31,2012-02-28,2012-02-23,complete,23,-5,0
+EN010005,Triton Knoll Offshore Wind Farm,Post-decision,examination,2012-07-23,2013-01-23,2013-01-21,complete,182,-2,0
+EN010005,Triton Knoll Offshore Wind Farm,Post-decision,recommendation,2013-01-21,2013-04-21,2013-04-17,complete,86,-4,0
+EN010005,Triton Knoll Offshore Wind Farm,Post-decision,decision,2013-04-17,2013-07-17,2013-07-11,complete,85,-6,0
+EN010007,Wylfa Newydd Nuclear Power Station,Withdrawn,acceptance,2018-06-01,2018-06-29,2018-06-28,complete,27,-1,0
+EN010007,Wylfa Newydd Nuclear Power Station,Withdrawn,recommendation,2019-04-23,2019-07-23,2019-07-23,complete,91,0,0
+EN010007,Wylfa Newydd Nuclear Power Station,Withdrawn,decision,2019-07-23,2019-10-23,,withdrawn,554,462,462
+EN010008,Brechfa Forest West Wind Farm,Post-decision,acceptance,2011-11-04,2011-12-02,2011-11-30,complete,26,-2,0
+EN010008,Brechfa Forest West Wind Farm,Post-decision,examination,2012-03-13,2012-09-13,2012-09-13,complete,184,0,0
+EN010008,Brechfa Forest West Wind Farm,Post-decision,recommendation,2012-09-13,2012-12-13,2012-12-12,complete,90,-1,0
+EN010008,Brechfa Forest West Wind Farm,Post-decision,decision,2012-12-12,2013-03-12,2013-03-12,complete,90,0,0
+EN010011,Rookery South Energy from Waste Generating Station,Post-decision,acceptance,2010-08-05,2010-09-02,2010-08-26,complete,21,-7,0
+EN010011,Rookery South Energy from Waste Generating Station,Post-decision,examination,2011-01-18,2011-07-18,2011-07-15,complete,178,-3,0
+EN010011,Rookery South Energy from Waste Generating Station,Post-decision,recommendation,2011-07-15,2011-10-15,2011-10-13,complete,90,-2,0
+EN010011,Rookery South Energy from Waste Generating Station,Post-decision,decision,2011-10-13,2012-01-13,2011-10-13,complete,0,-92,0
+EN010012,The Sizewell C Project,Post-decision,acceptance,2020-05-27,2020-06-24,2020-06-24,complete,28,0,0
+EN010012,The Sizewell C Project,Post-decision,examination,2021-04-14,2021-10-14,2021-10-14,complete,183,0,0
+EN010012,The Sizewell C Project,Post-decision,recommendation,2021-10-14,2022-01-14,2022-02-25,complete,134,42,42
+EN010012,The Sizewell C Project,Post-decision,decision,2022-02-25,2022-05-25,2022-07-20,complete,145,56,56
+EN010013,Clocaenog Forest Wind Farm,Post-decision,acceptance,2013-03-28,2013-04-25,2013-04-23,complete,26,-2,0
+EN010013,Clocaenog Forest Wind Farm,Post-decision,examination,2013-09-12,2014-03-12,2014-03-12,complete,181,0,0
+EN010013,Clocaenog Forest Wind Farm,Post-decision,recommendation,2014-03-12,2014-06-12,2014-06-12,complete,92,0,0
+EN010013,Clocaenog Forest Wind Farm,Post-decision,decision,2014-06-12,2014-09-12,2014-09-12,complete,92,0,0
+EN010016,Port Blyth New Biomass Plant,Post-decision,acceptance,2012-03-15,2012-04-12,2012-04-11,complete,27,-1,0
+EN010016,Port Blyth New Biomass Plant,Post-decision,examination,2012-08-02,2013-02-02,2013-02-02,complete,184,0,0
+EN010016,Port Blyth New Biomass Plant,Post-decision,recommendation,2013-02-02,2013-05-02,2013-05-02,complete,89,0,0
+EN010016,Port Blyth New Biomass Plant,Post-decision,decision,2013-05-02,2013-08-02,2013-07-24,complete,83,-9,0
+EN010020,Mynydd y Gwynt Wind Farm,Post-decision,acceptance,2014-07-31,2014-08-28,2014-08-20,complete,20,-8,0
+EN010020,Mynydd y Gwynt Wind Farm,Post-decision,examination,2014-11-20,2015-05-20,2015-05-20,complete,181,0,0
+EN010020,Mynydd y Gwynt Wind Farm,Post-decision,recommendation,2015-05-20,2015-08-20,2015-08-20,complete,92,0,0
+EN010020,Mynydd y Gwynt Wind Farm,Post-decision,decision,2015-08-20,2015-11-20,2015-11-20,complete,92,0,0
+EN010021,Dogger Bank Creyke Beck,Post-decision,acceptance,2013-08-29,2013-09-26,2013-09-25,complete,27,-1,0
+EN010021,Dogger Bank Creyke Beck,Post-decision,examination,2014-02-18,2014-08-18,2014-08-18,complete,181,0,0
+EN010021,Dogger Bank Creyke Beck,Post-decision,recommendation,2014-08-18,2014-11-18,2014-11-17,complete,91,-1,0
+EN010021,Dogger Bank Creyke Beck,Post-decision,decision,2014-11-17,2015-02-17,2015-02-17,complete,92,0,0
+EN010024,Navitus Bay Wind Park,Post-decision,acceptance,2014-04-10,2014-05-08,2014-05-08,complete,28,0,0
+EN010024,Navitus Bay Wind Park,Post-decision,examination,2014-09-11,2015-03-11,2015-03-11,complete,181,0,0
+EN010024,Navitus Bay Wind Park,Post-decision,recommendation,2015-03-11,2015-06-11,2015-06-11,complete,92,0,0
+EN010024,Navitus Bay Wind Park,Post-decision,decision,2015-06-11,2015-09-11,2015-09-11,complete,92,0,0
+EN010025,East Anglia ONE Offshore Windfarm,Post-decision,acceptance,2012-11-21,2012-12-19,2012-12-14,complete,23,-5,0
+EN010025,East Anglia ONE Offshore Windfarm,Post-decision,examination,2013-06-25,2013-12-25,2013-12-23,complete,181,-2,0
+EN010025,East Anglia ONE Offshore Windfarm,Post-decision,recommendation,2013-12-23,2014-03-23,2014-03-18,complete,85,-5,0
+EN010025,East Anglia ONE Offshore Windfarm,Post-decision,decision,2014-03-18,2014-06-18,2014-06-17,complete,91,-1,0
+EN010026,Burbo Bank Extension offshore wind farm,Post-decision,acceptance,2013-03-22,2013-04-19,2013-04-19,complete,28,0,0
+EN010026,Burbo Bank Extension offshore wind farm,Post-decision,examination,2013-09-26,2014-03-26,2014-03-26,complete,181,0,0
+EN010026,Burbo Bank Extension offshore wind farm,Post-decision,recommendation,2014-03-26,2014-06-26,2014-06-26,complete,92,0,0
+EN010026,Burbo Bank Extension offshore wind farm,Post-decision,decision,2014-06-26,2014-09-26,2014-09-26,complete,92,0,0
+EN010027,Walney Extension Offshore Wind Farm,Post-decision,acceptance,2013-06-28,2013-07-26,2013-07-22,complete,24,-4,0
+EN010027,Walney Extension Offshore Wind Farm,Post-decision,examination,2013-11-12,2014-05-12,2014-05-12,complete,181,0,0
+EN010027,Walney Extension Offshore Wind Farm,Post-decision,recommendation,2014-05-12,2014-08-12,2014-08-07,complete,87,-5,0
+EN010027,Walney Extension Offshore Wind Farm,Post-decision,decision,2014-08-07,2014-11-07,2014-11-07,complete,92,0,0
+EN010032,Rampion Offshore Wind Farm,Post-decision,acceptance,2013-03-01,2013-03-29,2013-03-25,complete,24,-4,0
+EN010032,Rampion Offshore Wind Farm,Post-decision,examination,2013-07-18,2014-01-18,2014-01-18,complete,184,0,0
+EN010032,Rampion Offshore Wind Farm,Post-decision,recommendation,2014-01-18,2014-04-18,2014-04-17,complete,89,-1,0
+EN010032,Rampion Offshore Wind Farm,Post-decision,decision,2014-04-17,2014-07-17,2014-07-16,complete,90,-1,0
+EN010033,Hornsea Offshore Wind Farm (Zone 4) - Project One,Post-decision,acceptance,2013-07-30,2013-08-27,2013-08-22,complete,23,-5,0
+EN010033,Hornsea Offshore Wind Farm (Zone 4) - Project One,Post-decision,examination,2013-12-10,2014-06-10,2014-06-10,complete,182,0,0
+EN010033,Hornsea Offshore Wind Farm (Zone 4) - Project One,Post-decision,recommendation,2014-06-10,2014-09-10,2014-09-10,complete,92,0,0
+EN010033,Hornsea Offshore Wind Farm (Zone 4) - Project One,Post-decision,decision,2014-09-10,2014-12-10,2014-12-10,complete,91,0,0
+EN010036,Kentish Flats Extension,Post-decision,acceptance,2011-10-14,2011-11-11,2011-11-10,complete,27,-1,0
+EN010036,Kentish Flats Extension,Post-decision,examination,2012-02-22,2012-08-22,2012-08-20,complete,180,-2,0
+EN010036,Kentish Flats Extension,Post-decision,recommendation,2012-08-20,2012-11-20,2012-11-29,complete,101,9,9
+EN010036,Kentish Flats Extension,Post-decision,decision,2012-11-29,2013-02-28,2013-02-19,complete,82,-9,0
+EN010038,North Killingholme Power Project,Post-decision,acceptance,2013-03-25,2013-04-22,2013-04-19,complete,25,-3,0
+EN010038,North Killingholme Power Project,Post-decision,examination,2013-09-11,2014-03-11,2014-03-11,complete,181,0,0
+EN010038,North Killingholme Power Project,Post-decision,recommendation,2014-03-11,2014-06-11,2014-06-11,complete,92,0,0
+EN010038,North Killingholme Power Project,Post-decision,decision,2014-06-11,2014-09-11,2014-09-11,complete,92,0,0
+EN010039,Palm Paper 3 CCGT Power station Kings Lynn,Post-decision,acceptance,2014-09-23,2014-10-21,2014-10-20,complete,27,-1,0
+EN010039,Palm Paper 3 CCGT Power station Kings Lynn,Post-decision,examination,2015-02-18,2015-08-18,2015-08-18,complete,181,0,0
+EN010039,Palm Paper 3 CCGT Power station Kings Lynn,Post-decision,recommendation,2015-08-18,2015-11-18,2015-11-18,complete,92,0,0
+EN010039,Palm Paper 3 CCGT Power station Kings Lynn,Post-decision,decision,2015-11-18,2016-02-18,2016-02-11,complete,85,-7,0
+EN010048,White Rose Carbon Capture and Storage Project,Post-decision,acceptance,2014-11-24,2014-12-22,2014-12-17,complete,23,-5,0
+EN010048,White Rose Carbon Capture and Storage Project,Post-decision,examination,2015-04-22,2015-10-22,2015-10-15,complete,176,-7,0
+EN010048,White Rose Carbon Capture and Storage Project,Post-decision,recommendation,2015-10-15,2016-01-15,2016-01-14,complete,91,-1,0
+EN010048,White Rose Carbon Capture and Storage Project,Post-decision,decision,2016-01-14,2016-04-14,2016-04-13,complete,90,-1,0
+EN010049,Tidal Lagoon Swansea Bay,Post-decision,acceptance,2014-02-07,2014-03-07,2014-03-06,complete,27,-1,0
+EN010049,Tidal Lagoon Swansea Bay,Post-decision,examination,2014-06-10,2014-12-10,2014-12-10,complete,183,0,0
+EN010049,Tidal Lagoon Swansea Bay,Post-decision,recommendation,2014-12-10,2015-03-10,2015-03-10,complete,90,0,0
+EN010049,Tidal Lagoon Swansea Bay,Post-decision,decision,2015-03-10,2015-06-10,2015-06-09,complete,91,-1,0
+EN010050,Knottingley Power Project,Post-decision,acceptance,2013-10-04,2013-11-01,2013-10-31,complete,27,-1,0
+EN010050,Knottingley Power Project,Post-decision,examination,2014-03-13,2014-09-13,2014-09-13,complete,184,0,0
+EN010050,Knottingley Power Project,Post-decision,recommendation,2014-09-13,2014-12-13,2014-12-12,complete,90,-1,0
+EN010050,Knottingley Power Project,Post-decision,decision,2014-12-12,2015-03-12,2015-03-10,complete,88,-2,0
+EN010051,Dogger Bank Teesside A / Sofia Offshore Wind Farm (formerly Dogger Bank Teesside B) - Project previously known as Dogger Bank Teesside A&B,Post-decision,acceptance,2014-03-28,2014-04-25,2014-04-23,complete,26,-2,0
+EN010051,Dogger Bank Teesside A / Sofia Offshore Wind Farm (formerly Dogger Bank Teesside B) - Project previously known as Dogger Bank Teesside A&B,Post-decision,examination,2014-08-05,2015-02-05,2015-02-05,complete,184,0,0
+EN010051,Dogger Bank Teesside A / Sofia Offshore Wind Farm (formerly Dogger Bank Teesside B) - Project previously known as Dogger Bank Teesside A&B,Post-decision,recommendation,2015-02-05,2015-05-05,2015-05-05,complete,89,0,0
+EN010051,Dogger Bank Teesside A / Sofia Offshore Wind Farm (formerly Dogger Bank Teesside B) - Project previously known as Dogger Bank Teesside A&B,Post-decision,decision,2015-05-05,2015-08-05,2015-08-05,complete,92,0,0
+EN010053,Hornsea Offshore Wind Farm (Zone 4) - Project Two,Post-decision,acceptance,2015-01-30,2015-02-27,2015-02-19,complete,20,-8,0
+EN010053,Hornsea Offshore Wind Farm (Zone 4) - Project Two,Post-decision,examination,2015-06-16,2015-12-16,2015-12-16,complete,183,0,0
+EN010053,Hornsea Offshore Wind Farm (Zone 4) - Project Two,Post-decision,recommendation,2015-12-16,2016-03-16,2016-03-16,complete,91,0,0
+EN010053,Hornsea Offshore Wind Farm (Zone 4) - Project Two,Post-decision,decision,2016-03-16,2016-06-16,2016-08-16,complete,153,61,61
+EN010054,South Hook Combined Heat & Power Station,Post-decision,acceptance,2013-05-31,2013-06-28,2013-06-26,complete,26,-2,0
+EN010054,South Hook Combined Heat & Power Station,Post-decision,examination,2013-10-23,2014-04-23,2014-04-23,complete,182,0,0
+EN010054,South Hook Combined Heat & Power Station,Post-decision,recommendation,2014-04-23,2014-07-23,2014-07-23,complete,91,0,0
+EN010054,South Hook Combined Heat & Power Station,Post-decision,decision,2014-07-23,2014-10-23,2014-10-23,complete,92,0,0
+EN010055,Wrexham Energy Centre,Post-decision,acceptance,2016-03-18,2016-04-15,2016-04-13,complete,26,-2,0
+EN010055,Wrexham Energy Centre,Post-decision,examination,2016-07-19,2017-01-19,2017-01-19,complete,184,0,0
+EN010055,Wrexham Energy Centre,Post-decision,recommendation,2017-01-19,2017-04-19,2017-04-18,complete,89,-1,0
+EN010055,Wrexham Energy Centre,Post-decision,decision,2017-04-18,2017-07-18,2017-07-18,complete,91,0,0
+EN010056,East Anglia THREE Offshore Wind Farm,Post-decision,acceptance,2015-11-18,2015-12-16,2015-12-15,complete,27,-1,0
+EN010056,East Anglia THREE Offshore Wind Farm,Post-decision,examination,2016-06-28,2016-12-28,2016-12-28,complete,183,0,0
+EN010056,East Anglia THREE Offshore Wind Farm,Post-decision,recommendation,2016-12-28,2017-03-28,2017-03-28,complete,90,0,0
+EN010056,East Anglia THREE Offshore Wind Farm,Post-decision,decision,2017-03-28,2017-06-28,2017-08-07,complete,132,40,40
+EN010059,Hirwaun Power Station,Post-decision,acceptance,2014-03-21,2014-04-18,2014-04-15,complete,25,-3,0
+EN010059,Hirwaun Power Station,Post-decision,examination,2014-07-23,2015-01-23,2015-01-23,complete,184,0,0
+EN010059,Hirwaun Power Station,Post-decision,recommendation,2015-01-23,2015-04-23,2015-04-23,complete,90,0,0
+EN010059,Hirwaun Power Station,Post-decision,decision,2015-04-23,2015-07-23,2015-07-23,complete,91,0,0
+EN010060,Progress Power Station,Post-decision,acceptance,2014-03-31,2014-04-28,2014-04-25,complete,25,-3,0
+EN010060,Progress Power Station,Post-decision,examination,2014-07-24,2015-01-24,2015-01-24,complete,184,0,0
+EN010060,Progress Power Station,Post-decision,recommendation,2015-01-24,2015-04-24,2015-04-24,complete,90,0,0
+EN010060,Progress Power Station,Post-decision,decision,2015-04-24,2015-07-24,2015-07-23,complete,90,-1,0
+EN010061,Ferrybridge Multifuel 2 (FM2) Power Station,Post-decision,acceptance,2014-07-31,2014-08-28,2014-08-20,complete,20,-8,0
+EN010061,Ferrybridge Multifuel 2 (FM2) Power Station,Post-decision,examination,2014-12-04,2015-06-04,2015-04-29,complete,146,-36,0
+EN010061,Ferrybridge Multifuel 2 (FM2) Power Station,Post-decision,recommendation,2015-04-29,2015-07-29,2015-07-29,complete,91,0,0
+EN010061,Ferrybridge Multifuel 2 (FM2) Power Station,Post-decision,decision,2015-07-29,2015-10-29,2015-10-28,complete,91,-1,0
+EN010062,Internal Power Generation Enhancement for Port Talbot Steelworks,Post-decision,acceptance,2014-08-07,2014-09-04,2014-09-02,complete,26,-2,0
+EN010062,Internal Power Generation Enhancement for Port Talbot Steelworks,Post-decision,examination,2014-12-10,2015-06-10,2015-06-09,complete,181,-1,0
+EN010062,Internal Power Generation Enhancement for Port Talbot Steelworks,Post-decision,recommendation,2015-06-09,2015-09-09,2015-09-09,complete,92,0,0
+EN010062,Internal Power Generation Enhancement for Port Talbot Steelworks,Post-decision,decision,2015-09-09,2015-12-09,2015-12-08,complete,90,-1,0
+EN010064,Meaford Energy Centre,Post-decision,acceptance,2015-03-31,2015-04-28,2015-04-24,complete,24,-4,0
+EN010064,Meaford Energy Centre,Post-decision,examination,2015-08-20,2016-02-20,2016-01-20,complete,153,-31,0
+EN010064,Meaford Energy Centre,Post-decision,recommendation,2016-01-20,2016-04-20,2016-04-19,complete,90,-1,0
+EN010064,Meaford Energy Centre,Post-decision,decision,2016-04-19,2016-07-19,2016-07-19,complete,91,0,0
+EN010068,Millbrook Power,Post-decision,acceptance,2017-10-23,2017-11-20,2017-11-20,complete,28,0,0
+EN010068,Millbrook Power,Post-decision,examination,2018-03-13,2018-09-13,2018-09-13,complete,184,0,0
+EN010068,Millbrook Power,Post-decision,recommendation,2018-09-13,2018-12-13,2018-12-13,complete,91,0,0
+EN010068,Millbrook Power,Post-decision,decision,2018-12-13,2019-03-13,2019-03-13,complete,90,0,0
+EN010069,Abergelli Power,Post-decision,acceptance,2018-05-25,2018-06-22,2018-06-21,complete,27,-1,0
+EN010069,Abergelli Power,Post-decision,examination,2018-10-11,2019-04-11,2019-04-10,complete,181,-1,0
+EN010069,Abergelli Power,Post-decision,recommendation,2019-04-10,2019-07-10,2019-07-10,complete,91,0,0
+EN010069,Abergelli Power,Post-decision,decision,2019-07-10,2019-10-10,2019-09-19,complete,71,-21,0
+EN010071,North London Heat and Power Project,Post-decision,acceptance,2015-10-15,2015-11-12,2015-11-11,complete,27,-1,0
+EN010071,North London Heat and Power Project,Post-decision,examination,2016-02-24,2016-08-24,2016-08-24,complete,182,0,0
+EN010071,North London Heat and Power Project,Post-decision,recommendation,2016-08-24,2016-11-24,2016-11-24,complete,92,0,0
+EN010071,North London Heat and Power Project,Post-decision,decision,2016-11-24,2017-02-24,2017-02-24,complete,92,0,0
+EN010072,Glyn Rhonwy Pumped Storage,Post-decision,acceptance,2015-10-21,2015-11-18,2015-11-17,complete,27,-1,0
+EN010072,Glyn Rhonwy Pumped Storage,Post-decision,examination,2016-03-08,2016-09-08,2016-09-08,complete,184,0,0
+EN010072,Glyn Rhonwy Pumped Storage,Post-decision,recommendation,2016-09-08,2016-12-08,2016-12-08,complete,91,0,0
+EN010072,Glyn Rhonwy Pumped Storage,Post-decision,decision,2016-12-08,2017-03-08,2017-03-08,complete,90,0,0
+EN010077,East Anglia ONE North Offshore Windfarm,Post-decision,acceptance,2019-10-25,2019-11-22,2019-11-22,complete,28,0,0
+EN010077,East Anglia ONE North Offshore Windfarm,Post-decision,examination,2020-10-06,2021-04-06,2021-07-06,complete,273,91,91
+EN010077,East Anglia ONE North Offshore Windfarm,Post-decision,recommendation,2021-07-06,2021-10-06,2021-10-06,complete,92,0,0
+EN010077,East Anglia ONE North Offshore Windfarm,Post-decision,decision,2021-10-06,2022-01-06,2022-03-31,complete,176,84,84
+EN010078,East Anglia TWO Offshore Windfarm,Post-decision,acceptance,2019-10-25,2019-11-22,2019-11-22,complete,28,0,0
+EN010078,East Anglia TWO Offshore Windfarm,Post-decision,examination,2020-10-06,2021-04-06,2021-07-06,complete,273,91,91
+EN010078,East Anglia TWO Offshore Windfarm,Post-decision,recommendation,2021-07-06,2021-10-06,2021-10-06,complete,92,0,0
+EN010078,East Anglia TWO Offshore Windfarm,Post-decision,decision,2021-10-06,2022-01-06,2022-03-31,complete,176,84,84
+EN010079,Norfolk Vanguard,Post-decision,acceptance,2018-06-26,2018-07-24,2018-07-24,complete,28,0,0
+EN010079,Norfolk Vanguard,Post-decision,examination,2018-12-10,2019-06-10,2019-06-10,complete,182,0,0
+EN010079,Norfolk Vanguard,Post-decision,recommendation,2019-06-10,2019-09-10,2019-09-10,complete,92,0,0
+EN010079,Norfolk Vanguard,Post-decision,decision,2019-09-10,2019-12-10,2022-02-11,complete,885,794,794
+EN010080,Hornsea Project Three Offshore Wind Farm,Post-decision,acceptance,2018-05-14,2018-06-11,2018-06-08,complete,25,-3,0
+EN010080,Hornsea Project Three Offshore Wind Farm,Post-decision,examination,2018-10-02,2019-04-02,2019-04-02,complete,182,0,0
+EN010080,Hornsea Project Three Offshore Wind Farm,Post-decision,recommendation,2019-04-02,2019-07-02,2019-07-02,complete,91,0,0
+EN010080,Hornsea Project Three Offshore Wind Farm,Post-decision,decision,2019-07-02,2019-10-02,2020-12-31,complete,548,456,456
+EN010081,Eggborough CCGT,Post-decision,acceptance,2017-05-30,2017-06-27,2017-06-27,complete,28,0,0
+EN010081,Eggborough CCGT,Post-decision,examination,2017-09-27,2018-03-27,2018-03-27,complete,181,0,0
+EN010081,Eggborough CCGT,Post-decision,recommendation,2018-03-27,2018-06-27,2018-06-27,complete,92,0,0
+EN010081,Eggborough CCGT,Post-decision,decision,2018-06-27,2018-09-27,2018-09-20,complete,85,-7,0
+EN010082,Tees CCPP,Post-decision,acceptance,2017-11-22,2017-12-20,2017-12-18,complete,26,-2,0
+EN010082,Tees CCPP,Post-decision,examination,2018-04-10,2018-10-10,2018-10-10,complete,183,0,0
+EN010082,Tees CCPP,Post-decision,recommendation,2018-10-10,2019-01-10,2019-01-10,complete,92,0,0
+EN010082,Tees CCPP,Post-decision,decision,2019-01-10,2019-04-10,2019-04-05,complete,85,-5,0
+EN010083,Wheelabrator Kemsley Generating Station (K3) and Wheelabrator Kemsley North (WKN) Waste to Energy Facility,Post-decision,acceptance,2019-09-11,2019-10-09,2019-10-08,complete,27,-1,0
+EN010083,Wheelabrator Kemsley Generating Station (K3) and Wheelabrator Kemsley North (WKN) Waste to Energy Facility,Post-decision,examination,2020-02-19,2020-08-19,2020-08-19,complete,182,0,0
+EN010083,Wheelabrator Kemsley Generating Station (K3) and Wheelabrator Kemsley North (WKN) Waste to Energy Facility,Post-decision,recommendation,2020-08-19,2020-11-19,2020-11-19,complete,92,0,0
+EN010083,Wheelabrator Kemsley Generating Station (K3) and Wheelabrator Kemsley North (WKN) Waste to Energy Facility,Post-decision,decision,2020-11-19,2021-02-19,2021-02-19,complete,92,0,0
+EN010084,Thanet Extension Offshore Wind Farm,Post-decision,acceptance,2018-06-27,2018-07-25,2018-07-23,complete,26,-2,0
+EN010084,Thanet Extension Offshore Wind Farm,Post-decision,examination,2018-12-11,2019-06-11,2019-06-11,complete,182,0,0
+EN010084,Thanet Extension Offshore Wind Farm,Post-decision,recommendation,2019-06-11,2019-09-11,2019-09-11,complete,92,0,0
+EN010084,Thanet Extension Offshore Wind Farm,Post-decision,decision,2019-09-11,2019-12-11,2020-06-01,complete,264,173,173
+EN010085,Cleve Hill Solar Park,Post-decision,acceptance,2018-11-16,2018-12-14,2018-12-14,complete,28,0,0
+EN010085,Cleve Hill Solar Park,Post-decision,examination,2019-05-30,2019-11-30,2019-11-30,complete,184,0,0
+EN010085,Cleve Hill Solar Park,Post-decision,recommendation,2019-11-30,2020-02-29,2020-02-28,complete,90,-1,0
+EN010085,Cleve Hill Solar Park,Post-decision,decision,2020-02-28,2020-05-28,2020-05-28,complete,90,0,0
+EN010087,Norfolk Boreas,Post-decision,acceptance,2019-06-11,2019-07-09,2019-07-04,complete,23,-5,0
+EN010087,Norfolk Boreas,Post-decision,examination,2019-11-12,2020-05-12,2020-10-12,complete,335,153,153
+EN010087,Norfolk Boreas,Post-decision,recommendation,2020-10-12,2021-01-12,2021-01-12,complete,92,0,0
+EN010087,Norfolk Boreas,Post-decision,decision,2021-01-12,2021-04-12,2021-12-10,complete,332,242,242
+EN010088,West Burton C power station,Post-decision,acceptance,2019-04-30,2019-05-28,2019-05-23,complete,23,-5,0
+EN010088,West Burton C power station,Post-decision,examination,2019-10-30,2020-04-30,2020-04-22,complete,175,-8,0
+EN010088,West Burton C power station,Post-decision,recommendation,2020-04-22,2020-07-22,2020-07-21,complete,90,-1,0
+EN010088,West Burton C power station,Post-decision,decision,2020-07-21,2020-10-21,2020-10-21,complete,92,0,0
+EN010090,Kemsley Paper Mill (K4) CHP Plant,Post-decision,acceptance,2018-04-06,2018-05-04,2018-04-26,complete,20,-8,0
+EN010090,Kemsley Paper Mill (K4) CHP Plant,Post-decision,examination,2018-07-17,2019-01-17,2019-01-08,complete,175,-9,0
+EN010090,Kemsley Paper Mill (K4) CHP Plant,Post-decision,recommendation,2019-01-08,2019-04-08,2019-04-08,complete,90,0,0
+EN010090,Kemsley Paper Mill (K4) CHP Plant,Post-decision,decision,2019-04-08,2019-07-08,2019-07-05,complete,88,-3,0
+EN010091,Drax Re-power,Post-decision,acceptance,2018-05-29,2018-06-26,2018-06-26,complete,28,0,0
+EN010091,Drax Re-power,Post-decision,examination,2018-10-04,2019-04-04,2019-04-04,complete,182,0,0
+EN010091,Drax Re-power,Post-decision,recommendation,2019-04-04,2019-07-04,2019-07-04,complete,91,0,0
+EN010091,Drax Re-power,Post-decision,decision,2019-07-04,2019-10-04,2019-10-04,complete,92,0,0
+EN010092,Thurrock Flexible Generation Plant,Post-decision,acceptance,2020-05-27,2020-06-24,2020-06-24,complete,28,0,0
+EN010092,Thurrock Flexible Generation Plant,Post-decision,examination,2021-02-16,2021-08-16,2021-08-16,complete,181,0,0
+EN010092,Thurrock Flexible Generation Plant,Post-decision,recommendation,2021-08-16,2021-11-16,2021-11-16,complete,92,0,0
+EN010092,Thurrock Flexible Generation Plant,Post-decision,decision,2021-11-16,2022-02-16,2022-02-16,complete,92,0,0
+EN010093,Riverside Energy Park,Post-decision,acceptance,2018-11-16,2018-12-14,2018-12-14,complete,28,0,0
+EN010093,Riverside Energy Park,Post-decision,examination,2019-04-10,2019-10-10,2019-10-09,complete,182,-1,0
+EN010093,Riverside Energy Park,Post-decision,recommendation,2019-10-09,2020-01-09,2020-01-09,complete,92,0,0
+EN010093,Riverside Energy Park,Post-decision,decision,2020-01-09,2020-04-09,2020-04-09,complete,91,0,0
+EN010095,Boston Alternative Energy Facility (BAEF),Post-decision,acceptance,2021-03-23,2021-04-20,2021-04-20,complete,28,0,0
+EN010095,Boston Alternative Energy Facility (BAEF),Post-decision,examination,2021-10-07,2022-04-07,2022-04-07,complete,182,0,0
+EN010095,Boston Alternative Energy Facility (BAEF),Post-decision,recommendation,2022-04-07,2022-07-07,2022-07-07,complete,91,0,0
+EN010095,Boston Alternative Energy Facility (BAEF),Post-decision,decision,2022-07-07,2022-10-07,2023-07-06,complete,364,272,272
+EN010097,VPI Immingham OCGT,Post-decision,acceptance,2019-04-11,2019-05-09,2019-05-09,complete,28,0,0
+EN010097,VPI Immingham OCGT,Post-decision,examination,2019-08-08,2020-02-08,2020-02-08,complete,184,0,0
+EN010097,VPI Immingham OCGT,Post-decision,recommendation,2020-02-08,2020-05-08,2020-05-07,complete,89,-1,0
+EN010097,VPI Immingham OCGT,Post-decision,decision,2020-05-07,2020-08-07,2020-08-07,complete,92,0,0
+EN010098,Hornsea Project Four Offshore Wind Farm,Post-decision,acceptance,2021-09-29,2021-10-27,2021-10-26,complete,27,-1,0
+EN010098,Hornsea Project Four Offshore Wind Farm,Post-decision,examination,2022-02-22,2022-08-22,2022-08-22,complete,181,0,0
+EN010098,Hornsea Project Four Offshore Wind Farm,Post-decision,recommendation,2022-08-22,2022-11-22,2022-11-22,complete,92,0,0
+EN010098,Hornsea Project Four Offshore Wind Farm,Post-decision,decision,2022-11-22,2023-02-22,2023-07-12,complete,232,140,140
+EN010101,Little Crow Solar Park,Post-decision,acceptance,2020-12-04,2021-01-01,2020-12-23,complete,19,-9,0
+EN010101,Little Crow Solar Park,Post-decision,examination,2021-04-21,2021-10-21,2021-10-05,complete,167,-16,0
+EN010101,Little Crow Solar Park,Post-decision,recommendation,2021-10-05,2022-01-05,2022-01-05,complete,92,0,0
+EN010101,Little Crow Solar Park,Post-decision,decision,2022-01-05,2022-04-05,2022-04-05,complete,90,0,0
+EN010103,The Net Zero Teesside Project,Post-decision,acceptance,2021-07-19,2021-08-16,2021-08-16,complete,28,0,0
+EN010103,The Net Zero Teesside Project,Post-decision,examination,2022-05-10,2022-11-10,2022-11-10,complete,184,0,0
+EN010103,The Net Zero Teesside Project,Post-decision,recommendation,2022-11-10,2023-02-10,2023-02-10,complete,92,0,0
+EN010103,The Net Zero Teesside Project,Post-decision,decision,2023-02-10,2023-05-10,2024-02-16,complete,371,282,282
+EN010106,Sunnica Energy Farm,Post-decision,acceptance,2021-11-18,2021-12-16,2021-12-16,complete,28,0,0
+EN010106,Sunnica Energy Farm,Post-decision,examination,2022-09-28,2023-03-28,2023-03-28,complete,181,0,0
+EN010106,Sunnica Energy Farm,Post-decision,recommendation,2023-03-28,2023-06-28,2023-06-28,complete,92,0,0
+EN010106,Sunnica Energy Farm,Post-decision,decision,2023-06-28,2023-09-28,2024-07-12,complete,380,288,288
+EN010107,South Humber Bank Energy Centre,Post-decision,acceptance,2020-04-09,2020-05-07,2020-05-04,complete,25,-3,0
+EN010107,South Humber Bank Energy Centre,Post-decision,examination,2020-11-10,2021-05-10,2021-05-10,complete,181,0,0
+EN010107,South Humber Bank Energy Centre,Post-decision,recommendation,2021-05-10,2021-08-10,2021-08-10,complete,92,0,0
+EN010107,South Humber Bank Energy Centre,Post-decision,decision,2021-08-10,2021-11-10,2021-11-10,complete,92,0,0
+EN010109,Sheringham and Dudgeon Extension Projects,Post-decision,acceptance,2022-09-05,2022-10-03,2022-10-03,complete,28,0,0
+EN010109,Sheringham and Dudgeon Extension Projects,Post-decision,examination,2023-01-17,2023-07-17,2023-07-17,complete,181,0,0
+EN010109,Sheringham and Dudgeon Extension Projects,Post-decision,recommendation,2023-07-17,2023-10-17,2023-10-17,complete,92,0,0
+EN010109,Sheringham and Dudgeon Extension Projects,Post-decision,decision,2023-10-17,2024-01-17,2024-04-17,complete,183,91,91
+EN010110,Medworth Energy from Waste Combined Heat and Power Facility,Post-decision,acceptance,2022-07-07,2022-08-04,2022-08-02,complete,26,-2,0
+EN010110,Medworth Energy from Waste Combined Heat and Power Facility,Post-decision,examination,2023-02-21,2023-08-21,2023-08-21,complete,181,0,0
+EN010110,Medworth Energy from Waste Combined Heat and Power Facility,Post-decision,recommendation,2023-08-21,2023-11-21,2023-11-21,complete,92,0,0
+EN010110,Medworth Energy from Waste Combined Heat and Power Facility,Post-decision,decision,2023-11-21,2024-02-21,2024-02-20,complete,91,-1,0
+EN010112,Awel y Môr Offshore Wind Farm,Post-decision,acceptance,2022-04-20,2022-05-18,2022-05-18,complete,28,0,0
+EN010112,Awel y Môr Offshore Wind Farm,Post-decision,examination,2022-09-20,2023-03-20,2023-03-20,complete,181,0,0
+EN010112,Awel y Môr Offshore Wind Farm,Post-decision,recommendation,2023-03-20,2023-06-20,2023-06-20,complete,92,0,0
+EN010112,Awel y Môr Offshore Wind Farm,Post-decision,decision,2023-06-20,2023-09-20,2023-09-20,complete,92,0,0
+EN010114,Keadby 3 Carbon Capture Power Station,Post-decision,acceptance,2021-06-01,2021-06-29,2021-06-28,complete,27,-1,0
+EN010114,Keadby 3 Carbon Capture Power Station,Post-decision,examination,2021-12-07,2022-06-07,2022-06-07,complete,182,0,0
+EN010114,Keadby 3 Carbon Capture Power Station,Post-decision,recommendation,2022-06-07,2022-09-07,2022-09-07,complete,92,0,0
+EN010114,Keadby 3 Carbon Capture Power Station,Post-decision,decision,2022-09-07,2022-12-07,2022-12-07,complete,91,0,0
+EN010115,Five Estuaries Offshore Wind Farm,Post-decision,acceptance,2024-03-25,2024-04-22,2024-04-22,complete,28,0,0
+EN010115,Five Estuaries Offshore Wind Farm,Post-decision,examination,2024-09-17,2025-03-17,2025-03-17,complete,181,0,0
+EN010115,Five Estuaries Offshore Wind Farm,Post-decision,recommendation,2025-03-17,2025-06-17,2025-06-17,complete,92,0,0
+EN010115,Five Estuaries Offshore Wind Farm,Post-decision,decision,2025-06-17,2025-09-17,2025-12-17,complete,183,91,91
+EN010116,North Lincolnshire Green Energy Park,Post-decision,acceptance,2022-05-31,2022-06-28,2022-06-27,complete,27,-1,0
+EN010116,North Lincolnshire Green Energy Park,Post-decision,examination,2022-11-15,2023-05-15,2023-05-15,complete,181,0,0
+EN010116,North Lincolnshire Green Energy Park,Post-decision,recommendation,2023-05-15,2023-08-15,2023-08-15,complete,92,0,0
+EN010116,North Lincolnshire Green Energy Park,Post-decision,decision,2023-08-15,2023-11-15,2025-03-13,complete,576,484,484
+EN010117,Rampion 2 Offshore Wind Farm,Post-decision,acceptance,2023-08-10,2023-09-07,2023-09-07,complete,28,0,0
+EN010117,Rampion 2 Offshore Wind Farm,Post-decision,examination,2024-02-06,2024-08-06,2024-08-06,complete,182,0,0
+EN010117,Rampion 2 Offshore Wind Farm,Post-decision,recommendation,2024-08-06,2024-11-06,2024-11-06,complete,92,0,0
+EN010117,Rampion 2 Offshore Wind Farm,Post-decision,decision,2024-11-06,2025-02-06,2025-04-04,complete,149,57,57
+EN010118,Longfield Solar Farm,Post-decision,acceptance,2022-02-28,2022-03-28,2022-03-28,complete,28,0,0
+EN010118,Longfield Solar Farm,Post-decision,examination,2022-07-18,2023-01-18,2023-01-18,complete,184,0,0
+EN010118,Longfield Solar Farm,Post-decision,recommendation,2023-01-18,2023-04-18,2023-04-18,complete,90,0,0
+EN010118,Longfield Solar Farm,Post-decision,decision,2023-04-18,2023-07-18,2023-06-26,complete,69,-22,0
+EN010119,North Falls Offshore Wind Farm,Post-decision,acceptance,2024-07-26,2024-08-23,2024-08-22,complete,27,-1,0
+EN010119,North Falls Offshore Wind Farm,Post-decision,examination,2025-01-28,2025-07-28,2025-07-28,complete,181,0,0
+EN010119,North Falls Offshore Wind Farm,Post-decision,recommendation,2025-07-28,2025-10-28,2025-10-28,complete,92,0,0
+EN010119,North Falls Offshore Wind Farm,Post-decision,decision,2025-10-28,2026-01-28,2026-05-14,complete,198,106,106
+EN010120,Drax Bioenergy with Carbon Capture and Storage Project,Post-decision,acceptance,2022-05-23,2022-06-20,2022-06-20,complete,28,0,0
+EN010120,Drax Bioenergy with Carbon Capture and Storage Project,Post-decision,examination,2023-01-17,2023-07-17,2023-07-17,complete,181,0,0
+EN010120,Drax Bioenergy with Carbon Capture and Storage Project,Post-decision,recommendation,2023-07-17,2023-10-17,2023-10-17,complete,92,0,0
+EN010120,Drax Bioenergy with Carbon Capture and Storage Project,Post-decision,decision,2023-10-17,2024-01-17,2024-01-16,complete,91,-1,0
+EN010121,Morecambe Offshore Windfarm Generation Assets,Post-decision,acceptance,2024-05-31,2024-06-28,2024-06-27,complete,27,-1,0
+EN010121,Morecambe Offshore Windfarm Generation Assets,Post-decision,examination,2024-10-23,2025-04-23,2025-04-23,complete,182,0,0
+EN010121,Morecambe Offshore Windfarm Generation Assets,Post-decision,recommendation,2025-04-23,2025-07-23,2025-07-23,complete,91,0,0
+EN010121,Morecambe Offshore Windfarm Generation Assets,Post-decision,decision,2025-07-23,2025-10-23,2025-12-01,complete,131,39,39
+EN010122,Oaklands Farm Solar Park,Post-decision,acceptance,2024-02-08,2024-03-07,2024-03-05,complete,26,-2,0
+EN010122,Oaklands Farm Solar Park,Post-decision,examination,2024-07-10,2025-01-10,2024-12-19,complete,162,-22,0
+EN010122,Oaklands Farm Solar Park,Post-decision,recommendation,2024-12-19,2025-03-19,2025-03-19,complete,90,0,0
+EN010122,Oaklands Farm Solar Park,Post-decision,decision,2025-03-19,2025-06-19,2025-06-19,complete,92,0,0
+EN010123,Heckington Fen Solar Park,Post-decision,acceptance,2023-02-15,2023-03-15,2023-03-13,complete,26,-2,0
+EN010123,Heckington Fen Solar Park,Post-decision,examination,2023-09-19,2024-03-19,2024-02-20,complete,154,-28,0
+EN010123,Heckington Fen Solar Park,Post-decision,recommendation,2024-02-20,2024-05-20,2024-05-09,complete,79,-11,0
+EN010123,Heckington Fen Solar Park,Post-decision,decision,2024-05-09,2024-08-09,2025-01-24,complete,260,168,168
+EN010125,Dogger Bank South Offshore Wind Farms,Post-decision,acceptance,2024-06-12,2024-07-10,2024-07-10,complete,28,0,0
+EN010125,Dogger Bank South Offshore Wind Farms,Post-decision,examination,2025-01-14,2025-07-14,2025-07-11,complete,178,-3,0
+EN010125,Dogger Bank South Offshore Wind Farms,Post-decision,recommendation,2025-07-11,2025-10-11,2025-10-10,complete,91,-1,0
+EN010125,Dogger Bank South Offshore Wind Farms,Post-decision,decision,2025-10-10,2026-01-10,2026-05-14,complete,216,124,124
+EN010127,Mallard Pass Solar Project,Post-decision,acceptance,2022-11-24,2022-12-22,2022-12-21,complete,27,-1,0
+EN010127,Mallard Pass Solar Project,Post-decision,examination,2023-05-16,2023-11-16,2023-11-16,complete,184,0,0
+EN010127,Mallard Pass Solar Project,Post-decision,recommendation,2023-11-16,2024-02-16,2024-02-16,complete,92,0,0
+EN010127,Mallard Pass Solar Project,Post-decision,decision,2024-02-16,2024-05-16,2024-07-12,complete,147,57,57
+EN010128,Cory Decarbonisation Project,Post-decision,acceptance,2024-03-21,2024-04-18,2024-04-18,complete,28,0,0
+EN010128,Cory Decarbonisation Project,Post-decision,examination,2024-11-06,2025-05-06,2025-05-05,complete,180,-1,0
+EN010128,Cory Decarbonisation Project,Post-decision,recommendation,2025-05-05,2025-08-05,2025-08-05,complete,92,0,0
+EN010128,Cory Decarbonisation Project,Post-decision,decision,2025-08-05,2025-11-05,2025-11-05,complete,92,0,0
+EN010129,Slough Multifuel Extension Project,Post-decision,acceptance,2022-09-30,2022-10-28,2022-10-26,complete,26,-2,0
+EN010129,Slough Multifuel Extension Project,Post-decision,examination,2023-02-21,2023-08-21,2023-06-26,complete,125,-56,0
+EN010129,Slough Multifuel Extension Project,Post-decision,recommendation,2023-06-26,2023-09-26,2023-09-11,complete,77,-15,0
+EN010129,Slough Multifuel Extension Project,Post-decision,decision,2023-09-11,2023-12-11,2023-11-28,complete,78,-13,0
+EN010130,Outer Dowsing Offshore Wind (Generating Station),Post-decision,acceptance,2024-03-19,2024-04-16,2024-04-16,complete,28,0,0
+EN010130,Outer Dowsing Offshore Wind (Generating Station),Post-decision,examination,2024-10-10,2025-04-10,2025-04-10,complete,182,0,0
+EN010130,Outer Dowsing Offshore Wind (Generating Station),Post-decision,recommendation,2025-04-10,2025-07-10,2025-07-10,complete,91,0,0
+EN010130,Outer Dowsing Offshore Wind (Generating Station),Post-decision,decision,2025-07-10,2025-10-10,2026-02-10,complete,215,123,123
+EN010131,Gate Burton Energy Park,Post-decision,acceptance,2023-01-27,2023-02-24,2023-02-22,complete,26,-2,0
+EN010131,Gate Burton Energy Park,Post-decision,examination,2023-07-04,2024-01-04,2024-01-04,complete,184,0,0
+EN010131,Gate Burton Energy Park,Post-decision,recommendation,2024-01-04,2024-04-04,2024-04-04,complete,91,0,0
+EN010131,Gate Burton Energy Park,Post-decision,decision,2024-04-04,2024-07-04,2024-07-12,complete,99,8,8
+EN010132,West Burton Solar Project,Post-decision,acceptance,2023-03-21,2023-04-18,2023-04-18,complete,28,0,0
+EN010132,West Burton Solar Project,Post-decision,examination,2023-11-08,2024-05-08,2024-05-08,complete,182,0,0
+EN010132,West Burton Solar Project,Post-decision,recommendation,2024-05-08,2024-08-08,2024-08-08,complete,92,0,0
+EN010132,West Burton Solar Project,Post-decision,decision,2024-08-08,2024-11-08,2025-01-24,complete,169,77,77
+EN010133,Cottam Solar Project,Post-decision,acceptance,2023-01-12,2023-02-09,2023-02-09,complete,28,0,0
+EN010133,Cottam Solar Project,Post-decision,examination,2023-09-05,2024-03-05,2024-03-05,complete,182,0,0
+EN010133,Cottam Solar Project,Post-decision,recommendation,2024-03-05,2024-06-05,2024-06-05,complete,92,0,0
+EN010133,Cottam Solar Project,Post-decision,decision,2024-06-05,2024-09-05,2024-09-05,complete,92,0,0
+EN010135,Stonestreet Green Solar,Post-decision,acceptance,2024-06-11,2024-07-09,2024-07-09,complete,28,0,0
+EN010135,Stonestreet Green Solar,Post-decision,examination,2024-11-19,2025-05-19,2025-05-19,complete,181,0,0
+EN010135,Stonestreet Green Solar,Post-decision,recommendation,2025-05-19,2025-08-19,2025-08-11,complete,84,-8,0
+EN010135,Stonestreet Green Solar,Post-decision,decision,2025-08-11,2025-11-11,2025-10-23,complete,73,-19,0
+EN010136,Morgan Offshore Wind Project: Generation Assets,Post-decision,acceptance,2024-04-24,2024-05-22,2024-05-17,complete,23,-5,0
+EN010136,Morgan Offshore Wind Project: Generation Assets,Post-decision,examination,2024-09-10,2025-03-10,2025-03-10,complete,181,0,0
+EN010136,Morgan Offshore Wind Project: Generation Assets,Post-decision,recommendation,2025-03-10,2025-06-10,2025-05-29,complete,80,-12,0
+EN010136,Morgan Offshore Wind Project: Generation Assets,Post-decision,decision,2025-05-29,2025-08-29,2025-08-29,complete,92,0,0
+EN010137,Mona Offshore Wind Farm,Post-decision,acceptance,2024-02-22,2024-03-21,2024-03-21,complete,28,0,0
+EN010137,Mona Offshore Wind Farm,Post-decision,examination,2024-07-16,2025-01-16,2025-01-16,complete,184,0,0
+EN010137,Mona Offshore Wind Farm,Post-decision,recommendation,2025-01-16,2025-04-16,2025-04-16,complete,90,0,0
+EN010137,Mona Offshore Wind Farm,Post-decision,decision,2025-04-16,2025-07-16,2025-07-04,complete,79,-12,0
+EN010138,Rivenhall IWMF and Energy Centre,Post-decision,acceptance,2023-11-10,2023-12-08,2023-12-08,complete,28,0,0
+EN010138,Rivenhall IWMF and Energy Centre,Post-decision,examination,2024-04-09,2024-10-09,2024-07-29,complete,111,-72,0
+EN010138,Rivenhall IWMF and Energy Centre,Post-decision,recommendation,2024-07-29,2024-10-29,2024-10-02,complete,65,-27,0
+EN010138,Rivenhall IWMF and Energy Centre,Post-decision,decision,2024-10-02,2025-01-02,2024-12-19,complete,78,-14,0
+EN010139,Byers Gill Solar,Post-decision,acceptance,2024-02-09,2024-03-08,2024-03-08,complete,28,0,0
+EN010139,Byers Gill Solar,Post-decision,examination,2024-07-23,2025-01-23,2025-01-23,complete,184,0,0
+EN010139,Byers Gill Solar,Post-decision,recommendation,2025-01-23,2025-04-23,2025-04-23,complete,90,0,0
+EN010139,Byers Gill Solar,Post-decision,decision,2025-04-23,2025-07-23,2025-07-23,complete,91,0,0
+EN010140,Helios Renewable Energy Project,Post-decision,acceptance,2024-07-02,2024-07-30,2024-07-30,complete,28,0,0
+EN010140,Helios Renewable Energy Project,Post-decision,examination,2024-12-03,2025-06-03,2025-06-03,complete,182,0,0
+EN010140,Helios Renewable Energy Project,Post-decision,recommendation,2025-06-03,2025-09-03,2025-09-03,complete,92,0,0
+EN010140,Helios Renewable Energy Project,Post-decision,decision,2025-09-03,2025-12-03,2025-12-03,complete,91,0,0
+EN010141,East Park Energy,Decision,acceptance,2025-10-03,2025-10-31,2025-10-30,complete,27,-1,0
+EN010141,East Park Energy,Decision,examination,2026-03-17,2026-09-17,2026-09-16,complete,183,-1,0
+EN010141,East Park Energy,Decision,recommendation,2026-09-16,2026-12-16,2026-11-26,complete,71,-20,0
+EN010141,East Park Energy,Decision,decision,2026-11-26,2027-02-26,,running,1,-91,0
+EN010142,Tillbridge Solar Project,Post-decision,acceptance,2024-04-10,2024-05-08,2024-05-08,complete,28,0,0
+EN010142,Tillbridge Solar Project,Post-decision,examination,2024-10-15,2025-04-15,2025-04-15,complete,182,0,0
+EN010142,Tillbridge Solar Project,Post-decision,recommendation,2025-04-15,2025-07-15,2025-07-14,complete,90,-1,0
+EN010142,Tillbridge Solar Project,Post-decision,decision,2025-07-14,2025-10-14,2025-10-14,complete,92,0,0
+EN010143,East Yorkshire Solar Farm,Post-decision,acceptance,2023-11-21,2023-12-19,2023-12-19,complete,28,0,0
+EN010143,East Yorkshire Solar Farm,Post-decision,examination,2024-05-21,2024-11-21,2024-11-21,complete,184,0,0
+EN010143,East Yorkshire Solar Farm,Post-decision,recommendation,2024-11-21,2025-02-21,2025-02-17,complete,88,-4,0
+EN010143,East Yorkshire Solar Farm,Post-decision,decision,2025-02-17,2025-05-17,2025-05-09,complete,81,-8,0
+EN010147,Botley West Solar Farm,Post-decision,acceptance,2024-11-15,2024-12-13,2024-12-13,complete,28,0,0
+EN010147,Botley West Solar Farm,Post-decision,examination,2025-05-13,2025-11-13,2025-11-13,complete,184,0,0
+EN010147,Botley West Solar Farm,Post-decision,recommendation,2025-11-13,2026-02-13,2026-02-10,complete,89,-3,0
+EN010147,Botley West Solar Farm,Post-decision,decision,2026-02-10,2026-05-10,2026-11-10,complete,273,184,184
+EN010148,Tween Bridge Solar Farm,Recommendation,acceptance,2025-08-26,2025-09-23,2025-09-23,complete,28,0,0
+EN010148,Tween Bridge Solar Farm,Recommendation,examination,2026-04-14,2026-10-14,2026-10-12,complete,181,-2,0
+EN010148,Tween Bridge Solar Farm,Recommendation,recommendation,2026-10-12,2027-01-12,,running,46,-46,0
+EN010149,Springwell Solar Farm,Post-decision,acceptance,2024-11-20,2024-12-18,2024-12-18,complete,28,0,0
+EN010149,Springwell Solar Farm,Post-decision,examination,2025-05-07,2025-11-07,2025-10-08,complete,154,-30,0
+EN010149,Springwell Solar Farm,Post-decision,recommendation,2025-10-08,2026-01-08,2026-01-08,complete,92,0,0
+EN010149,Springwell Solar Farm,Post-decision,decision,2026-01-08,2026-04-08,2026-04-08,complete,90,0,0
+EN010151,Beacon Fen Energy Park,Post-decision,acceptance,2025-04-08,2025-05-06,2025-05-01,complete,23,-5,0
+EN010151,Beacon Fen Energy Park,Post-decision,examination,2025-09-23,2026-03-23,2026-02-23,complete,153,-28,0
+EN010151,Beacon Fen Energy Park,Post-decision,recommendation,2026-02-23,2026-05-23,2026-05-22,complete,88,-1,0
+EN010151,Beacon Fen Energy Park,Post-decision,decision,2026-05-22,2026-08-22,2026-08-21,complete,91,-1,0
+EN010152,Fenwick Solar Farm,Post-decision,acceptance,2024-11-01,2024-11-29,2024-11-29,complete,28,0,0
+EN010152,Fenwick Solar Farm,Post-decision,examination,2025-03-19,2025-09-19,2025-09-03,complete,168,-16,0
+EN010152,Fenwick Solar Farm,Post-decision,recommendation,2025-09-03,2025-12-03,2025-11-18,complete,76,-15,0
+EN010152,Fenwick Solar Farm,Post-decision,decision,2025-11-18,2026-02-18,2026-02-18,complete,92,0,0
+EN010153,Frodsham Solar,Post-decision,acceptance,2025-05-30,2025-06-27,2025-06-27,complete,28,0,0
+EN010153,Frodsham Solar,Post-decision,examination,2025-12-02,2026-06-02,2026-04-30,complete,149,-33,0
+EN010153,Frodsham Solar,Post-decision,recommendation,2026-04-30,2026-07-30,2026-07-29,complete,90,-1,0
+EN010153,Frodsham Solar,Post-decision,decision,2026-07-29,2026-10-29,2026-10-27,complete,90,-2,0
+EN010154,Fosse Green Energy,Decision,acceptance,2025-07-18,2025-08-15,2025-08-15,complete,28,0,0
+EN010154,Fosse Green Energy,Decision,examination,2026-01-06,2026-07-06,2026-07-06,complete,181,0,0
+EN010154,Fosse Green Energy,Decision,recommendation,2026-07-06,2026-10-06,2026-10-06,complete,92,0,0
+EN010154,Fosse Green Energy,Decision,decision,2026-10-06,2027-01-06,,running,52,-40,0
+EN010155,Dean Moor Solar Farm,Post-decision,acceptance,2025-03-26,2025-04-23,2025-04-15,complete,20,-8,0
+EN010155,Dean Moor Solar Farm,Post-decision,examination,2025-07-22,2026-01-22,2026-01-05,complete,167,-17,0
+EN010155,Dean Moor Solar Farm,Post-decision,recommendation,2026-01-05,2026-04-05,2026-04-02,complete,87,-3,0
+EN010155,Dean Moor Solar Farm,Post-decision,decision,2026-04-02,2026-07-02,2026-07-02,complete,91,0,0
+EN010157,Peartree Hill Solar Farm,Post-decision,acceptance,2025-02-21,2025-03-21,2025-03-21,complete,28,0,0
+EN010157,Peartree Hill Solar Farm,Post-decision,examination,2025-07-22,2026-01-22,2026-01-06,complete,168,-16,0
+EN010157,Peartree Hill Solar Farm,Post-decision,recommendation,2026-01-06,2026-04-06,2026-04-02,complete,86,-4,0
+EN010157,Peartree Hill Solar Farm,Post-decision,decision,2026-04-02,2026-07-02,2026-07-02,complete,91,0,0
+EN010158,Rosefield Solar Farm,Decision,acceptance,2025-09-26,2025-10-24,2025-10-23,complete,27,-1,0
+EN010158,Rosefield Solar Farm,Decision,examination,2026-02-24,2026-08-24,2026-08-24,complete,181,0,0
+EN010158,Rosefield Solar Farm,Decision,recommendation,2026-08-24,2026-11-24,2026-11-23,complete,91,-1,0
+EN010158,Rosefield Solar Farm,Decision,decision,2026-11-23,2027-02-23,,running,4,-88,0
+EN010159,One Earth Solar Farm,Post-decision,acceptance,2025-02-27,2025-03-27,2025-03-27,complete,28,0,0
+EN010159,One Earth Solar Farm,Post-decision,examination,2025-07-08,2026-01-08,2026-01-08,complete,184,0,0
+EN010159,One Earth Solar Farm,Post-decision,recommendation,2026-01-08,2026-04-08,2026-04-08,complete,90,0,0
+EN010159,One Earth Solar Farm,Post-decision,decision,2026-04-08,2026-07-08,2026-07-08,complete,91,0,0
+EN010162,Great North Road Solar and Biodiversity Park,Post-decision,acceptance,2025-06-27,2025-07-25,2025-07-22,complete,25,-3,0
+EN010162,Great North Road Solar and Biodiversity Park,Post-decision,examination,2025-11-26,2026-05-26,2026-04-28,complete,153,-28,0
+EN010162,Great North Road Solar and Biodiversity Park,Post-decision,recommendation,2026-04-28,2026-07-28,2026-07-28,complete,91,0,0
+EN010162,Great North Road Solar and Biodiversity Park,Post-decision,decision,2026-07-28,2026-10-28,2026-10-27,complete,91,-1,0
+EN010163,Steeple Renewables Project,Post-decision,acceptance,2025-05-14,2025-06-11,2025-06-11,complete,28,0,0
+EN010163,Steeple Renewables Project,Post-decision,examination,2025-11-11,2026-05-11,2026-04-10,complete,150,-31,0
+EN010163,Steeple Renewables Project,Post-decision,recommendation,2026-04-10,2026-07-10,2026-07-10,complete,91,0,0
+EN010163,Steeple Renewables Project,Post-decision,decision,2026-07-10,2026-10-10,2026-10-09,complete,91,-1,0
+EN010165,Kingsway Solar Farm,Acceptance,acceptance,2026-10-30,2026-11-27,,running,28,0,0
+EN010166,Connah’s Quay Low Carbon Power Project,Decision,acceptance,2025-08-05,2025-09-02,2025-08-28,complete,23,-5,0
+EN010166,Connah’s Quay Low Carbon Power Project,Decision,examination,2026-01-13,2026-07-13,2026-06-09,complete,147,-34,0
+EN010166,Connah’s Quay Low Carbon Power Project,Decision,recommendation,2026-06-09,2026-09-09,2026-09-09,complete,92,0,0
+EN010166,Connah’s Quay Low Carbon Power Project,Decision,decision,2026-09-09,2026-12-09,,running,79,-12,0
+EN010168,Lime Down Solar Project,Recommendation,acceptance,2025-09-19,2025-10-17,2025-10-17,complete,28,0,0
+EN010168,Lime Down Solar Project,Recommendation,examination,2026-04-21,2026-10-21,2026-10-22,complete,184,1,1
+EN010168,Lime Down Solar Project,Recommendation,recommendation,2026-10-22,2027-01-22,,running,36,-56,0
+EN010169,Meridian Solar Farm,Examination,acceptance,2026-03-20,2026-04-17,2026-04-15,complete,26,-2,0
+EN010169,Meridian Solar Farm,Examination,examination,2026-09-08,2027-03-08,,running,80,-101,0
+EN010170,Green Hill Solar Farm,Post-decision,acceptance,2025-05-23,2025-06-20,2025-06-19,complete,27,-1,0
+EN010170,Green Hill Solar Farm,Post-decision,examination,2025-10-21,2026-04-21,2026-04-10,complete,171,-11,0
+EN010170,Green Hill Solar Farm,Post-decision,recommendation,2026-04-10,2026-07-10,2026-07-08,complete,89,-2,0
+EN010170,Green Hill Solar Farm,Post-decision,decision,2026-07-08,2026-10-08,2026-10-08,complete,92,0,0
+EN0110001,The Keadby Next Generation Power Station Project,Decision,acceptance,2025-08-29,2025-09-26,2025-09-22,complete,24,-4,0
+EN0110001,The Keadby Next Generation Power Station Project,Decision,examination,2026-01-20,2026-07-20,2026-06-19,complete,150,-31,0
+EN0110001,The Keadby Next Generation Power Station Project,Decision,recommendation,2026-06-19,2026-09-19,2026-08-06,complete,48,-44,0
+EN0110001,The Keadby Next Generation Power Station Project,Decision,decision,2026-08-06,2026-11-06,,running,113,21,21
+EN0110012,Light Valley Solar,Examination,acceptance,2026-02-10,2026-03-10,2026-03-09,complete,27,-1,0
+EN0110012,Light Valley Solar,Examination,examination,2026-07-28,2027-01-28,,running,122,-62,0
+EN0110013,The Droves Solar Farm,Recommendation,acceptance,2025-11-19,2025-12-17,2025-12-16,complete,27,-1,0
+EN0110013,The Droves Solar Farm,Recommendation,examination,2026-05-06,2026-11-06,2026-11-06,complete,184,0,0
+EN0110013,The Droves Solar Farm,Recommendation,recommendation,2026-11-06,2027-02-06,,running,21,-71,0
+EN0110014,East Pye Solar,Examination,acceptance,2026-03-05,2026-04-02,2026-04-02,complete,28,0,0
+EN0110014,East Pye Solar,Examination,examination,2026-09-15,2027-03-15,,running,73,-108,0
+EN0110020,Whitestone Solar Farm,Examination,acceptance,2026-06-10,2026-07-08,2026-07-03,complete,23,-5,0
+EN0110020,Whitestone Solar Farm,Examination,examination,2026-11-10,2027-05-10,,running,17,-164,0
+EN0110025,Lighthouse Green Fuels Project,Pre-examination,acceptance,2026-09-21,2026-10-19,2026-10-16,complete,25,-3,0
+EN020001,Hinkley Point C Connection,Post-decision,acceptance,2014-05-28,2014-06-25,2014-06-19,complete,22,-6,0
+EN020001,Hinkley Point C Connection,Post-decision,examination,2015-01-19,2015-07-19,2015-07-19,complete,181,0,0
+EN020001,Hinkley Point C Connection,Post-decision,recommendation,2015-07-19,2015-10-19,2015-10-19,complete,92,0,0
+EN020001,Hinkley Point C Connection,Post-decision,decision,2015-10-19,2016-01-19,2016-01-19,complete,92,0,0
+EN020002,Bramford to Twinstead,Post-decision,acceptance,2023-04-27,2023-05-25,2023-05-23,complete,26,-2,0
+EN020002,Bramford to Twinstead,Post-decision,examination,2023-09-12,2024-03-12,2024-03-12,complete,182,0,0
+EN020002,Bramford to Twinstead,Post-decision,recommendation,2024-03-12,2024-06-12,2024-06-12,complete,92,0,0
+EN020002,Bramford to Twinstead,Post-decision,decision,2024-06-12,2024-09-12,2024-09-12,complete,92,0,0
+EN020003,Kings Lynn B Connection Project,Post-decision,acceptance,2012-07-27,2012-08-24,2012-08-21,complete,25,-3,0
+EN020003,Kings Lynn B Connection Project,Post-decision,examination,2013-01-11,2013-07-11,2013-07-10,complete,180,-1,0
+EN020003,Kings Lynn B Connection Project,Post-decision,recommendation,2013-07-10,2013-10-10,2013-10-10,complete,92,0,0
+EN020003,Kings Lynn B Connection Project,Post-decision,decision,2013-10-10,2014-01-10,2013-12-18,complete,69,-23,0
+EN020009,North London (Electricity Line) Reinforcement,Post-decision,acceptance,2012-08-30,2012-09-27,2012-09-27,complete,28,0,0
+EN020009,North London (Electricity Line) Reinforcement,Post-decision,examination,2013-04-24,2013-10-24,2013-10-23,complete,182,-1,0
+EN020009,North London (Electricity Line) Reinforcement,Post-decision,recommendation,2013-10-23,2014-01-23,2014-01-23,complete,92,0,0
+EN020009,North London (Electricity Line) Reinforcement,Post-decision,decision,2014-01-23,2014-04-23,2014-04-16,complete,83,-7,0
+EN020014,North Wales Wind Farms Connection,Post-decision,acceptance,2015-03-20,2015-04-17,2015-04-17,complete,28,0,0
+EN020014,North Wales Wind Farms Connection,Post-decision,examination,2015-07-28,2016-01-28,2016-01-28,complete,184,0,0
+EN020014,North Wales Wind Farms Connection,Post-decision,recommendation,2016-01-28,2016-04-28,2016-04-28,complete,91,0,0
+EN020014,North Wales Wind Farms Connection,Post-decision,decision,2016-04-28,2016-07-28,2016-07-28,complete,91,0,0
+EN020016,Brechfa Forest Connection,Post-decision,acceptance,2015-05-29,2015-06-26,2015-06-24,complete,26,-2,0
+EN020016,Brechfa Forest Connection,Post-decision,examination,2015-10-07,2016-04-07,2016-04-06,complete,182,-1,0
+EN020016,Brechfa Forest Connection,Post-decision,recommendation,2016-04-06,2016-07-06,2016-07-06,complete,91,0,0
+EN020016,Brechfa Forest Connection,Post-decision,decision,2016-07-06,2016-10-06,2016-10-06,complete,92,0,0
+EN020017,Richborough Connection Project,Post-decision,acceptance,2016-01-14,2016-02-11,2016-02-11,complete,28,0,0
+EN020017,Richborough Connection Project,Post-decision,examination,2016-06-08,2016-12-08,2016-12-08,complete,183,0,0
+EN020017,Richborough Connection Project,Post-decision,recommendation,2016-12-08,2017-03-08,2017-03-08,complete,90,0,0
+EN020017,Richborough Connection Project,Post-decision,decision,2017-03-08,2017-06-08,2017-08-03,complete,148,56,56
+EN020019,Triton Knoll Electrical System,Post-decision,acceptance,2015-04-24,2015-05-22,2015-05-21,complete,27,-1,0
+EN020019,Triton Knoll Electrical System,Post-decision,examination,2015-09-03,2016-03-03,2016-03-03,complete,182,0,0
+EN020019,Triton Knoll Electrical System,Post-decision,recommendation,2016-03-03,2016-06-03,2016-06-03,complete,92,0,0
+EN020019,Triton Knoll Electrical System,Post-decision,decision,2016-06-03,2016-09-03,2016-09-03,complete,92,0,0
+EN020021,Reinforcement to North Shropshire Electricity Distribution Network,Post-decision,acceptance,2018-11-12,2018-12-10,2018-12-10,complete,28,0,0
+EN020021,Reinforcement to North Shropshire Electricity Distribution Network,Post-decision,examination,2019-03-20,2019-09-20,2019-09-20,complete,184,0,0
+EN020021,Reinforcement to North Shropshire Electricity Distribution Network,Post-decision,recommendation,2019-09-20,2019-12-20,2019-12-20,complete,91,0,0
+EN020021,Reinforcement to North Shropshire Electricity Distribution Network,Post-decision,decision,2019-12-20,2020-03-20,2020-03-20,complete,91,0,0
+EN020022,AQUIND Interconnector,Decision,acceptance,2019-11-14,2019-12-12,2019-12-12,complete,28,0,0
+EN020022,AQUIND Interconnector,Decision,examination,2020-09-08,2021-03-08,2021-03-08,complete,181,0,0
+EN020022,AQUIND Interconnector,Decision,recommendation,2021-03-08,2021-06-08,2021-06-08,complete,92,0,0
+EN020022,AQUIND Interconnector,Decision,decision,2021-06-08,2021-09-08,,running,1998,1906,1906
+EN020024,Yorkshire GREEN,Post-decision,acceptance,2022-11-15,2022-12-13,2022-12-08,complete,23,-5,0
+EN020024,Yorkshire GREEN,Post-decision,examination,2023-03-22,2023-09-22,2023-09-15,complete,177,-7,0
+EN020024,Yorkshire GREEN,Post-decision,recommendation,2023-09-15,2023-12-15,2023-12-14,complete,90,-1,0
+EN020024,Yorkshire GREEN,Post-decision,decision,2023-12-14,2024-03-14,2024-03-14,complete,91,0,0
+EN020026,Sea Link,Post-decision,acceptance,2025-03-27,2025-04-24,2025-04-23,complete,27,-1,0
+EN020026,Sea Link,Post-decision,examination,2025-11-05,2026-05-05,2026-05-05,complete,181,0,0
+EN020026,Sea Link,Post-decision,recommendation,2026-05-05,2026-08-05,2026-07-30,complete,86,-6,0
+EN020026,Sea Link,Post-decision,decision,2026-07-30,2026-10-30,2026-10-30,complete,92,0,0
+EN020027,Norwich to Tilbury,Decision,acceptance,2025-08-29,2025-09-26,2025-09-26,complete,28,0,0
+EN020027,Norwich to Tilbury,Decision,examination,2026-02-10,2026-08-10,2026-08-10,complete,181,0,0
+EN020027,Norwich to Tilbury,Decision,recommendation,2026-08-10,2026-11-10,2026-11-10,complete,92,0,0
+EN020027,Norwich to Tilbury,Decision,decision,2026-11-10,2027-02-10,,running,17,-75,0
+EN020032,Morgan and Morecambe Offshore Wind Farms Transmission Assets,Post-decision,acceptance,2024-10-21,2024-11-18,2024-11-18,complete,28,0,0
+EN020032,Morgan and Morecambe Offshore Wind Farms Transmission Assets,Post-decision,examination,2025-04-29,2025-10-29,2025-10-29,complete,183,0,0
+EN020032,Morgan and Morecambe Offshore Wind Farms Transmission Assets,Post-decision,recommendation,2025-10-29,2026-01-29,2026-01-29,complete,92,0,0
+EN020032,Morgan and Morecambe Offshore Wind Farms Transmission Assets,Post-decision,decision,2026-01-29,2026-04-29,2026-09-14,complete,228,138,138
+EN020034,North Humber to High Marnham,Pre-examination,acceptance,2026-10-16,2026-11-13,2026-11-12,complete,27,-1,0
+EN0210003,Eastern Green Link 3 and Eastern Green Link 4,Acceptance,acceptance,2026-10-30,2026-11-27,,running,28,0,0
+EN030001,Preesall Saltfield Underground Gas Storage,Post-decision,acceptance,2011-12-01,2011-12-29,2011-12-23,complete,22,-6,0
+EN030001,Preesall Saltfield Underground Gas Storage,Post-decision,examination,2012-04-24,2012-10-24,2012-10-24,complete,183,0,0
+EN030001,Preesall Saltfield Underground Gas Storage,Post-decision,recommendation,2012-10-24,2013-01-24,2013-01-22,complete,90,-2,0
+EN030001,Preesall Saltfield Underground Gas Storage,Post-decision,decision,2013-01-22,2013-04-22,2015-07-17,complete,906,816,816
+EN030002,Keuper Gas Storage Project,Post-decision,acceptance,2015-11-24,2015-12-22,2015-12-22,complete,28,0,0
+EN030002,Keuper Gas Storage Project,Post-decision,examination,2016-03-16,2016-09-16,2016-09-16,complete,184,0,0
+EN030002,Keuper Gas Storage Project,Post-decision,recommendation,2016-09-16,2016-12-16,2016-12-15,complete,90,-1,0
+EN030002,Keuper Gas Storage Project,Post-decision,decision,2016-12-15,2017-03-15,2017-03-15,complete,90,0,0
+EN060001,Willington C Gas Pipeline,Post-decision,acceptance,2013-07-30,2013-08-27,2013-08-22,complete,23,-5,0
+EN060001,Willington C Gas Pipeline,Post-decision,examination,2014-01-10,2014-07-10,2014-07-02,complete,173,-8,0
+EN060001,Willington C Gas Pipeline,Post-decision,recommendation,2014-07-02,2014-10-02,2014-10-02,complete,92,0,0
+EN060001,Willington C Gas Pipeline,Post-decision,decision,2014-10-02,2015-01-02,2014-12-17,complete,76,-16,0
+EN060004,River Humber Gas Pipeline Replacement Project,Post-decision,acceptance,2015-04-15,2015-05-13,2015-05-12,complete,27,-1,0
+EN060004,River Humber Gas Pipeline Replacement Project,Post-decision,examination,2015-09-09,2016-03-09,2016-03-07,complete,180,-2,0
+EN060004,River Humber Gas Pipeline Replacement Project,Post-decision,recommendation,2016-03-07,2016-06-07,2016-05-27,complete,81,-11,0
+EN060004,River Humber Gas Pipeline Replacement Project,Post-decision,decision,2016-05-27,2016-08-27,2016-08-25,complete,90,-2,0
+EN070001,Yorkshire and Humber CCS Cross Country Pipeline,Post-decision,acceptance,2014-06-18,2014-07-16,2014-07-16,complete,28,0,0
+EN070001,Yorkshire and Humber CCS Cross Country Pipeline,Post-decision,examination,2014-11-19,2015-05-19,2015-05-19,complete,181,0,0
+EN070001,Yorkshire and Humber CCS Cross Country Pipeline,Post-decision,recommendation,2015-05-19,2015-08-19,2015-08-19,complete,92,0,0
+EN070001,Yorkshire and Humber CCS Cross Country Pipeline,Post-decision,decision,2015-08-19,2015-11-19,2017-01-11,complete,511,419,419
+EN070003,Thorpe Marsh Gas Pipeline,Post-decision,acceptance,2014-11-20,2014-12-18,2014-12-12,complete,22,-6,0
+EN070003,Thorpe Marsh Gas Pipeline,Post-decision,examination,2015-04-22,2015-10-22,2015-09-07,complete,138,-45,0
+EN070003,Thorpe Marsh Gas Pipeline,Post-decision,recommendation,2015-09-07,2015-12-07,2015-12-07,complete,91,0,0
+EN070003,Thorpe Marsh Gas Pipeline,Post-decision,decision,2015-12-07,2016-03-07,2016-03-03,complete,87,-4,0
+EN070005,Southampton to London Pipeline Project,Post-decision,acceptance,2019-05-14,2019-06-11,2019-06-11,complete,28,0,0
+EN070005,Southampton to London Pipeline Project,Post-decision,examination,2019-10-09,2020-04-09,2020-04-09,complete,183,0,0
+EN070005,Southampton to London Pipeline Project,Post-decision,recommendation,2020-04-09,2020-07-09,2020-07-07,complete,89,-2,0
+EN070005,Southampton to London Pipeline Project,Post-decision,decision,2020-07-07,2020-10-07,2020-10-07,complete,92,0,0
+EN070007,HyNet Carbon Dioxide Pipeline,Post-decision,acceptance,2022-10-03,2022-10-31,2022-10-31,complete,28,0,0
+EN070007,HyNet Carbon Dioxide Pipeline,Post-decision,examination,2023-03-20,2023-09-20,2023-09-20,complete,184,0,0
+EN070007,HyNet Carbon Dioxide Pipeline,Post-decision,recommendation,2023-09-20,2023-12-20,2023-12-20,complete,91,0,0
+EN070007,HyNet Carbon Dioxide Pipeline,Post-decision,decision,2023-12-20,2024-03-20,2024-03-20,complete,91,0,0
+EN070008,Viking CCS Pipeline,Post-decision,acceptance,2023-10-23,2023-11-20,2023-11-17,complete,25,-3,0
+EN070008,Viking CCS Pipeline,Post-decision,examination,2024-03-26,2024-09-26,2024-09-26,complete,184,0,0
+EN070008,Viking CCS Pipeline,Post-decision,recommendation,2024-09-26,2024-12-26,2024-12-05,complete,70,-21,0
+EN070008,Viking CCS Pipeline,Post-decision,decision,2024-12-05,2025-03-05,2025-04-09,complete,125,35,35
+EN070009,H2Teesside,Withdrawn,acceptance,2024-03-25,2024-04-22,2024-04-22,complete,28,0,0
+EN070009,H2Teesside,Withdrawn,examination,2024-08-28,2025-02-28,2025-02-28,complete,184,0,0
+EN070009,H2Teesside,Withdrawn,recommendation,2025-02-28,2025-05-28,2025-05-28,complete,89,0,0
+EN070009,H2Teesside,Withdrawn,decision,2025-05-28,2025-08-28,,withdrawn,187,95,95
+TR010002,A556 Knutsford to Bowdon Scheme,Post-decision,acceptance,2013-04-24,2013-05-22,2013-05-17,complete,23,-5,0
+TR010002,A556 Knutsford to Bowdon Scheme,Post-decision,examination,2013-09-03,2014-03-03,2014-03-03,complete,181,0,0
+TR010002,A556 Knutsford to Bowdon Scheme,Post-decision,recommendation,2014-03-03,2014-06-03,2014-06-02,complete,91,-1,0
+TR010002,A556 Knutsford to Bowdon Scheme,Post-decision,decision,2014-06-02,2014-09-02,2014-08-28,complete,87,-5,0
+TR010006,M20 Junction 10A,Post-decision,acceptance,2016-07-19,2016-08-16,2016-08-11,complete,23,-5,0
+TR010006,M20 Junction 10A,Post-decision,examination,2016-12-02,2017-06-02,2017-06-02,complete,182,0,0
+TR010006,M20 Junction 10A,Post-decision,recommendation,2017-06-02,2017-09-02,2017-09-01,complete,91,-1,0
+TR010006,M20 Junction 10A,Post-decision,decision,2017-09-01,2017-12-01,2017-12-01,complete,91,0,0
+TR010007,A160 - A180 Port of Immingham Improvement,Post-decision,acceptance,2014-01-08,2014-02-05,2014-01-27,complete,19,-9,0
+TR010007,A160 - A180 Port of Immingham Improvement,Post-decision,examination,2014-04-24,2014-10-24,2014-09-04,complete,133,-50,0
+TR010007,A160 - A180 Port of Immingham Improvement,Post-decision,recommendation,2014-09-04,2014-12-04,2014-11-06,complete,63,-28,0
+TR010007,A160 - A180 Port of Immingham Improvement,Post-decision,decision,2014-11-06,2015-02-06,2015-02-04,complete,90,-2,0
+TR010008,Heysham to M6 Link Road,Post-decision,acceptance,2011-12-06,2012-01-03,2011-12-23,complete,17,-11,0
+TR010008,Heysham to M6 Link Road,Post-decision,examination,2012-04-04,2012-10-04,2012-09-20,complete,169,-14,0
+TR010008,Heysham to M6 Link Road,Post-decision,recommendation,2012-09-20,2012-12-20,2012-12-19,complete,90,-1,0
+TR010008,Heysham to M6 Link Road,Post-decision,decision,2012-12-19,2013-03-19,2013-03-19,complete,90,0,0
+TR010009,M1 Junction 10a Grade Separation - Luton,Post-decision,acceptance,2012-06-29,2012-07-27,2012-07-27,complete,28,0,0
+TR010009,M1 Junction 10a Grade Separation - Luton,Post-decision,examination,2012-11-15,2013-05-15,2013-05-13,complete,179,-2,0
+TR010009,M1 Junction 10a Grade Separation - Luton,Post-decision,recommendation,2013-05-13,2013-08-13,2013-08-13,complete,92,0,0
+TR010009,M1 Junction 10a Grade Separation - Luton,Post-decision,decision,2013-08-13,2013-11-13,2013-10-30,complete,78,-14,0
+TR010010,Morpeth Northern Bypass,Post-decision,acceptance,2013-07-15,2013-08-12,2013-08-07,complete,23,-5,0
+TR010010,Morpeth Northern Bypass,Post-decision,examination,2014-01-15,2014-07-15,2014-07-15,complete,181,0,0
+TR010010,Morpeth Northern Bypass,Post-decision,recommendation,2014-07-15,2014-10-15,2014-10-14,complete,91,-1,0
+TR010010,Morpeth Northern Bypass,Post-decision,decision,2014-10-14,2015-01-14,2015-01-12,complete,90,-2,0
+TR010011,Woodside Link Houghton Regis Bedfordshire,Post-decision,acceptance,2013-05-14,2013-06-11,2013-06-11,complete,28,0,0
+TR010011,Woodside Link Houghton Regis Bedfordshire,Post-decision,examination,2013-10-08,2014-04-08,2014-04-04,complete,178,-4,0
+TR010011,Woodside Link Houghton Regis Bedfordshire,Post-decision,recommendation,2014-04-04,2014-07-04,2014-07-04,complete,91,0,0
+TR010011,Woodside Link Houghton Regis Bedfordshire,Post-decision,decision,2014-07-04,2014-10-04,2014-09-30,complete,88,-4,0
+TR010014,A30 Temple to Higher Carblake Improvement,Post-decision,acceptance,2013-08-15,2013-09-12,2013-09-09,complete,25,-3,0
+TR010014,A30 Temple to Higher Carblake Improvement,Post-decision,examination,2014-02-06,2014-08-06,2014-08-06,complete,181,0,0
+TR010014,A30 Temple to Higher Carblake Improvement,Post-decision,recommendation,2014-08-06,2014-11-06,2014-11-06,complete,92,0,0
+TR010014,A30 Temple to Higher Carblake Improvement,Post-decision,decision,2014-11-06,2015-02-06,2015-02-05,complete,91,-1,0
+TR010015,Norwich Northern Distributor Road (NDR),Post-decision,acceptance,2014-01-07,2014-02-04,2014-02-04,complete,28,0,0
+TR010015,Norwich Northern Distributor Road (NDR),Post-decision,examination,2014-06-02,2014-12-02,2014-12-02,complete,183,0,0
+TR010015,Norwich Northern Distributor Road (NDR),Post-decision,recommendation,2014-12-02,2015-03-02,2015-03-02,complete,90,0,0
+TR010015,Norwich Northern Distributor Road (NDR),Post-decision,decision,2015-03-02,2015-06-02,2015-06-02,complete,92,0,0
+TR010016,A63 Castle Street Improvement-Hull,Post-decision,acceptance,2018-09-20,2018-10-18,2018-10-18,complete,28,0,0
+TR010016,A63 Castle Street Improvement-Hull,Post-decision,examination,2019-03-26,2019-09-26,2019-09-26,complete,184,0,0
+TR010016,A63 Castle Street Improvement-Hull,Post-decision,recommendation,2019-09-26,2019-12-26,2019-12-24,complete,89,-2,0
+TR010016,A63 Castle Street Improvement-Hull,Post-decision,decision,2019-12-24,2020-03-24,2020-05-28,complete,156,65,65
+TR010017,A19/A1058 Coast Road Junction Improvement,Post-decision,acceptance,2014-11-14,2014-12-12,2014-12-03,complete,19,-9,0
+TR010017,A19/A1058 Coast Road Junction Improvement,Post-decision,examination,2015-02-24,2015-08-24,2015-07-30,complete,156,-25,0
+TR010017,A19/A1058 Coast Road Junction Improvement,Post-decision,recommendation,2015-07-30,2015-10-30,2015-10-30,complete,92,0,0
+TR010017,A19/A1058 Coast Road Junction Improvement,Post-decision,decision,2015-10-30,2016-01-30,2016-01-28,complete,90,-2,0
+TR010018,A14 Cambridge to Huntingdon Improvement Scheme,Post-decision,acceptance,2014-12-31,2015-01-28,2015-01-27,complete,27,-1,0
+TR010018,A14 Cambridge to Huntingdon Improvement Scheme,Post-decision,examination,2015-05-13,2015-11-13,2015-11-13,complete,184,0,0
+TR010018,A14 Cambridge to Huntingdon Improvement Scheme,Post-decision,recommendation,2015-11-13,2016-02-13,2016-02-11,complete,90,-2,0
+TR010018,A14 Cambridge to Huntingdon Improvement Scheme,Post-decision,decision,2016-02-11,2016-05-11,2016-05-11,complete,90,0,0
+TR010019,M4 Junctions 3 to 12 Smart Motorway,Post-decision,acceptance,2015-03-30,2015-04-27,2015-04-27,complete,28,0,0
+TR010019,M4 Junctions 3 to 12 Smart Motorway,Post-decision,examination,2015-09-03,2016-03-03,2016-03-03,complete,182,0,0
+TR010019,M4 Junctions 3 to 12 Smart Motorway,Post-decision,recommendation,2016-03-03,2016-06-03,2016-06-03,complete,92,0,0
+TR010019,M4 Junctions 3 to 12 Smart Motorway,Post-decision,decision,2016-06-03,2016-09-03,2016-09-02,complete,91,-1,0
+TR010020,A19 / A184 Testos Junction Improvement,Post-decision,acceptance,2017-07-14,2017-08-11,2017-08-10,complete,27,-1,0
+TR010020,A19 / A184 Testos Junction Improvement,Post-decision,examination,2017-11-14,2018-05-14,2018-03-26,complete,132,-49,0
+TR010020,A19 / A184 Testos Junction Improvement,Post-decision,recommendation,2018-03-26,2018-06-26,2018-06-21,complete,87,-5,0
+TR010020,A19 / A184 Testos Junction Improvement,Post-decision,decision,2018-06-21,2018-09-21,2018-09-12,complete,83,-9,0
+TR010021,Silvertown Tunnel,Post-decision,acceptance,2016-05-03,2016-05-31,2016-05-31,complete,28,0,0
+TR010021,Silvertown Tunnel,Post-decision,examination,2016-10-11,2017-04-11,2017-04-11,complete,182,0,0
+TR010021,Silvertown Tunnel,Post-decision,recommendation,2017-04-11,2017-07-11,2017-07-11,complete,91,0,0
+TR010021,Silvertown Tunnel,Post-decision,decision,2017-07-11,2017-10-11,2018-05-10,complete,303,211,211
+TR010022,A38 Derby Junctions,Post-decision,acceptance,2019-04-23,2019-05-21,2019-05-21,complete,28,0,0
+TR010022,A38 Derby Junctions,Post-decision,examination,2019-10-08,2020-04-08,2020-07-08,complete,274,91,91
+TR010022,A38 Derby Junctions,Post-decision,recommendation,2020-07-08,2020-10-08,2020-10-08,complete,92,0,0
+TR010022,A38 Derby Junctions,Post-decision,decision,2020-10-08,2021-01-08,2023-08-17,complete,1043,951,951
+TR010023,Lake Lothing Third Crossing,Post-decision,acceptance,2018-07-13,2018-08-10,2018-08-09,complete,27,-1,0
+TR010023,Lake Lothing Third Crossing,Post-decision,examination,2018-12-05,2019-06-05,2019-06-05,complete,182,0,0
+TR010023,Lake Lothing Third Crossing,Post-decision,recommendation,2019-06-05,2019-09-05,2019-09-05,complete,92,0,0
+TR010023,Lake Lothing Third Crossing,Post-decision,decision,2019-09-05,2019-12-05,2020-04-30,complete,238,147,147
+TR010024,A19 Downhill Lane Junction Improvement,Post-decision,acceptance,2019-01-25,2019-02-22,2019-02-22,complete,28,0,0
+TR010024,A19 Downhill Lane Junction Improvement,Post-decision,examination,2019-08-13,2020-02-13,2020-01-17,complete,157,-27,0
+TR010024,A19 Downhill Lane Junction Improvement,Post-decision,recommendation,2020-01-17,2020-04-17,2020-04-17,complete,91,0,0
+TR010024,A19 Downhill Lane Junction Improvement,Post-decision,decision,2020-04-17,2020-07-17,2020-07-16,complete,90,-1,0
+TR010025,A303 Stonehenge,Post-decision,acceptance,2018-10-19,2018-11-16,2018-11-16,complete,28,0,0
+TR010025,A303 Stonehenge,Post-decision,examination,2019-04-02,2019-10-02,2019-10-02,complete,183,0,0
+TR010025,A303 Stonehenge,Post-decision,recommendation,2019-10-02,2020-01-02,2020-01-02,complete,92,0,0
+TR010025,A303 Stonehenge,Post-decision,decision,2020-01-02,2020-04-02,2023-07-14,complete,1289,1198,1198
+TR010026,A30 Chiverton to Carland Cross Scheme,Post-decision,acceptance,2018-08-30,2018-09-27,2018-09-27,complete,28,0,0
+TR010026,A30 Chiverton to Carland Cross Scheme,Post-decision,examination,2019-02-06,2019-08-06,2019-08-06,complete,181,0,0
+TR010026,A30 Chiverton to Carland Cross Scheme,Post-decision,recommendation,2019-08-06,2019-11-06,2019-11-06,complete,92,0,0
+TR010026,A30 Chiverton to Carland Cross Scheme,Post-decision,decision,2019-11-06,2020-02-06,2020-02-06,complete,92,0,0
+TR010027,M42 Junction 6 Improvement,Post-decision,acceptance,2019-01-02,2019-01-30,2019-01-30,complete,28,0,0
+TR010027,M42 Junction 6 Improvement,Post-decision,examination,2019-05-21,2019-11-21,2019-11-21,complete,184,0,0
+TR010027,M42 Junction 6 Improvement,Post-decision,recommendation,2019-11-21,2020-02-21,2020-02-21,complete,92,0,0
+TR010027,M42 Junction 6 Improvement,Post-decision,decision,2020-02-21,2020-05-21,2020-05-21,complete,90,0,0
+TR010029,M25 junction 28 improvements,Post-decision,acceptance,2020-05-27,2020-06-24,2020-06-24,complete,28,0,0
+TR010029,M25 junction 28 improvements,Post-decision,examination,2021-01-07,2021-07-07,2021-07-07,complete,181,0,0
+TR010029,M25 junction 28 improvements,Post-decision,recommendation,2021-07-07,2021-10-07,2021-09-16,complete,71,-21,0
+TR010029,M25 junction 28 improvements,Post-decision,decision,2021-09-16,2021-12-16,2022-05-16,complete,242,151,151
+TR010030,M25 junction 10/A3 Wisley interchange improvement,Post-decision,acceptance,2019-06-19,2019-07-17,2019-07-17,complete,28,0,0
+TR010030,M25 junction 10/A3 Wisley interchange improvement,Post-decision,examination,2019-11-12,2020-05-12,2020-07-12,complete,243,61,61
+TR010030,M25 junction 10/A3 Wisley interchange improvement,Post-decision,recommendation,2020-07-12,2020-10-12,2020-10-12,complete,92,0,0
+TR010030,M25 junction 10/A3 Wisley interchange improvement,Post-decision,decision,2020-10-12,2021-01-12,2022-05-12,complete,577,485,485
+TR010031,A1 Birtley to Coal House Improvement Scheme,Post-decision,acceptance,2019-08-14,2019-09-11,2019-09-10,complete,27,-1,0
+TR010031,A1 Birtley to Coal House Improvement Scheme,Post-decision,examination,2020-01-21,2020-07-21,2020-07-21,complete,182,0,0
+TR010031,A1 Birtley to Coal House Improvement Scheme,Post-decision,recommendation,2020-07-21,2020-10-21,2020-10-21,complete,92,0,0
+TR010031,A1 Birtley to Coal House Improvement Scheme,Post-decision,decision,2020-10-21,2021-01-21,2021-01-19,complete,90,-2,0
+TR010032,Lower Thames Crossing,Post-decision,acceptance,2022-10-31,2022-11-28,2022-11-28,complete,28,0,0
+TR010032,Lower Thames Crossing,Post-decision,examination,2023-06-20,2023-12-20,2023-12-20,complete,183,0,0
+TR010032,Lower Thames Crossing,Post-decision,recommendation,2023-12-20,2024-03-20,2024-03-20,complete,91,0,0
+TR010032,Lower Thames Crossing,Post-decision,decision,2024-03-20,2024-06-20,2025-03-25,complete,370,278,278
+TR010034,A57 Link Roads (previously known as Trans Pennine Upgrade Programme),Post-decision,acceptance,2021-06-28,2021-07-26,2021-07-26,complete,28,0,0
+TR010034,A57 Link Roads (previously known as Trans Pennine Upgrade Programme),Post-decision,examination,2021-11-17,2022-05-17,2022-05-16,complete,180,-1,0
+TR010034,A57 Link Roads (previously known as Trans Pennine Upgrade Programme),Post-decision,recommendation,2022-05-16,2022-08-16,2022-08-16,complete,92,0,0
+TR010034,A57 Link Roads (previously known as Trans Pennine Upgrade Programme),Post-decision,decision,2022-08-16,2022-11-16,2022-11-16,complete,92,0,0
+TR010035,A585 Windy Harbour to Skippool Improvement Scheme,Post-decision,acceptance,2018-10-29,2018-11-26,2018-11-26,complete,28,0,0
+TR010035,A585 Windy Harbour to Skippool Improvement Scheme,Post-decision,examination,2019-04-09,2019-10-09,2019-10-09,complete,183,0,0
+TR010035,A585 Windy Harbour to Skippool Improvement Scheme,Post-decision,recommendation,2019-10-09,2020-01-09,2020-01-09,complete,92,0,0
+TR010035,A585 Windy Harbour to Skippool Improvement Scheme,Post-decision,decision,2020-01-09,2020-04-09,2020-04-09,complete,91,0,0
+TR010036,A303 Sparkford to Ilchester Dualling,Post-decision,acceptance,2018-07-27,2018-08-24,2018-08-23,complete,27,-1,0
+TR010036,A303 Sparkford to Ilchester Dualling,Post-decision,examination,2018-12-12,2019-06-12,2019-06-12,complete,182,0,0
+TR010036,A303 Sparkford to Ilchester Dualling,Post-decision,recommendation,2019-06-12,2019-09-12,2019-09-12,complete,92,0,0
+TR010036,A303 Sparkford to Ilchester Dualling,Post-decision,decision,2019-09-12,2019-12-12,2021-01-29,complete,505,414,414
+TR010037,A47 - A11 Thickthorn Junction,Post-decision,acceptance,2021-03-31,2021-04-28,2021-04-28,complete,28,0,0
+TR010037,A47 - A11 Thickthorn Junction,Post-decision,examination,2021-09-23,2022-03-23,2022-03-23,complete,181,0,0
+TR010037,A47 - A11 Thickthorn Junction,Post-decision,recommendation,2022-03-23,2022-06-23,2022-06-20,complete,89,-3,0
+TR010037,A47 - A11 Thickthorn Junction,Post-decision,decision,2022-06-20,2022-09-20,2022-10-14,complete,116,24,24
+TR010038,A47 North Tuddenham to Easton,Post-decision,acceptance,2021-03-15,2021-04-12,2021-04-12,complete,28,0,0
+TR010038,A47 North Tuddenham to Easton,Post-decision,examination,2021-08-12,2022-02-12,2022-02-12,complete,184,0,0
+TR010038,A47 North Tuddenham to Easton,Post-decision,recommendation,2022-02-12,2022-05-12,2022-05-12,complete,89,0,0
+TR010038,A47 North Tuddenham to Easton,Post-decision,decision,2022-05-12,2022-08-12,2022-08-12,complete,92,0,0
+TR010039,A47 Wansford to Sutton,Post-decision,acceptance,2021-07-05,2021-08-02,2021-08-02,complete,28,0,0
+TR010039,A47 Wansford to Sutton,Post-decision,examination,2022-01-11,2022-07-11,2022-07-11,complete,181,0,0
+TR010039,A47 Wansford to Sutton,Post-decision,recommendation,2022-07-11,2022-10-11,2022-10-11,complete,92,0,0
+TR010039,A47 Wansford to Sutton,Post-decision,decision,2022-10-11,2023-01-11,2023-02-17,complete,129,37,37
+TR010040,A47 Blofield to North Burlingham,Post-decision,acceptance,2020-12-30,2021-01-27,2021-01-27,complete,28,0,0
+TR010040,A47 Blofield to North Burlingham,Post-decision,examination,2021-06-22,2021-12-22,2021-12-22,complete,183,0,0
+TR010040,A47 Blofield to North Burlingham,Post-decision,recommendation,2021-12-22,2022-03-22,2022-03-22,complete,90,0,0
+TR010040,A47 Blofield to North Burlingham,Post-decision,decision,2022-03-22,2022-06-22,2022-06-22,complete,92,0,0
+TR010043,Great Yarmouth Third River Crossing,Post-decision,acceptance,2019-04-30,2019-05-28,2019-05-28,complete,28,0,0
+TR010043,Great Yarmouth Third River Crossing,Post-decision,examination,2019-09-24,2020-03-24,2020-03-24,complete,182,0,0
+TR010043,Great Yarmouth Third River Crossing,Post-decision,recommendation,2020-03-24,2020-06-24,2020-06-24,complete,92,0,0
+TR010043,Great Yarmouth Third River Crossing,Post-decision,decision,2020-06-24,2020-09-24,2020-09-24,complete,92,0,0
+TR010044,A428 Black Cat to Caxton Gibbet Road Improvement scheme,Post-decision,acceptance,2021-02-26,2021-03-26,2021-03-23,complete,25,-3,0
+TR010044,A428 Black Cat to Caxton Gibbet Road Improvement scheme,Post-decision,examination,2021-08-18,2022-02-18,2022-02-18,complete,184,0,0
+TR010044,A428 Black Cat to Caxton Gibbet Road Improvement scheme,Post-decision,recommendation,2022-02-18,2022-05-18,2022-05-18,complete,89,0,0
+TR010044,A428 Black Cat to Caxton Gibbet Road Improvement scheme,Post-decision,decision,2022-05-18,2022-08-18,2022-08-18,complete,92,0,0
+TR010054,M54 to M6 Link Road,Post-decision,acceptance,2020-01-31,2020-02-28,2020-02-28,complete,28,0,0
+TR010054,M54 to M6 Link Road,Post-decision,examination,2020-10-21,2021-04-21,2021-04-21,complete,182,0,0
+TR010054,M54 to M6 Link Road,Post-decision,recommendation,2021-04-21,2021-07-21,2021-07-21,complete,91,0,0
+TR010054,M54 to M6 Link Road,Post-decision,decision,2021-07-21,2021-10-21,2022-04-21,complete,274,182,182
+TR010055,M3 Junction 9 Improvement,Post-decision,acceptance,2022-11-21,2022-12-19,2022-12-15,complete,24,-4,0
+TR010055,M3 Junction 9 Improvement,Post-decision,examination,2023-05-16,2023-11-16,2023-11-16,complete,184,0,0
+TR010055,M3 Junction 9 Improvement,Post-decision,recommendation,2023-11-16,2024-02-16,2024-02-16,complete,92,0,0
+TR010055,M3 Junction 9 Improvement,Post-decision,decision,2024-02-16,2024-05-16,2024-05-16,complete,90,0,0
+TR010056,A417 Missing Link,Post-decision,acceptance,2021-06-01,2021-06-29,2021-06-29,complete,28,0,0
+TR010056,A417 Missing Link,Post-decision,examination,2021-11-16,2022-05-16,2022-05-16,complete,181,0,0
+TR010056,A417 Missing Link,Post-decision,recommendation,2022-05-16,2022-08-16,2022-08-16,complete,92,0,0
+TR010056,A417 Missing Link,Post-decision,decision,2022-08-16,2022-11-16,2022-11-16,complete,92,0,0
+TR010059,A1 in Northumberland - Morpeth to Ellingham,Post-decision,acceptance,2020-07-07,2020-08-04,2020-08-04,complete,28,0,0
+TR010059,A1 in Northumberland - Morpeth to Ellingham,Post-decision,examination,2021-01-05,2021-07-05,2021-07-05,complete,181,0,0
+TR010059,A1 in Northumberland - Morpeth to Ellingham,Post-decision,recommendation,2021-07-05,2021-10-05,2021-10-05,complete,92,0,0
+TR010059,A1 in Northumberland - Morpeth to Ellingham,Post-decision,decision,2021-10-05,2022-01-05,2024-05-24,complete,962,870,870
+TR010060,A12 Chelmsford to A120 Widening Scheme,Post-decision,acceptance,2022-08-15,2022-09-12,2022-09-12,complete,28,0,0
+TR010060,A12 Chelmsford to A120 Widening Scheme,Post-decision,examination,2023-01-12,2023-07-12,2023-07-12,complete,181,0,0
+TR010060,A12 Chelmsford to A120 Widening Scheme,Post-decision,recommendation,2023-07-12,2023-10-12,2023-10-12,complete,92,0,0
+TR010060,A12 Chelmsford to A120 Widening Scheme,Post-decision,decision,2023-10-12,2024-01-12,2024-01-12,complete,92,0,0
+TR010062,A66 Northern Trans-Pennine Project,Post-decision,acceptance,2022-06-21,2022-07-19,2022-07-19,complete,28,0,0
+TR010062,A66 Northern Trans-Pennine Project,Post-decision,examination,2022-11-29,2023-05-29,2023-05-29,complete,181,0,0
+TR010062,A66 Northern Trans-Pennine Project,Post-decision,recommendation,2023-05-29,2023-08-29,2023-08-07,complete,70,-22,0
+TR010062,A66 Northern Trans-Pennine Project,Post-decision,decision,2023-08-07,2023-11-07,2024-03-07,complete,213,121,121
+TR010063,M5 Junction 10 Improvements Scheme,Post-decision,acceptance,2023-12-19,2024-01-16,2024-01-16,complete,28,0,0
+TR010063,M5 Junction 10 Improvements Scheme,Post-decision,examination,2024-06-04,2024-12-04,2024-12-04,complete,183,0,0
+TR010063,M5 Junction 10 Improvements Scheme,Post-decision,recommendation,2024-12-04,2025-03-04,2025-03-04,complete,90,0,0
+TR010063,M5 Junction 10 Improvements Scheme,Post-decision,decision,2025-03-04,2025-06-04,2025-06-04,complete,92,0,0
+TR010064,M60/M62/M66 Simister Island,Post-decision,acceptance,2024-04-02,2024-04-30,2024-04-30,complete,28,0,0
+TR010064,M60/M62/M66 Simister Island,Post-decision,examination,2024-09-11,2025-03-11,2025-03-11,complete,181,0,0
+TR010064,M60/M62/M66 Simister Island,Post-decision,recommendation,2025-03-11,2025-06-11,2025-06-09,complete,90,-2,0
+TR010064,M60/M62/M66 Simister Island,Post-decision,decision,2025-06-09,2025-09-09,2025-09-09,complete,92,0,0
+TR010065,A46 Newark Bypass,Post-decision,acceptance,2024-04-26,2024-05-24,2024-05-23,complete,27,-1,0
+TR010065,A46 Newark Bypass,Post-decision,examination,2024-10-08,2025-04-08,2025-04-08,complete,182,0,0
+TR010065,A46 Newark Bypass,Post-decision,recommendation,2025-04-08,2025-07-08,2025-07-01,complete,84,-7,0
+TR010065,A46 Newark Bypass,Post-decision,decision,2025-07-01,2025-10-01,2025-10-01,complete,92,0,0
+TR010066,A46 Coventry Junctions (Walsgrave),Post-decision,acceptance,2024-11-14,2024-12-12,2024-12-12,complete,28,0,0
+TR010066,A46 Coventry Junctions (Walsgrave),Post-decision,examination,2025-05-07,2025-11-07,2025-09-15,complete,131,-53,0
+TR010066,A46 Coventry Junctions (Walsgrave),Post-decision,recommendation,2025-09-15,2025-12-15,2025-11-07,complete,53,-38,0
+TR010066,A46 Coventry Junctions (Walsgrave),Post-decision,decision,2025-11-07,2026-02-07,2026-02-04,complete,89,-3,0
+TR020001,London Luton Airport Expansion,Post-decision,acceptance,2023-02-27,2023-03-27,2023-03-27,complete,28,0,0
+TR020001,London Luton Airport Expansion,Post-decision,examination,2023-08-10,2024-02-10,2024-02-10,complete,184,0,0
+TR020001,London Luton Airport Expansion,Post-decision,recommendation,2024-02-10,2024-05-10,2024-05-10,complete,90,0,0
+TR020001,London Luton Airport Expansion,Post-decision,decision,2024-05-10,2024-08-10,2025-04-03,complete,328,236,236
+TR020002,Manston Airport,Post-decision,acceptance,2018-07-17,2018-08-14,2018-08-14,complete,28,0,0
+TR020002,Manston Airport,Post-decision,examination,2019-01-09,2019-07-09,2019-07-09,complete,181,0,0
+TR020002,Manston Airport,Post-decision,recommendation,2019-07-09,2019-10-09,2019-10-18,complete,101,9,9
+TR020002,Manston Airport,Post-decision,decision,2019-10-18,2020-01-18,2022-08-18,complete,1035,943,943
+TR020005,Gatwick Airport Northern Runway,Post-decision,acceptance,2023-07-06,2023-08-03,2023-08-03,complete,28,0,0
+TR020005,Gatwick Airport Northern Runway,Post-decision,examination,2024-02-27,2024-08-27,2024-08-27,complete,182,0,0
+TR020005,Gatwick Airport Northern Runway,Post-decision,recommendation,2024-08-27,2024-11-27,2024-11-27,complete,92,0,0
+TR020005,Gatwick Airport Northern Runway,Post-decision,decision,2024-11-27,2025-02-27,2025-09-21,complete,298,206,206
+TR030001,Able Marine Energy Park,Post-decision,acceptance,2011-12-19,2012-01-16,2012-01-12,complete,24,-4,0
+TR030001,Able Marine Energy Park,Post-decision,examination,2012-05-24,2012-11-24,2012-11-24,complete,184,0,0
+TR030001,Able Marine Energy Park,Post-decision,recommendation,2012-11-24,2013-02-24,2013-02-24,complete,92,0,0
+TR030001,Able Marine Energy Park,Post-decision,decision,2013-02-24,2013-05-24,2013-12-18,complete,297,208,208
+TR030002,York Potash Harbour Facilities Order,Post-decision,acceptance,2015-03-27,2015-04-24,2015-04-21,complete,25,-3,0
+TR030002,York Potash Harbour Facilities Order,Post-decision,examination,2015-07-21,2016-01-21,2016-01-21,complete,184,0,0
+TR030002,York Potash Harbour Facilities Order,Post-decision,recommendation,2016-01-21,2016-04-21,2016-04-20,complete,90,-1,0
+TR030002,York Potash Harbour Facilities Order,Post-decision,decision,2016-04-20,2016-07-20,2016-07-20,complete,91,0,0
+TR030003,Tilbury2,Post-decision,acceptance,2017-10-31,2017-11-28,2017-11-21,complete,21,-7,0
+TR030003,Tilbury2,Post-decision,examination,2018-02-20,2018-08-20,2018-08-20,complete,181,0,0
+TR030003,Tilbury2,Post-decision,recommendation,2018-08-20,2018-11-20,2018-11-20,complete,92,0,0
+TR030003,Tilbury2,Post-decision,decision,2018-11-20,2019-02-20,2019-02-20,complete,92,0,0
+TR030006,Able Marine Energy Park Material Change 2,Post-decision,acceptance,2021-06-25,2021-07-23,2021-07-15,complete,20,-8,0
+TR030006,Able Marine Energy Park Material Change 2,Post-decision,examination,2021-11-16,2022-05-16,2022-03-16,complete,120,-61,0
+TR030006,Able Marine Energy Park Material Change 2,Post-decision,recommendation,2022-03-16,2022-06-16,2022-05-16,complete,61,-31,0
+TR030006,Able Marine Energy Park Material Change 2,Post-decision,decision,2022-05-16,2022-08-16,2022-07-16,complete,61,-31,0
+TR030007,Immingham Eastern Ro-Ro Terminal,Post-decision,acceptance,2023-02-10,2023-03-10,2023-03-06,complete,24,-4,0
+TR030007,Immingham Eastern Ro-Ro Terminal,Post-decision,examination,2023-07-25,2024-01-25,2024-01-25,complete,184,0,0
+TR030007,Immingham Eastern Ro-Ro Terminal,Post-decision,recommendation,2024-01-25,2024-04-25,2024-04-25,complete,91,0,0
+TR030007,Immingham Eastern Ro-Ro Terminal,Post-decision,decision,2024-04-25,2024-07-25,2024-10-04,complete,162,71,71
+TR030008,Immingham Green Energy Terminal,Post-decision,acceptance,2023-09-21,2023-10-19,2023-10-19,complete,28,0,0
+TR030008,Immingham Green Energy Terminal,Post-decision,examination,2024-02-20,2024-08-20,2024-08-20,complete,182,0,0
+TR030008,Immingham Green Energy Terminal,Post-decision,recommendation,2024-08-20,2024-11-20,2024-11-06,complete,78,-14,0
+TR030008,Immingham Green Energy Terminal,Post-decision,decision,2024-11-06,2025-02-06,2025-02-06,complete,92,0,0
+TR040001,North Doncaster Rail Chord (near Shaftholme),Post-decision,acceptance,2011-06-22,2011-07-20,2011-07-19,complete,27,-1,0
+TR040001,North Doncaster Rail Chord (near Shaftholme),Post-decision,examination,2011-11-16,2012-05-16,2012-05-02,complete,168,-14,0
+TR040001,North Doncaster Rail Chord (near Shaftholme),Post-decision,recommendation,2012-05-02,2012-08-02,2012-07-31,complete,90,-2,0
+TR040001,North Doncaster Rail Chord (near Shaftholme),Post-decision,decision,2012-07-31,2012-10-31,2012-10-16,complete,77,-15,0
+TR040002,Ipswich Rail Chord,Post-decision,acceptance,2011-06-29,2011-07-27,2011-07-21,complete,22,-6,0
+TR040002,Ipswich Rail Chord,Post-decision,examination,2011-11-09,2012-05-09,2012-03-22,complete,134,-48,0
+TR040002,Ipswich Rail Chord,Post-decision,recommendation,2012-03-22,2012-06-22,2012-06-12,complete,82,-10,0
+TR040002,Ipswich Rail Chord,Post-decision,decision,2012-06-12,2012-09-12,2012-09-05,complete,85,-7,0
+TR040004,Stafford Area Improvements - Norton Bridge Railway,Post-decision,acceptance,2012-12-19,2013-01-16,2013-01-10,complete,22,-6,0
+TR040004,Stafford Area Improvements - Norton Bridge Railway,Post-decision,examination,2013-04-18,2013-10-18,2013-10-14,complete,179,-4,0
+TR040004,Stafford Area Improvements - Norton Bridge Railway,Post-decision,recommendation,2013-10-14,2014-01-14,2014-01-03,complete,81,-11,0
+TR040004,Stafford Area Improvements - Norton Bridge Railway,Post-decision,decision,2014-01-03,2014-04-03,2014-03-31,complete,87,-3,0
+TR040005,Redditch Branch Enhancement Scheme,Post-decision,acceptance,2012-09-04,2012-10-02,2012-10-01,complete,27,-1,0
+TR040005,Redditch Branch Enhancement Scheme,Post-decision,examination,2013-01-07,2013-07-07,2013-05-30,complete,143,-38,0
+TR040005,Redditch Branch Enhancement Scheme,Post-decision,recommendation,2013-05-30,2013-08-30,2013-08-02,complete,64,-28,0
+TR040005,Redditch Branch Enhancement Scheme,Post-decision,decision,2013-08-02,2013-11-02,2013-10-31,complete,90,-2,0
+TR040011,Portishead Branch Line - MetroWest Phase 1,Post-decision,acceptance,2019-11-15,2019-12-13,2019-12-12,complete,27,-1,0
+TR040011,Portishead Branch Line - MetroWest Phase 1,Post-decision,examination,2020-10-19,2021-04-19,2021-04-19,complete,182,0,0
+TR040011,Portishead Branch Line - MetroWest Phase 1,Post-decision,recommendation,2021-04-19,2021-07-19,2021-07-19,complete,91,0,0
+TR040011,Portishead Branch Line - MetroWest Phase 1,Post-decision,decision,2021-07-19,2021-10-19,2022-11-14,complete,483,391,391
+TR050001,Daventry International Rail Freight Terminal,Post-decision,acceptance,2013-02-22,2013-03-22,2013-03-20,complete,26,-2,0
+TR050001,Daventry International Rail Freight Terminal,Post-decision,examination,2013-07-08,2014-01-08,2014-01-08,complete,184,0,0
+TR050001,Daventry International Rail Freight Terminal,Post-decision,recommendation,2014-01-08,2014-04-08,2014-04-07,complete,89,-1,0
+TR050001,Daventry International Rail Freight Terminal,Post-decision,decision,2014-04-07,2014-07-07,2014-07-03,complete,87,-4,0
+TR050002,East Midlands Gateway Rail Freight Interchange,Post-decision,acceptance,2014-08-29,2014-09-26,2014-09-19,complete,21,-7,0
+TR050002,East Midlands Gateway Rail Freight Interchange,Post-decision,examination,2015-01-12,2015-07-12,2015-07-12,complete,181,0,0
+TR050002,East Midlands Gateway Rail Freight Interchange,Post-decision,recommendation,2015-07-12,2015-10-12,2015-10-12,complete,92,0,0
+TR050002,East Midlands Gateway Rail Freight Interchange,Post-decision,decision,2015-10-12,2016-01-12,2016-01-12,complete,92,0,0
+TR050005,West Midlands Interchange,Post-decision,acceptance,2018-08-03,2018-08-31,2018-08-24,complete,21,-7,0
+TR050005,West Midlands Interchange,Post-decision,examination,2019-02-27,2019-08-27,2019-08-27,complete,181,0,0
+TR050005,West Midlands Interchange,Post-decision,recommendation,2019-08-27,2019-11-27,2019-11-27,complete,92,0,0
+TR050005,West Midlands Interchange,Post-decision,decision,2019-11-27,2020-02-27,2020-05-04,complete,159,67,67
+TR050006,Northampton Gateway Rail Freight Interchange,Post-decision,acceptance,2018-05-21,2018-06-18,2018-06-15,complete,25,-3,0
+TR050006,Northampton Gateway Rail Freight Interchange,Post-decision,examination,2018-10-09,2019-04-09,2019-04-09,complete,182,0,0
+TR050006,Northampton Gateway Rail Freight Interchange,Post-decision,recommendation,2019-04-09,2019-07-09,2019-07-09,complete,91,0,0
+TR050006,Northampton Gateway Rail Freight Interchange,Post-decision,decision,2019-07-09,2019-10-09,2019-10-09,complete,92,0,0
+TR050007,Hinckley National Rail Freight Interchange,Post-decision,acceptance,2023-03-17,2023-04-14,2023-04-13,complete,27,-1,0
+TR050007,Hinckley National Rail Freight Interchange,Post-decision,examination,2023-09-12,2024-03-12,2024-03-12,complete,182,0,0
+TR050007,Hinckley National Rail Freight Interchange,Post-decision,recommendation,2024-03-12,2024-06-12,2024-06-10,complete,90,-2,0
+TR050007,Hinckley National Rail Freight Interchange,Post-decision,decision,2024-06-10,2024-09-10,2025-03-10,complete,273,181,181
+TR050008,Oxfordshire Strategic Rail Freight Interchange,Examination,acceptance,2026-03-31,2026-04-28,2026-04-28,complete,28,0,0
+TR050008,Oxfordshire Strategic Rail Freight Interchange,Examination,examination,2026-09-29,2027-03-29,,running,59,-122,0
+TR0510002,East Midlands Gateway Rail Freight Interchange Material Change,Recommendation,acceptance,2025-10-16,2025-11-13,2025-11-12,complete,27,-1,0
+TR0510002,East Midlands Gateway Rail Freight Interchange Material Change,Recommendation,examination,2026-03-10,2026-09-10,2026-09-10,complete,184,0,0
+TR0510002,East Midlands Gateway Rail Freight Interchange Material Change,Recommendation,recommendation,2026-09-10,2026-12-10,,running,78,-13,0
+WA010002,Hampshire Water Transfer and Water Recycling Project,Examination,acceptance,2026-05-28,2026-06-25,2026-06-25,complete,28,0,0
+WA010002,Hampshire Water Transfer and Water Recycling Project,Examination,examination,2026-11-11,2027-05-11,,running,16,-165,0
+WA010005,White Horse Reservoir (previously known as South East Strategic Reservoir Option),Acceptance,acceptance,2026-11-19,2026-12-17,,running,8,-20,0
+WS010001,East Northants Resource Management Facility,Post-decision,acceptance,2012-03-14,2012-04-11,2012-04-11,complete,28,0,0
+WS010001,East Northants Resource Management Facility,Post-decision,examination,2012-07-26,2013-01-26,2013-01-22,complete,180,-4,0
+WS010001,East Northants Resource Management Facility,Post-decision,recommendation,2013-01-22,2013-04-22,2013-04-22,complete,90,0,0
+WS010001,East Northants Resource Management Facility,Post-decision,decision,2013-04-22,2013-07-22,2013-07-11,complete,80,-11,0
+WS010003,Whitemoss Landfill Western Extension,Post-decision,acceptance,2013-12-20,2014-01-17,2014-01-17,complete,28,0,0
+WS010003,Whitemoss Landfill Western Extension,Post-decision,examination,2014-05-21,2014-11-21,2014-11-21,complete,184,0,0
+WS010003,Whitemoss Landfill Western Extension,Post-decision,recommendation,2014-11-21,2015-02-21,2015-02-21,complete,92,0,0
+WS010003,Whitemoss Landfill Western Extension,Post-decision,decision,2015-02-21,2015-05-21,2015-05-21,complete,89,0,0
+WS010005,East Northants Resource Management Facility Western Extension,Post-decision,acceptance,2021-09-08,2021-10-06,2021-09-24,complete,16,-12,0
+WS010005,East Northants Resource Management Facility Western Extension,Post-decision,examination,2022-02-02,2022-08-02,2022-08-02,complete,181,0,0
+WS010005,East Northants Resource Management Facility Western Extension,Post-decision,recommendation,2022-08-02,2022-11-02,2022-11-02,complete,92,0,0
+WS010005,East Northants Resource Management Facility Western Extension,Post-decision,decision,2022-11-02,2023-02-02,2023-01-23,complete,82,-10,0
+WW010001,Thames Tideway Tunnel,Post-decision,acceptance,2013-02-28,2013-03-28,2013-03-27,complete,27,-1,0
+WW010001,Thames Tideway Tunnel,Post-decision,examination,2013-09-12,2014-03-12,2014-03-12,complete,181,0,0
+WW010001,Thames Tideway Tunnel,Post-decision,recommendation,2014-03-12,2014-06-12,2014-06-12,complete,92,0,0
+WW010001,Thames Tideway Tunnel,Post-decision,decision,2014-06-12,2014-09-12,2014-09-12,complete,92,0,0
+WW010003,Cambridge Waste Water Treatment Plant Relocation,Post-decision,acceptance,2023-04-28,2023-05-26,2023-05-24,complete,26,-2,0
+WW010003,Cambridge Waste Water Treatment Plant Relocation,Post-decision,examination,2023-10-17,2024-04-17,2024-04-17,complete,183,0,0
+WW010003,Cambridge Waste Water Treatment Plant Relocation,Post-decision,recommendation,2024-04-17,2024-07-17,2024-07-12,complete,86,-5,0
+WW010003,Cambridge Waste Water Treatment Plant Relocation,Post-decision,decision,2024-07-12,2024-10-12,2025-04-08,complete,270,178,178

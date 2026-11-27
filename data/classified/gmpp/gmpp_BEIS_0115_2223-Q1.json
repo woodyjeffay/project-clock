@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:BEIS_0115_2223-Q1",
+ "input_sha": "b1590ba018a24c85",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The project's end-date remains unchanged, with the end of funding phase scheduled for 31/03/2028.",
+  "dca_commentary@2026-03-31": "The scheme continues to deliver against its objectives, with milestones being met and financial performance broadly on track. Some delays in project implementation may impact the timing of benefits realisation, but these risks are understood and are being actively managed."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

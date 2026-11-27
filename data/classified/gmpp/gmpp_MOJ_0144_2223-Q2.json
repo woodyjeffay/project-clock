@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:MOJ_0144_2223-Q2",
+ "input_sha": "d1e66c11fdbddfdf",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the project's end date at 25/26-Q4 changed from 16/12/27 to 27/10/28. This is primarily due to changes in project scope resulting in amendment of the project timeline.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25-Q4, the NISTA Delivery Confidence Assessment (DCA) has increased from Red to Amber. This is primarily due to improved time confidence following receipt of post-construction mobilisation plans."
+ },
+ "result": {
+  "blocker": "delivery_contractor",
+  "quote": "This is primarily due to changes in project scope resulting in amendment of the project timeline.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "low",
+  "rationale": "Scope change; the fixed list has no scope-change category.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

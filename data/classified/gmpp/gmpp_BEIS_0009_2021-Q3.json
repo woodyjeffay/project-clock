@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:BEIS_0009_2021-Q3",
+ "input_sha": "1ab2c1d0376ddd57",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the project's end-date at 25/26-Q4 has increased from 23-Jan-2031 to 21-Oct-2031.  This is primarily due to the following factor: Change in legislation relating to Passive Fire Protection Standards; the new requirements are more onerous than the original design specification.  Due to the required design updates a number of critical path scope packages have been impacted and subsequently the project completion date has been delayed, which remains within the P80 schedule.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 Q4, the NISTA/SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 remained at GREEN.  This is primarily due to the following factors: The Project is currently in the execution stage, being delivered by the Programme and Project Partnership (PPP,) and is showing no significant threat to the overall P80 schedule which was also supported by the annual NISTA Gate 0 review undertaken in July 2025 which gave a GREEN Delivery Confidence Assessment, noting that delivery of the project “within the P80 schedule was assessed as highly likely.\""
+ },
+ "result": {
+  "blocker": "policy_political",
+  "quote": "Change in legislation relating to Passive Fire Protection Standards; the new requirements are more onerous than the original design specification.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "medium",
+  "rationale": "Regulatory change forced design updates on the critical path.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

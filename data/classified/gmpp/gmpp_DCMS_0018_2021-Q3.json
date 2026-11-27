@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DCMS_0018_2021-Q3",
+ "input_sha": "4476882c157d4b47",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The programme's end date remains September 2031, which is the same date reported at 2024/25 Q4. Construction has progressed slightly ahead of schedule during 2025/26 and is expected to conclude in Summer 2027. Plans for the storage fit out and handover of the building are being finalised, alongside the schedule for moving collections to the new site.",
+  "dca_commentary@2026-03-31": "The Delivery Confidence Assessment (DCA) at 2025/26 Q4 is Amber, the same rating as provided at 2024/25 Q4. The contract for construction at Thames Valley Science Park was awarded at the start of the 2025/26 Financial Year and full contract works commenced on site shortly after. Construction has since progressed well, though it is felt that an Amber rating is appropriate for the programme due to the following factors:\n\n(i) A significant amount of procurement remains to be completed\n(ii) There are a number of complex dependencies which have the potential to impact programme delivery\n(iii) Even a small change to the construction schedule can have a significant impact on the phasing of programme spend"
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

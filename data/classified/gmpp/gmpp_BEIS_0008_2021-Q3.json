@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:BEIS_0008_2021-Q3",
+ "input_sha": "bfc6a0bdea131c58",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Compared to financial year 24/25-Q4, the project's end-date at 25/26-Q4 increased from 01/04/2030 to 24/06/2031. This 15 month movement is reflective of the impact of legislative changes to Passive Fire Protection standards.",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 Q4, the NISTA/SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 decreased to Amber. This is primarily due to the following factors: \n- Impact relating to the legislative changes of Passive Fire Protection standards and the implementation of the changes to the Building Safety Act (2022) following the Grenfell Tower Inquiry. The legislative changes will require a significant amount of engineering design rework and additional installation work in the new facility; the key impact is expected to be on the schedule to achieve readiness of the facility for Glove box installation. \n- The project has also been impacted by extraordinary inflation and Industrial Action. This will result in a request to DESNZ PIC for P80 cost and schedule contingency sanction relief when appropriate. This is essential to restore contingency levels necessary for project completion."
+ },
+ "result": {
+  "blocker": "policy_political",
+  "quote": "This 15 month movement is reflective of the impact of legislative changes to Passive Fire Protection standards.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "medium",
+  "rationale": "Regulatory change (fire protection standards) forced redesign; inflation and industrial action also cited.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

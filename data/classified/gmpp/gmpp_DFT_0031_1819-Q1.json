@@ -1,0 +1,17 @@
+{
+ "id": "gmpp:DFT_0031_1819-Q1",
+ "input_sha": "55b421ca0d48c518",
+ "inputs": {
+  "dca_commentary@2026-03-31": "The SRO Delivery Confidence Assessment (DCA) rating remained Green in Q4 25/26, consistent with the position reported in Q4 24/25. The A428 Black Cat to Caxton Gibbet scheme passed the halfway point of its construction phase at the start of Q3 25/26 and continues to perform in line with agreed delivery commitments.\nConstruction activity is progressing well across all key locations, including the Black Cat junction upgrade and the opening of new local junctions and route improvements. There have been no changes to the approved cost or benefits forecasts, and the scheme remains on track to deliver within the agreed funding envelope."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

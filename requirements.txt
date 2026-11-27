@@ -1,0 +1,9 @@
+requests>=2.32
+certifi
+pandas>=2.2
+openpyxl>=3.1
+odfpy>=1.4
+xlrd>=2.0
+rapidfuzz>=3.9
+pyproj>=3.6
+anthropic>=1.0

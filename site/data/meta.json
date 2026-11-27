@@ -1,0 +1,57 @@
+{
+ "built_at": "2026-11-27T00:45:55+00:00",
+ "snapshots": {
+  "pins": "2026-11-27",
+  "gmpp": "2026-03-31",
+  "repd": "2026-11-26",
+  "tec": "2026-11-23",
+  "tec_first": "2023-02-14"
+ },
+ "counts": {
+  "projects": 3489,
+  "by_source": {
+   "pins": 292,
+   "gmpp": 722,
+   "repd": 857,
+   "tec": 1618
+  },
+  "live": 2631,
+  "live_late": 596
+ },
+ "blockers": [
+  "planning_consent",
+  "ministerial_decision",
+  "legal_challenge",
+  "grid_connection",
+  "funding_spending_review",
+  "delivery_contractor",
+  "policy_political",
+  "left_portfolio_or_cancelled",
+  "unknown"
+ ],
+ "baseline_labels": {
+  "statutory_deadline": "Statutory deadline (Planning Act 2008)",
+  "applicant_forecast": "Applicant's published submission date",
+  "earlier_published_forecast": "Earliest published end date",
+  "contracted_connection_date": "Contracted grid connection date (TEC register)"
+ },
+ "sources": {
+  "pins": {
+   "name": "Planning Inspectorate: national infrastructure projects (England & Wales)",
+   "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/api/applications-download"
+  },
+  "gmpp": {
+   "name": "Government Major Projects Portfolio (NISTA, formerly IPA)",
+   "url": "https://www.gov.uk/government/collections/major-projects-data"
+  },
+  "repd": {
+   "name": "Renewable Energy Planning Database (DESNZ), projects of 50 MW and over",
+   "url": "https://www.gov.uk/government/publications/renewable-energy-planning-database-quarterly-extract"
+  },
+  "tec": {
+   "name": "NESO Transmission Entry Capacity register (grid connection queue), 50 MW and over",
+   "url": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register"
+  }
+ },
+ "gmpp_reviewed_blockers": 37
+}

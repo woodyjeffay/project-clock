@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DFT_0022_1415-Q4",
+ "input_sha": "a9f3b055f61e93c2",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The project was granted Development Consent on 25 March 2025. The project was re-baselined in October 2025 to inform Autumn Budget 2025 decision making where the Regulated Asset Base (RAB) model was selected as the preferred financing model. An Accounting Officer Assessment was undertaken to support this decision. The project remains on course to deliver as set out at Autumn Budget. We expect the existing Dartford Crossing and LTC project to move from public to private ownership in 2028. The main tunnelling phase for the LTC is expected to begin in 2028 and the target date for the road to be open for traffic is the early to mid-2030’s .",
+  "dca_commentary@2026-03-31": "Compared to financial year 24/25 Q4, the SRO Delivery Confidence Assessment (DCA) rating at 25/26 Q4 improved from Amber to Green. This is primarily due to the following factors‚ The LTC project secured additional public funding with £1.66bn in the Third Road Investment Strategy for the years 2026/27 and 2028/29 which includes the £891m announced at Autumn Budget 2025 and funding previously committed for those years. The Government also confirmed in 25/26 that the preferred finance model at this stage of the project is the Regulated Asset Base (RAB) model. This strengthens confidence in delivery and steps are being taken to prepare for a transaction with the private sector. The NISTA DCA rating for 25/26 Q4 is Amber, whilst we recognise that there are still risks to delivery, the SRO is content that sufficient mitigations were in place as of March-26 and therefore rated the DCA as Green. The project DCA is reviewed monthly. \n\nThe Outline Business Case was updated and approved by the DfT Investment Committee in October 2025. This marks the transition from full public sector funding to a future private sector RAB model, with the private sector to deliver the remainder of the scheme and take on Dartford Crossing operations in 2028. The DfT team working on the project has expanded to reflect the new work required on legislation and regulation, and the SRO role during 25/26 moved from National Highways to DfT to reflect this broader scope."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

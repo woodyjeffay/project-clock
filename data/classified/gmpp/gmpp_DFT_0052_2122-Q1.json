@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DFT_0052_2122-Q1",
+ "input_sha": "195d257b3f1e496b",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "Future stages of the railway and delivery of the full Oxford-Cambridge service are subject to an application for a Development Consent Order (DCO) - the application is targeted for submission in 2027. Full completion of the project is planned for the mid-late 2030s. In line with the Government’s ambitions to speed up delivery of major infrastructure projects, certain parts of the project will now be accelerated to be delivered ahead of the mid-2030s, including a new ECML station at Tempsford and EWR services between Oxford and Stewartby serving the new Universal Studios Theme Park in Bedfordshire.",
+  "dca_commentary@2026-03-31": "The assessment remains ‘Amber’. The April 2025 announcement of a Universal Destinations & Experiences (UDX) theme park to open near Bedford in 2031 has necessitated additional design work as set out in the Autumn Announcement in November 2025. Updated scope for the project has been set out in the final route-wide consultation in April 2026 and will subject to approval of the Development Consent Order and Full Business Case."
+ },
+ "result": {
+  "blocker": "planning_consent",
+  "quote": "Future stages of the railway and delivery of the full Oxford-Cambridge service are subject to an application for a Development Consent Order (DCO) - the application is targeted for submission in 2027.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "medium",
+  "rationale": "Completion depends on a DCO not yet applied for; theme-park design changes also cited.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

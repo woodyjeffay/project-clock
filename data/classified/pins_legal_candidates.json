@@ -1,0 +1,934 @@
+[
+ {
+  "ref": "EN020022",
+  "name": "AQUIND Interconnector",
+  "decision_overrun_days": 1905,
+  "decision_date": null,
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020022/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN020022/project-updates__223433.html",
+  "updates_parsed": 108,
+  "hits": [
+   {
+    "update_date": "25 March 2024",
+    "sentence": "The Secretary of State can confirm that no decision has been made on the re-determination of the application and the error has been corrected.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "9 February 2024",
+    "sentence": "The Secretary of State has today issued a letter (PDF, 76KB) to all Interested Parties setting a deadline for the Ministry of Defence to submit its representations to the re-determination.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "26 January 2024",
+    "sentence": "The Secretary of State has today issued a letter (PDF, 72KB) to the Applicant and all Interested Parties explaining the rationale for the re-determination continuing.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "13 February 2023",
+    "sentence": "Following an Order of the High Court made on 24 January 2023, the decision of the Secretary of State dated 20 January 2022 to refuse the application by AQUIND Limited for development consent for the proposed AQUIND Interconnector Project has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "13 February 2023",
+    "sentence": "The Secretary of State will now re-determine that application.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "13 February 2023",
+    "sentence": "Further details on the re-determination will be published here in due course.",
+    "terms": [
+     "re-determin"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "TR010025",
+  "name": "A303 Stonehenge",
+  "decision_overrun_days": 1198,
+  "decision_date": "2023-07-14",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010025/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010025/project-updates.html",
+  "updates_parsed": 65,
+  "hits": [
+   {
+    "update_date": "17 March 2026",
+    "sentence": "The Secretary of State for Transport has made an Order to revoke the A303 Amesbury to Berwick Down Development Consent Order 2023.",
+    "terms": [
+     "revok"
+    ]
+   },
+   {
+    "update_date": "22 October 2025",
+    "sentence": "The Secretary of State for Transport proposes to make an order to revoke the A303 (Amesbury to Berwick Down) Development Consent Order 2023.",
+    "terms": [
+     "revok"
+    ]
+   },
+   {
+    "update_date": "14 July 2023",
+    "sentence": "For further information please refer to the following decision documentation: Planning Inspectorate’s notification of decision letter (PDF, 153KB) Secretary of State for the Department of Transport Decision Letter (PDF, 1MB) Development Consent Order as made by the Secretary of State (PDF, 1MB) Examining Authority’s Recommendation Report (PDF, 3MB) and Appendix (PDF, 3MB) Regulation 31 Notice (PDF, 84KB) Habitats Regulations Assessment (PDF, 847KB) Late Representations and other correspondence received during the redetermination period, which have been taken into account by the Secretary of State in re-determining the application, will be published as soon as possible.",
+    "terms": [
+     "re-determin",
+     "redetermin"
+    ]
+   },
+   {
+    "update_date": "30 November 2021",
+    "sentence": "Following the High Court’s Order dated 30 July 2021 quashing the decision to grant development consent for the A303 Amesbury to Berwick Down, the Secretary of State has issued his Statement of Matters (PDF, 162KB) and invites the Applicant to make further representations for the purposes of the re-determination of the application by 23:59 on 11 January 2022.",
+    "terms": [
+     "high court",
+     "quash",
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "10 August 2021",
+    "sentence": "Following an Order of the High Court made on 30 July 2021 the decision of the Secretary of State dated 12 November 2020 to grant the application by Highways England for development consent for the proposed A303 Amesbury to Berwick Down has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "10 August 2021",
+    "sentence": "The Secretary of State must now re-determine that application.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "10 August 2021",
+    "sentence": "Further details on the re-determination process will be published here in due course.",
+    "terms": [
+     "re-determin"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "TR010022",
+  "name": "A38 Derby Junctions",
+  "decision_overrun_days": 951,
+  "decision_date": "2023-08-17",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010022/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010022/project-updates.html",
+  "updates_parsed": 65,
+  "hits": [
+   {
+    "update_date": "2 August 2021",
+    "sentence": "Following the High Court’s Order dated 8 July 2021 quashing the decision to grant development consent for the A38 Derby Junctions scheme, the Secretary of State has issued his Statement of Matters (PDF, 154KB) and invites the Applicant to make further representations for the purposes of the re-determination of the application by 23:59 on 31 August 2021.",
+    "terms": [
+     "high court",
+     "quash",
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "8 July 2021",
+    "sentence": "Following an Order of the High Court issued on 8 July 2021, the decision of the Secretary of State dated 8 January 2021 to grant the application by Highways England for development consent for the proposed A38 Derby Junctions has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "8 July 2021",
+    "sentence": "The Secretary of State will now re-determine that application.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "8 July 2021",
+    "sentence": "Further details on the re-determination process will be published here in due course.",
+    "terms": [
+     "re-determin"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "TR020002",
+  "name": "Manston Airport",
+  "decision_overrun_days": 943,
+  "decision_date": "2022-08-18",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020002/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR020002/project-updates.html",
+  "updates_parsed": 61,
+  "hits": [
+   {
+    "update_date": "7 April 2022",
+    "sentence": "The responses to the Secretary of State’s third consultation for the purposes of his re-determination of the application to upgrade and reopen Manston Airport has been published.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "12 January 2022",
+    "sentence": "The responses to the Secretary of State's second consultation for the purposes of his re-determination of the application to upgrade and reopen Manston Airport has been published.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "21 October 2021",
+    "sentence": "The Secretary of State has now issued a letter (PDF, 176 KB) to the Applicant and Interested Parties inviting comments on the independent aviation assessor's draft report (PDF, 3 MB), the suite of responses to his first consultation and other representations deemed relevant for the purposes of the re-determination of the application.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "30 July 2021",
+    "sentence": "The suite of responses to the Secretary of State’s first consultation for the purposes of his re-determination of the application to upgrade and reopen Manston Airport has been published.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "29 June 2021",
+    "sentence": "The Secretary of State has responded (PDF, 125 KB) to a query seeking further information (PDF, 268 KB) on the redetermination process and has refused a request for an extension to the deadline for responses.",
+    "terms": [
+     "redetermin"
+    ]
+   },
+   {
+    "update_date": "11 June 2021",
+    "sentence": "Following the High Court’s Order dated 15 February 2021 quashing the decision to grant development consent for the upgrade and reopening of Manston Airport, the Secretary of State has issued his 'Statement of Matters' (PDF, 179 KB) and invites Interested Parties to submit further representations for the purposes of his re-determination of the application.",
+    "terms": [
+     "high court",
+     "quash",
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "16 February 2021",
+    "sentence": "Following an Order of the High Court made on 15 February 2021 the decision of the Secretary of State dated 9 July 2020 to grant the application by RiverOak Strategic Partners Ltd for development consent for the proposed redevelopment of Manston Airport has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "16 February 2021",
+    "sentence": "The Secretary of State must now re-determine that application.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "16 February 2021",
+    "sentence": "Further details on the re-determination process will be published here in due course.",
+    "terms": [
+     "re-determin"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "TR010059",
+  "name": "A1 in Northumberland - Morpeth to Ellingham",
+  "decision_overrun_days": 870,
+  "decision_date": "2024-05-24",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010059/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010059/project-updates.html",
+  "updates_parsed": 104,
+  "hits": [
+   {
+    "update_date": "13 November 2025",
+    "sentence": "The Secretary of State for Transport has made an order to revoke the A1 in Northumberland: Morpeth to Ellingham Development Consent Order 2024.",
+    "terms": [
+     "revok"
+    ]
+   },
+   {
+    "update_date": "7 August 2025",
+    "sentence": "The Secretary of State for Transport proposes to make an order to revoke the A1 in Northumberland: Morpeth to Ellingham Development Consent Order 2024.",
+    "terms": [
+     "revok"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "EN030001",
+  "name": "Preesall Saltfield Underground Gas Storage",
+  "decision_overrun_days": 816,
+  "decision_date": "2015-07-17",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN030001/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN030001/project-updates.html",
+  "updates_parsed": 1,
+  "hits": []
+ },
+ {
+  "ref": "EN010079",
+  "name": "Norfolk Vanguard",
+  "decision_overrun_days": 794,
+  "decision_date": "2022-02-11",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010079/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010079/project-updates.html",
+  "updates_parsed": 96,
+  "hits": [
+   {
+    "update_date": "4 June 2021",
+    "sentence": "Responses to the request for information following the High Court decision to quash the Norfolk Vanguard Offshore Wind Farm Order 2020 have been published.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "30 April 2021",
+    "sentence": "Following the High Court’s decision to quash the Norfolk Vanguard Offshore Wind Farm Order 2020, a letter inviting comments (PDF, 207 KB) from all Interested Parties has been published.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "11 March 2021",
+    "sentence": "Following an Order of the High Court made on 18 February 2021, the decision of the Secretary of State dated 1 July 2020 to grant the application by Norfolk Vanguard Limited for development consent for the proposed Norfolk Vanguard Offshore Wind Farm has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "11 March 2021",
+    "sentence": "The Secretary of State will now re-determine that application.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "11 March 2021",
+    "sentence": "Further details on the re-determination process will be published here in due course.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "24 February 2021",
+    "sentence": "Following an Order of the High Court made on 18 February 2021, the decision of the Secretary of State dated 1 July 2020 to grant the application by Norfolk Vanguard Limited for development consent for the proposed Norfolk Vanguard Offshore Wind Farm has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "18 February 2021",
+    "sentence": "Following an Order of the High Court made on 18 February 2021 the decision of the Secretary of State dated 1 July 2020 to grant the application by Norfolk Vanguard Limited for development consent for the proposed Norfolk Vanguard Offshore Wind Farm has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "18 February 2021",
+    "sentence": "The Secretary of State must now re-determine that application.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "18 February 2021",
+    "sentence": "Further details on the re-determination process will be published here in due course.",
+    "terms": [
+     "re-determin"
+    ]
+   },
+   {
+    "update_date": "1 July 2020",
+    "sentence": "For further information please refer to the following decision documentation: Planning Inspectorate Notification of Decision Letter Secretary of State Decision Letter Examining Authority Recommendation Report Development Consent Order as made by the Secretary of State Habitats Regulation Assessment Regulation 31 Notice NB Following an Order of the High Court made on 18 February 2021, the decision of the Secretary of State dated 1 July 2020 to grant the application by Norfolk Vanguard Limited for development consent for the proposed Norfolk Vanguard Offshore Wind Farm has been quashed.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "TR010030",
+  "name": "M25 junction 10/A3 Wisley interchange improvement",
+  "decision_overrun_days": 485,
+  "decision_date": "2022-05-12",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010030/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010030/project-updates.html",
+  "updates_parsed": 87,
+  "hits": []
+ },
+ {
+  "ref": "EN010116",
+  "name": "North Lincolnshire Green Energy Park",
+  "decision_overrun_days": 484,
+  "decision_date": "2025-03-13",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010116/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010116/project-updates.html",
+  "updates_parsed": 72,
+  "hits": []
+ },
+ {
+  "ref": "EN010007",
+  "name": "Wylfa Newydd Nuclear Power Station",
+  "decision_overrun_days": 462,
+  "decision_date": null,
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010007/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010007/project-updates.html",
+  "updates_parsed": 55,
+  "hits": []
+ },
+ {
+  "ref": "EN010080",
+  "name": "Hornsea Project Three Offshore Wind Farm",
+  "decision_overrun_days": 456,
+  "decision_date": "2020-12-31",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010080/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010080/project-updates.html",
+  "updates_parsed": 77,
+  "hits": []
+ },
+ {
+  "ref": "EN070001",
+  "name": "Yorkshire and Humber CCS Cross Country Pipeline",
+  "decision_overrun_days": 419,
+  "decision_date": "2017-01-11",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070001/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN070001/project-updates.html",
+  "updates_parsed": 8,
+  "hits": []
+ },
+ {
+  "ref": "TR010036",
+  "name": "A303 Sparkford to Ilchester Dualling",
+  "decision_overrun_days": 414,
+  "decision_date": "2021-01-29",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010036/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010036/project-updates.html",
+  "updates_parsed": 52,
+  "hits": []
+ },
+ {
+  "ref": "TR040011",
+  "name": "Portishead Branch Line - MetroWest Phase 1",
+  "decision_overrun_days": 391,
+  "decision_date": "2022-11-14",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR040011/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR040011/project-updates.html",
+  "updates_parsed": 73,
+  "hits": []
+ },
+ {
+  "ref": "EN010106",
+  "name": "Sunnica Energy Farm",
+  "decision_overrun_days": 288,
+  "decision_date": "2024-07-12",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010106/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010106/project-updates.html",
+  "updates_parsed": 99,
+  "hits": [
+   {
+    "update_date": "20 November 2025",
+    "sentence": "The previous letter and request are now revoked by the SoS and Sunnica Limited respectively.",
+    "terms": [
+     "revok"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "EN010103",
+  "name": "The Net Zero Teesside Project",
+  "decision_overrun_days": 282,
+  "decision_date": "2024-02-16",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010103/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010103/project-updates.html",
+  "updates_parsed": 93,
+  "hits": []
+ },
+ {
+  "ref": "TR010032",
+  "name": "Lower Thames Crossing",
+  "decision_overrun_days": 278,
+  "decision_date": "2025-03-25",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010032/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010032/project-updates.html",
+  "updates_parsed": 155,
+  "hits": []
+ },
+ {
+  "ref": "EN010095",
+  "name": "Boston Alternative Energy Facility (BAEF)",
+  "decision_overrun_days": 272,
+  "decision_date": "2023-07-06",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010095/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010095/project-updates.html",
+  "updates_parsed": 58,
+  "hits": []
+ },
+ {
+  "ref": "EN010087",
+  "name": "Norfolk Boreas",
+  "decision_overrun_days": 242,
+  "decision_date": "2021-12-10",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010087/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010087/project-updates.html",
+  "updates_parsed": 99,
+  "hits": [
+   {
+    "update_date": "18 May 2021",
+    "sentence": "Following the High Court’s decision to quash the Norfolk Vanguard Offshore Wind Farm Order 2020, a letter inviting comments (PDF, 207 KB) from all Interested Parties to the Norfolk Vanguard and Norfolk Boreas Examinations has been published.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "12 May 2021",
+    "sentence": "Following the High Court’s decision to quash the Norfolk Vanguard Offshore Wind Farm Order 2020, a letter inviting comments (PDF, 207 KB) from all Interested Parties to the Norfolk Vanguard and Norfolk Boreas Examinations has been published.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   },
+   {
+    "update_date": "30 April 2021",
+    "sentence": "Following the High Court’s decision to quash the Norfolk Vanguard Offshore Wind Farm Order 2020, a letter inviting comments (PDF, 207 KB) from all Interested Parties to the Norfolk Vanguard and Norfolk Boreas Examinations has been published.",
+    "terms": [
+     "high court",
+     "quash"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "TR020001",
+  "name": "London Luton Airport Expansion",
+  "decision_overrun_days": 236,
+  "decision_date": "2025-04-03",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020001/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR020001/project-updates.html",
+  "updates_parsed": 95,
+  "hits": []
+ },
+ {
+  "ref": "TR010021",
+  "name": "Silvertown Tunnel",
+  "decision_overrun_days": 211,
+  "decision_date": "2018-05-10",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010021/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010021/project-updates.html",
+  "updates_parsed": 10,
+  "hits": []
+ },
+ {
+  "ref": "TR030001",
+  "name": "Able Marine Energy Park",
+  "decision_overrun_days": 208,
+  "decision_date": "2013-12-18",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030001/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR030001/project-updates.html",
+  "updates_parsed": 74,
+  "hits": []
+ },
+ {
+  "ref": "TR020005",
+  "name": "Gatwick Airport Northern Runway",
+  "decision_overrun_days": 206,
+  "decision_date": "2025-09-21",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020005/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR020005/project-updates.html",
+  "updates_parsed": 111,
+  "hits": []
+ },
+ {
+  "ref": "EN010147",
+  "name": "Botley West Solar Farm",
+  "decision_overrun_days": 184,
+  "decision_date": "2026-11-10",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010147/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010147/project-updates.html",
+  "updates_parsed": 59,
+  "hits": []
+ },
+ {
+  "ref": "TR010054",
+  "name": "M54 to M6 Link Road",
+  "decision_overrun_days": 182,
+  "decision_date": "2022-04-21",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010054/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010054/project-updates.html",
+  "updates_parsed": 66,
+  "hits": []
+ },
+ {
+  "ref": "TR050007",
+  "name": "Hinckley National Rail Freight Interchange",
+  "decision_overrun_days": 181,
+  "decision_date": "2025-03-10",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050007/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR050007/project-updates.html",
+  "updates_parsed": 44,
+  "hits": []
+ },
+ {
+  "ref": "WW010003",
+  "name": "Cambridge Waste Water Treatment Plant Relocation",
+  "decision_overrun_days": 178,
+  "decision_date": "2025-04-08",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WW010003/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/WW010003/project-updates.html",
+  "updates_parsed": 84,
+  "hits": []
+ },
+ {
+  "ref": "EN010084",
+  "name": "Thanet Extension Offshore Wind Farm",
+  "decision_overrun_days": 173,
+  "decision_date": "2020-06-01",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010084/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010084/project-updates.html",
+  "updates_parsed": 44,
+  "hits": []
+ },
+ {
+  "ref": "EN010123",
+  "name": "Heckington Fen Solar Park",
+  "decision_overrun_days": 168,
+  "decision_date": "2025-01-24",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010123/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010123/project-updates.html",
+  "updates_parsed": 51,
+  "hits": []
+ },
+ {
+  "ref": "TR010029",
+  "name": "M25 junction 28 improvements",
+  "decision_overrun_days": 151,
+  "decision_date": "2022-05-16",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010029/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010029/project-updates.html",
+  "updates_parsed": 79,
+  "hits": []
+ },
+ {
+  "ref": "TR010023",
+  "name": "Lake Lothing Third Crossing",
+  "decision_overrun_days": 147,
+  "decision_date": "2020-04-30",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010023/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010023/project-updates.html",
+  "updates_parsed": 36,
+  "hits": []
+ },
+ {
+  "ref": "EN010098",
+  "name": "Hornsea Project Four Offshore Wind Farm",
+  "decision_overrun_days": 140,
+  "decision_date": "2023-07-12",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010098/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010098/project-updates.html",
+  "updates_parsed": 116,
+  "hits": []
+ },
+ {
+  "ref": "EN020032",
+  "name": "Morgan and Morecambe Offshore Wind Farms Transmission Assets",
+  "decision_overrun_days": 138,
+  "decision_date": "2026-09-14",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020032/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN020032/project-updates.html",
+  "updates_parsed": 79,
+  "hits": []
+ },
+ {
+  "ref": "EN010125",
+  "name": "Dogger Bank South Offshore Wind Farms",
+  "decision_overrun_days": 124,
+  "decision_date": "2026-05-14",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010125/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010125/project-updates.html",
+  "updates_parsed": 107,
+  "hits": []
+ },
+ {
+  "ref": "EN010130",
+  "name": "Outer Dowsing Offshore Wind (Generating Station)",
+  "decision_overrun_days": 123,
+  "decision_date": "2026-02-10",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010130/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010130/project-updates.html",
+  "updates_parsed": 105,
+  "hits": []
+ },
+ {
+  "ref": "TR010062",
+  "name": "A66 Northern Trans-Pennine Project",
+  "decision_overrun_days": 121,
+  "decision_date": "2024-03-07",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010062/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010062/project-updates.html",
+  "updates_parsed": 70,
+  "hits": []
+ },
+ {
+  "ref": "EN010119",
+  "name": "North Falls Offshore Wind Farm",
+  "decision_overrun_days": 106,
+  "decision_date": "2026-05-14",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010119/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010119/project-updates.html",
+  "updates_parsed": 69,
+  "hits": []
+ },
+ {
+  "ref": "EN070009",
+  "name": "H2Teesside",
+  "decision_overrun_days": 95,
+  "decision_date": null,
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070009/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN070009/project-updates.html",
+  "updates_parsed": 77,
+  "hits": []
+ },
+ {
+  "ref": "EN010109",
+  "name": "Sheringham and Dudgeon Extension Projects",
+  "decision_overrun_days": 91,
+  "decision_date": "2024-04-17",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010109/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010109/project-updates.html",
+  "updates_parsed": 71,
+  "hits": []
+ },
+ {
+  "ref": "EN010115",
+  "name": "Five Estuaries Offshore Wind Farm",
+  "decision_overrun_days": 91,
+  "decision_date": "2025-12-17",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010115/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010115/project-updates.html",
+  "updates_parsed": 78,
+  "hits": []
+ },
+ {
+  "ref": "EN010077",
+  "name": "East Anglia ONE North Offshore Windfarm",
+  "decision_overrun_days": 84,
+  "decision_date": "2022-03-31",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010077/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010077/project-updates.html",
+  "updates_parsed": 109,
+  "hits": []
+ },
+ {
+  "ref": "EN010078",
+  "name": "East Anglia TWO Offshore Windfarm",
+  "decision_overrun_days": 84,
+  "decision_date": "2022-03-31",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010078/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010078/project-updates.html",
+  "updates_parsed": 128,
+  "hits": []
+ },
+ {
+  "ref": "EN010132",
+  "name": "West Burton Solar Project",
+  "decision_overrun_days": 77,
+  "decision_date": "2025-01-24",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010132/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010132/project-updates.html",
+  "updates_parsed": 80,
+  "hits": []
+ },
+ {
+  "ref": "TR030007",
+  "name": "Immingham Eastern Ro-Ro Terminal",
+  "decision_overrun_days": 71,
+  "decision_date": "2024-10-04",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030007/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR030007/project-updates.html",
+  "updates_parsed": 74,
+  "hits": []
+ },
+ {
+  "ref": "TR050005",
+  "name": "West Midlands Interchange",
+  "decision_overrun_days": 67,
+  "decision_date": "2020-05-04",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050005/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR050005/project-updates.html",
+  "updates_parsed": 41,
+  "hits": []
+ },
+ {
+  "ref": "TR010016",
+  "name": "A63 Castle Street Improvement-Hull",
+  "decision_overrun_days": 65,
+  "decision_date": "2020-05-28",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010016/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010016/project-updates.html",
+  "updates_parsed": 26,
+  "hits": []
+ },
+ {
+  "ref": "EN010053",
+  "name": "Hornsea Offshore Wind Farm (Zone 4) - Project Two",
+  "decision_overrun_days": 61,
+  "decision_date": "2016-08-16",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010053/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010053/project-updates.html",
+  "updates_parsed": 14,
+  "hits": []
+ },
+ {
+  "ref": "EN010117",
+  "name": "Rampion 2 Offshore Wind Farm",
+  "decision_overrun_days": 57,
+  "decision_date": "2025-04-04",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010117/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010117/project-updates.html",
+  "updates_parsed": 56,
+  "hits": []
+ },
+ {
+  "ref": "EN010127",
+  "name": "Mallard Pass Solar Project",
+  "decision_overrun_days": 57,
+  "decision_date": "2024-07-12",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010127/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010127/project-updates.html",
+  "updates_parsed": 68,
+  "hits": []
+ },
+ {
+  "ref": "EN010012",
+  "name": "The Sizewell C Project",
+  "decision_overrun_days": 56,
+  "decision_date": "2022-07-20",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010012/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010012/project-updates.html",
+  "updates_parsed": 106,
+  "hits": []
+ },
+ {
+  "ref": "EN020017",
+  "name": "Richborough Connection Project",
+  "decision_overrun_days": 56,
+  "decision_date": "2017-08-03",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020017/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN020017/project-updates.html",
+  "updates_parsed": 9,
+  "hits": []
+ },
+ {
+  "ref": "EN010056",
+  "name": "East Anglia THREE Offshore Wind Farm",
+  "decision_overrun_days": 40,
+  "decision_date": "2017-08-07",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010056/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010056/project-updates.html",
+  "updates_parsed": 2,
+  "hits": []
+ },
+ {
+  "ref": "EN010121",
+  "name": "Morecambe Offshore Windfarm Generation Assets",
+  "decision_overrun_days": 39,
+  "decision_date": "2025-12-01",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010121/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010121/project-updates.html",
+  "updates_parsed": 53,
+  "hits": []
+ },
+ {
+  "ref": "TR010039",
+  "name": "A47 Wansford to Sutton",
+  "decision_overrun_days": 37,
+  "decision_date": "2023-02-17",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010039/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010039/project-updates.html",
+  "updates_parsed": 68,
+  "hits": [
+   {
+    "update_date": "2 June 2026",
+    "sentence": "The Secretary of State for Transport has made an Order to revoke the A47 Wansford to Sutton Development Consent Order 2023.",
+    "terms": [
+     "revok"
+    ]
+   },
+   {
+    "update_date": "26 February 2026",
+    "sentence": "The Secretary of State for Transport proposes to make an order to revoke the A47 Wansford to Sutton Development Consent Order 2023.",
+    "terms": [
+     "revok"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "EN070008",
+  "name": "Viking CCS Pipeline",
+  "decision_overrun_days": 35,
+  "decision_date": "2025-04-09",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070008/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN070008/project-updates.html",
+  "updates_parsed": 62,
+  "hits": [
+   {
+    "update_date": "22 August 2025",
+    "sentence": "On 19 August 2025 the Secretary of State issued a Correction Notice (PDF, 183KB) and Correction Order (PDF, 171KB) to make corrections to the Viking CCS Pipeline Development Consent Order [SI No. 2025/509] The period for legal challenge to a Correction Order is defined in s118(4) of the Planning Act 2008.",
+    "terms": [
+     "legal challenge"
+    ]
+   },
+   {
+    "update_date": "22 August 2025",
+    "sentence": "Further information about legal challenge can be found in the Correction Notice.",
+    "terms": [
+     "legal challenge"
+    ]
+   }
+  ]
+ },
+ {
+  "ref": "TR010037",
+  "name": "A47 - A11 Thickthorn Junction",
+  "decision_overrun_days": 24,
+  "decision_date": "2022-10-14",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010037/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/TR010037/project-updates.html",
+  "updates_parsed": 56,
+  "hits": []
+ },
+ {
+  "ref": "EN0110001",
+  "name": "The Keadby Next Generation Power Station Project",
+  "decision_overrun_days": 20,
+  "decision_date": null,
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110001/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN0110001/project-updates.html",
+  "updates_parsed": 45,
+  "hits": []
+ },
+ {
+  "ref": "EN010131",
+  "name": "Gate Burton Energy Park",
+  "decision_overrun_days": 8,
+  "decision_date": "2024-07-12",
+  "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010131/project-updates",
+  "snapshot": "data/raw/pins/2026-11-26/pages/EN010131/project-updates.html",
+  "updates_parsed": 47,
+  "hits": []
+ }
+]

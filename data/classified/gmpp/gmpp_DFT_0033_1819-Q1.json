@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DFT_0033_1819-Q1",
+ "input_sha": "452c7fba8ad5a4d8",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The infrastructure enhancements required to enable introduction of the recast timetable were completed successfully to schedule. Remaining works are for resilience purposes only, and scheduled for completion in May 2027.",
+  "dca_commentary@2026-03-31": "The route's recast timetable - required to deliver the benefits of the programme - was introduced successfully in December 2025. This was not able to accommodate all of the services envisaged in the programme's business case in 2018, and so work is now underway to re-baseline the benefits of the investment."
+ },
+ "result": {
+  "blocker": "unknown",
+  "quote": "",
+  "field": "",
+  "confidence": "low",
+  "rationale": "Latest narrative gives no reason for the date having moved.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}

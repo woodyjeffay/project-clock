@@ -1,0 +1,18 @@
+{
+ "id": "gmpp:DESNZ_0375_2425-Q1",
+ "input_sha": "59d867326ead35f8",
+ "inputs": {
+  "schedule_narrative@2026-03-31": "The project end date in 2025/26 was extended from March 2026 to March 2030. This reflects the extension of the scheme following the Spending Review, which provided additional funding and extended delivery to March 2030.",
+  "dca_commentary@2026-03-31": "The SRO delivery confidence assessment rating for 25/26 remained at Amber. The scheme is operationally mature and performing strongly, with sustained year‑on‑year growth in deployment. Applications in 2025/26 were up 19% on 24/25, with redemptions up 21%. The BUS Evaluation evidenced a high level of property owner satisfaction at 91% and MCS outreach recorded an average 95% satisfaction rate.   \n\nThe implementation of scheme changes announced in the November 2025 Government Response, will improve access, stimulate demand and strengthen consumer protection, and come into force from 28 April 2026. The Full Business Case for FY 2026/27 to 2029/30 has received TAP approval, confirming funding for the remainder of the scheme timeline. While demand and delivery continue to grow, overall delivery confidence remains dependent on wider market and policy factors, including the delivery of the Warm Homes Plan; given the materiality of these dependencies, an Amber rating remains appropriate."
+ },
+ "result": {
+  "blocker": "funding_spending_review",
+  "quote": "This reflects the extension of the scheme following the Spending Review, which provided additional funding and extended delivery to March 2030.",
+  "field": "schedule_narrative@2026-03-31",
+  "confidence": "medium",
+  "rationale": "End date moved because the scheme was extended and funded for longer; arguably an extension rather than a delay.",
+  "valid": true
+ },
+ "method": "in-session:claude-opus-5-5 (Claude Code, no API key)",
+ "prompt_version": "v1"
+}
