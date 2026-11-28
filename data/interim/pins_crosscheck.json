@@ -1,5 +1,5 @@
 {
- "planning_data_snapshot": "data/raw/planning_data/2026-11-26/infrastructure-project__223746.csv",
+ "planning_data_snapshot": "data/raw/planning_data/2026-11-28/infrastructure-project.csv",
  "pins_projects": 292,
  "planning_data_rows": 294,
  "matched": 291,
@@ -13,9 +13,14 @@
  ],
  "stage_mismatch": [
   {
-   "ref": "EN010141",
-   "pins": "Decision",
-   "planning_data": "recommendation"
+   "ref": "EN010165",
+   "pins": "Pre-examination",
+   "planning_data": "acceptance"
+  },
+  {
+   "ref": "EN0210003",
+   "pins": "Pre-examination",
+   "planning_data": "acceptance"
   }
  ],
  "start_date_vs_application_date_mismatch": [],
