@@ -1,5 +1,5 @@
 {
- "planning_data_snapshot": "data/raw/planning_data/2026-11-28/infrastructure-project__125322.csv",
+ "planning_data_snapshot": "data/raw/planning_data/2026-12-02/infrastructure-project.csv",
  "pins_projects": 292,
  "planning_data_rows": 294,
  "matched": 291,
@@ -15,16 +15,16 @@
  "start_date_vs_application_date_mismatch": [],
  "point_more_than_5km_apart": [
   {
+   "ref": "EN0210003",
+   "km": 231.2
+  },
+  {
    "ref": "EN0210005",
    "km": 194.1
   },
   {
    "ref": "EN0210006",
    "km": 159.9
-  },
-  {
-   "ref": "EN0210003",
-   "km": 142.5
   },
   {
    "ref": "EN0110036",
@@ -117,10 +117,6 @@
   {
    "ref": "EN0110037",
    "km": 6.1
-  },
-  {
-   "ref": "EN010165",
-   "km": 5.4
   },
   {
    "ref": "EN0110008",
