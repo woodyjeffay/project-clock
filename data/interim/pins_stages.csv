@@ -1,7 +1,8 @@
 source_ref,name,register_stage,stage,start,deadline,end,state,days_taken,days_vs_deadline,overrun_days
+BC0310001,The Trelavour Lithium Project,Acceptance,acceptance,2026-12-01,2026-12-29,,running,2,-26,0
 BC0410001,East Midlands Gateway Phase 2,Recommendation,acceptance,2025-10-15,2025-11-12,2025-11-12,complete,28,0,0
 BC0410001,East Midlands Gateway Phase 2,Recommendation,examination,2026-03-10,2026-09-10,2026-09-10,complete,184,0,0
-BC0410001,East Midlands Gateway Phase 2,Recommendation,recommendation,2026-09-10,2026-12-10,,running,83,-8,0
+BC0410001,East Midlands Gateway Phase 2,Recommendation,recommendation,2026-09-10,2026-12-10,,running,84,-7,0
 EN010001,Hinkley Point C New Nuclear Power Station,Post-decision,acceptance,2011-10-31,2011-11-28,2011-11-24,complete,24,-4,0
 EN010001,Hinkley Point C New Nuclear Power Station,Post-decision,examination,2012-03-22,2012-09-22,2012-09-21,complete,183,-1,0
 EN010001,Hinkley Point C New Nuclear Power Station,Post-decision,recommendation,2012-09-21,2012-12-21,2012-12-19,complete,89,-2,0
@@ -348,7 +349,7 @@ EN010140,Helios Renewable Energy Project,Post-decision,decision,2025-09-03,2025-
 EN010141,East Park Energy,Decision,acceptance,2025-10-03,2025-10-31,2025-10-30,complete,27,-1,0
 EN010141,East Park Energy,Decision,examination,2026-03-17,2026-09-17,2026-09-16,complete,183,-1,0
 EN010141,East Park Energy,Decision,recommendation,2026-09-16,2026-12-16,2026-11-26,complete,71,-20,0
-EN010141,East Park Energy,Decision,decision,2026-11-26,2027-02-26,,running,6,-86,0
+EN010141,East Park Energy,Decision,decision,2026-11-26,2027-02-26,,running,7,-85,0
 EN010142,Tillbridge Solar Project,Post-decision,acceptance,2024-04-10,2024-05-08,2024-05-08,complete,28,0,0
 EN010142,Tillbridge Solar Project,Post-decision,examination,2024-10-15,2025-04-15,2025-04-15,complete,182,0,0
 EN010142,Tillbridge Solar Project,Post-decision,recommendation,2025-04-15,2025-07-15,2025-07-14,complete,90,-1,0
@@ -363,7 +364,7 @@ EN010147,Botley West Solar Farm,Post-decision,recommendation,2025-11-13,2026-02-
 EN010147,Botley West Solar Farm,Post-decision,decision,2026-02-10,2026-05-10,2026-11-10,complete,273,184,184
 EN010148,Tween Bridge Solar Farm,Recommendation,acceptance,2025-08-26,2025-09-23,2025-09-23,complete,28,0,0
 EN010148,Tween Bridge Solar Farm,Recommendation,examination,2026-04-14,2026-10-14,2026-10-12,complete,181,-2,0
-EN010148,Tween Bridge Solar Farm,Recommendation,recommendation,2026-10-12,2027-01-12,,running,51,-41,0
+EN010148,Tween Bridge Solar Farm,Recommendation,recommendation,2026-10-12,2027-01-12,,running,52,-40,0
 EN010149,Springwell Solar Farm,Post-decision,acceptance,2024-11-20,2024-12-18,2024-12-18,complete,28,0,0
 EN010149,Springwell Solar Farm,Post-decision,examination,2025-05-07,2025-11-07,2025-10-08,complete,154,-30,0
 EN010149,Springwell Solar Farm,Post-decision,recommendation,2025-10-08,2026-01-08,2026-01-08,complete,92,0,0
@@ -383,7 +384,7 @@ EN010153,Frodsham Solar,Post-decision,decision,2026-07-29,2026-10-29,2026-10-27,
 EN010154,Fosse Green Energy,Decision,acceptance,2025-07-18,2025-08-15,2025-08-15,complete,28,0,0
 EN010154,Fosse Green Energy,Decision,examination,2026-01-06,2026-07-06,2026-07-06,complete,181,0,0
 EN010154,Fosse Green Energy,Decision,recommendation,2026-07-06,2026-10-06,2026-10-06,complete,92,0,0
-EN010154,Fosse Green Energy,Decision,decision,2026-10-06,2027-01-06,,running,57,-35,0
+EN010154,Fosse Green Energy,Decision,decision,2026-10-06,2027-01-06,,running,58,-34,0
 EN010155,Dean Moor Solar Farm,Post-decision,acceptance,2025-03-26,2025-04-23,2025-04-15,complete,20,-8,0
 EN010155,Dean Moor Solar Farm,Post-decision,examination,2025-07-22,2026-01-22,2026-01-05,complete,167,-17,0
 EN010155,Dean Moor Solar Farm,Post-decision,recommendation,2026-01-05,2026-04-05,2026-04-02,complete,87,-3,0
@@ -395,7 +396,7 @@ EN010157,Peartree Hill Solar Farm,Post-decision,decision,2026-04-02,2026-07-02,2
 EN010158,Rosefield Solar Farm,Decision,acceptance,2025-09-26,2025-10-24,2025-10-23,complete,27,-1,0
 EN010158,Rosefield Solar Farm,Decision,examination,2026-02-24,2026-08-24,2026-08-24,complete,181,0,0
 EN010158,Rosefield Solar Farm,Decision,recommendation,2026-08-24,2026-11-24,2026-11-23,complete,91,-1,0
-EN010158,Rosefield Solar Farm,Decision,decision,2026-11-23,2027-02-23,,running,9,-83,0
+EN010158,Rosefield Solar Farm,Decision,decision,2026-11-23,2027-02-23,,running,10,-82,0
 EN010159,One Earth Solar Farm,Post-decision,acceptance,2025-02-27,2025-03-27,2025-03-27,complete,28,0,0
 EN010159,One Earth Solar Farm,Post-decision,examination,2025-07-08,2026-01-08,2026-01-08,complete,184,0,0
 EN010159,One Earth Solar Farm,Post-decision,recommendation,2026-01-08,2026-04-08,2026-04-08,complete,90,0,0
@@ -412,12 +413,12 @@ EN010165,Kingsway Solar Farm,Pre-examination,acceptance,2026-10-30,2026-11-27,20
 EN010166,Connah’s Quay Low Carbon Power Project,Decision,acceptance,2025-08-05,2025-09-02,2025-08-28,complete,23,-5,0
 EN010166,Connah’s Quay Low Carbon Power Project,Decision,examination,2026-01-13,2026-07-13,2026-06-09,complete,147,-34,0
 EN010166,Connah’s Quay Low Carbon Power Project,Decision,recommendation,2026-06-09,2026-09-09,2026-09-09,complete,92,0,0
-EN010166,Connah’s Quay Low Carbon Power Project,Decision,decision,2026-09-09,2026-12-09,,running,84,-7,0
+EN010166,Connah’s Quay Low Carbon Power Project,Decision,decision,2026-09-09,2026-12-09,,running,85,-6,0
 EN010168,Lime Down Solar Project,Recommendation,acceptance,2025-09-19,2025-10-17,2025-10-17,complete,28,0,0
 EN010168,Lime Down Solar Project,Recommendation,examination,2026-04-21,2026-10-21,2026-10-22,complete,184,1,1
-EN010168,Lime Down Solar Project,Recommendation,recommendation,2026-10-22,2027-01-22,,running,41,-51,0
+EN010168,Lime Down Solar Project,Recommendation,recommendation,2026-10-22,2027-01-22,,running,42,-50,0
 EN010169,Meridian Solar Farm,Examination,acceptance,2026-03-20,2026-04-17,2026-04-15,complete,26,-2,0
-EN010169,Meridian Solar Farm,Examination,examination,2026-09-08,2027-03-08,,running,85,-96,0
+EN010169,Meridian Solar Farm,Examination,examination,2026-09-08,2027-03-08,,running,86,-95,0
 EN010170,Green Hill Solar Farm,Post-decision,acceptance,2025-05-23,2025-06-20,2025-06-19,complete,27,-1,0
 EN010170,Green Hill Solar Farm,Post-decision,examination,2025-10-21,2026-04-21,2026-04-10,complete,171,-11,0
 EN010170,Green Hill Solar Farm,Post-decision,recommendation,2026-04-10,2026-07-10,2026-07-08,complete,89,-2,0
@@ -425,16 +426,16 @@ EN010170,Green Hill Solar Farm,Post-decision,decision,2026-07-08,2026-10-08,2026
 EN0110001,The Keadby Next Generation Power Station Project,Decision,acceptance,2025-08-29,2025-09-26,2025-09-22,complete,24,-4,0
 EN0110001,The Keadby Next Generation Power Station Project,Decision,examination,2026-01-20,2026-07-20,2026-06-19,complete,150,-31,0
 EN0110001,The Keadby Next Generation Power Station Project,Decision,recommendation,2026-06-19,2026-09-19,2026-08-06,complete,48,-44,0
-EN0110001,The Keadby Next Generation Power Station Project,Decision,decision,2026-08-06,2026-11-06,,running,118,26,26
+EN0110001,The Keadby Next Generation Power Station Project,Decision,decision,2026-08-06,2026-11-06,,running,119,27,27
 EN0110012,Light Valley Solar,Examination,acceptance,2026-02-10,2026-03-10,2026-03-09,complete,27,-1,0
-EN0110012,Light Valley Solar,Examination,examination,2026-07-28,2027-01-28,,running,127,-57,0
+EN0110012,Light Valley Solar,Examination,examination,2026-07-28,2027-01-28,,running,128,-56,0
 EN0110013,The Droves Solar Farm,Recommendation,acceptance,2025-11-19,2025-12-17,2025-12-16,complete,27,-1,0
 EN0110013,The Droves Solar Farm,Recommendation,examination,2026-05-06,2026-11-06,2026-11-06,complete,184,0,0
-EN0110013,The Droves Solar Farm,Recommendation,recommendation,2026-11-06,2027-02-06,,running,26,-66,0
+EN0110013,The Droves Solar Farm,Recommendation,recommendation,2026-11-06,2027-02-06,,running,27,-65,0
 EN0110014,East Pye Solar,Examination,acceptance,2026-03-05,2026-04-02,2026-04-02,complete,28,0,0
-EN0110014,East Pye Solar,Examination,examination,2026-09-15,2027-03-15,,running,78,-103,0
+EN0110014,East Pye Solar,Examination,examination,2026-09-15,2027-03-15,,running,79,-102,0
 EN0110020,Whitestone Solar Farm,Examination,acceptance,2026-06-10,2026-07-08,2026-07-03,complete,23,-5,0
-EN0110020,Whitestone Solar Farm,Examination,examination,2026-11-10,2027-05-10,,running,22,-159,0
+EN0110020,Whitestone Solar Farm,Examination,examination,2026-11-10,2027-05-10,,running,23,-158,0
 EN0110025,Lighthouse Green Fuels Project,Pre-examination,acceptance,2026-09-21,2026-10-19,2026-10-16,complete,25,-3,0
 EN020001,Hinkley Point C Connection,Post-decision,acceptance,2014-05-28,2014-06-25,2014-06-19,complete,22,-6,0
 EN020001,Hinkley Point C Connection,Post-decision,examination,2015-01-19,2015-07-19,2015-07-19,complete,181,0,0
@@ -475,7 +476,7 @@ EN020021,Reinforcement to North Shropshire Electricity Distribution Network,Post
 EN020022,AQUIND Interconnector,Decision,acceptance,2019-11-14,2019-12-12,2019-12-12,complete,28,0,0
 EN020022,AQUIND Interconnector,Decision,examination,2020-09-08,2021-03-08,2021-03-08,complete,181,0,0
 EN020022,AQUIND Interconnector,Decision,recommendation,2021-03-08,2021-06-08,2021-06-08,complete,92,0,0
-EN020022,AQUIND Interconnector,Decision,decision,2021-06-08,2021-09-08,,running,2003,1911,1911
+EN020022,AQUIND Interconnector,Decision,decision,2021-06-08,2021-09-08,,running,2004,1912,1912
 EN020024,Yorkshire GREEN,Post-decision,acceptance,2022-11-15,2022-12-13,2022-12-08,complete,23,-5,0
 EN020024,Yorkshire GREEN,Post-decision,examination,2023-03-22,2023-09-22,2023-09-15,complete,177,-7,0
 EN020024,Yorkshire GREEN,Post-decision,recommendation,2023-09-15,2023-12-15,2023-12-14,complete,90,-1,0
@@ -487,7 +488,7 @@ EN020026,Sea Link,Post-decision,decision,2026-07-30,2026-10-30,2026-10-30,comple
 EN020027,Norwich to Tilbury,Decision,acceptance,2025-08-29,2025-09-26,2025-09-26,complete,28,0,0
 EN020027,Norwich to Tilbury,Decision,examination,2026-02-10,2026-08-10,2026-08-10,complete,181,0,0
 EN020027,Norwich to Tilbury,Decision,recommendation,2026-08-10,2026-11-10,2026-11-10,complete,92,0,0
-EN020027,Norwich to Tilbury,Decision,decision,2026-11-10,2027-02-10,,running,22,-70,0
+EN020027,Norwich to Tilbury,Decision,decision,2026-11-10,2027-02-10,,running,23,-69,0
 EN020032,Morgan and Morecambe Offshore Wind Farms Transmission Assets,Post-decision,acceptance,2024-10-21,2024-11-18,2024-11-18,complete,28,0,0
 EN020032,Morgan and Morecambe Offshore Wind Farms Transmission Assets,Post-decision,examination,2025-04-29,2025-10-29,2025-10-29,complete,183,0,0
 EN020032,Morgan and Morecambe Offshore Wind Farms Transmission Assets,Post-decision,recommendation,2025-10-29,2026-01-29,2026-01-29,complete,92,0,0
@@ -787,13 +788,13 @@ TR050007,Hinckley National Rail Freight Interchange,Post-decision,examination,20
 TR050007,Hinckley National Rail Freight Interchange,Post-decision,recommendation,2024-03-12,2024-06-12,2024-06-10,complete,90,-2,0
 TR050007,Hinckley National Rail Freight Interchange,Post-decision,decision,2024-06-10,2024-09-10,2025-03-10,complete,273,181,181
 TR050008,Oxfordshire Strategic Rail Freight Interchange,Examination,acceptance,2026-03-31,2026-04-28,2026-04-28,complete,28,0,0
-TR050008,Oxfordshire Strategic Rail Freight Interchange,Examination,examination,2026-09-29,2027-03-29,,running,64,-117,0
+TR050008,Oxfordshire Strategic Rail Freight Interchange,Examination,examination,2026-09-29,2027-03-29,,running,65,-116,0
 TR0510002,East Midlands Gateway Rail Freight Interchange Material Change,Recommendation,acceptance,2025-10-16,2025-11-13,2025-11-12,complete,27,-1,0
 TR0510002,East Midlands Gateway Rail Freight Interchange Material Change,Recommendation,examination,2026-03-10,2026-09-10,2026-09-10,complete,184,0,0
-TR0510002,East Midlands Gateway Rail Freight Interchange Material Change,Recommendation,recommendation,2026-09-10,2026-12-10,,running,83,-8,0
+TR0510002,East Midlands Gateway Rail Freight Interchange Material Change,Recommendation,recommendation,2026-09-10,2026-12-10,,running,84,-7,0
 WA010002,Hampshire Water Transfer and Water Recycling Project,Examination,acceptance,2026-05-28,2026-06-25,2026-06-25,complete,28,0,0
-WA010002,Hampshire Water Transfer and Water Recycling Project,Examination,examination,2026-11-11,2027-05-11,,running,21,-160,0
-WA010005,White Horse Reservoir (previously known as South East Strategic Reservoir Option),Acceptance,acceptance,2026-11-19,2026-12-17,,running,13,-15,0
+WA010002,Hampshire Water Transfer and Water Recycling Project,Examination,examination,2026-11-11,2027-05-11,,running,22,-159,0
+WA010005,White Horse Reservoir (previously known as South East Strategic Reservoir Option),Acceptance,acceptance,2026-11-19,2026-12-17,,running,14,-14,0
 WS010001,East Northants Resource Management Facility,Post-decision,acceptance,2012-03-14,2012-04-11,2012-04-11,complete,28,0,0
 WS010001,East Northants Resource Management Facility,Post-decision,examination,2012-07-26,2013-01-26,2013-01-22,complete,180,-4,0
 WS010001,East Northants Resource Management Facility,Post-decision,recommendation,2013-01-22,2013-04-22,2013-04-22,complete,90,0,0
