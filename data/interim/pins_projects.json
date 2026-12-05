@@ -24,7 +24,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 3,
+  "time_in_stage_days": 4,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -46,14 +46,14 @@
     "deadline": "2026-12-29",
     "end": null,
     "state": "running",
-    "days_taken": 3,
-    "days_vs_deadline": -25,
+    "days_taken": 4,
+    "days_vs_deadline": -24,
     "overrun_days": 0,
     "start_field": "Date of application",
     "end_field": "Date application accepted"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/BC0310001",
   "flags": [],
   "history": [
@@ -115,7 +115,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 85,
+  "time_in_stage_days": 86,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -161,14 +161,14 @@
     "deadline": "2026-12-10",
     "end": null,
     "state": "running",
-    "days_taken": 85,
-    "days_vs_deadline": -6,
+    "days_taken": 86,
+    "days_vs_deadline": -5,
     "overrun_days": 0,
     "start_field": "Date Examination closed",
     "end_field": "Date of recommendation"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/BC0410001",
   "flags": [],
   "history": [
@@ -231,7 +231,7 @@
   },
   "anticipated_submission_raw": "November 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/BC0410003",
   "flags": [],
   "anticipated_submission_date": "2027-11-30",
@@ -344,7 +344,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010001",
   "flags": [],
   "history": [
@@ -456,7 +456,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010003",
   "flags": [],
   "history": [
@@ -568,7 +568,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010005",
   "flags": [],
   "history": [
@@ -668,7 +668,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010007",
   "flags": [],
   "history": [
@@ -780,7 +780,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010008",
   "flags": [],
   "history": [
@@ -892,7 +892,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010011",
   "flags": [],
   "history": [
@@ -1004,7 +1004,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010012",
   "flags": [],
   "history": [
@@ -1116,7 +1116,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010013",
   "flags": [],
   "history": [
@@ -1228,7 +1228,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010016",
   "flags": [],
   "history": [
@@ -1340,7 +1340,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010020",
   "flags": [],
   "history": [
@@ -1452,7 +1452,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010021",
   "flags": [],
   "history": [
@@ -1564,7 +1564,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010024",
   "flags": [],
   "history": [
@@ -1676,7 +1676,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010025",
   "flags": [],
   "history": [
@@ -1788,7 +1788,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010026",
   "flags": [],
   "history": [
@@ -1900,7 +1900,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010027",
   "flags": [],
   "history": [
@@ -2012,7 +2012,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010032",
   "flags": [],
   "history": [
@@ -2124,7 +2124,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010033",
   "flags": [],
   "history": [
@@ -2236,7 +2236,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010036",
   "flags": [],
   "history": [
@@ -2348,7 +2348,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010038",
   "flags": [],
   "history": [
@@ -2460,7 +2460,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010039",
   "flags": [],
   "history": [
@@ -2572,7 +2572,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010048",
   "flags": [],
   "history": [
@@ -2684,7 +2684,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010049",
   "flags": [],
   "history": [
@@ -2796,7 +2796,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010050",
   "flags": [],
   "history": [
@@ -2908,7 +2908,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010051",
   "flags": [],
   "history": [
@@ -3020,7 +3020,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010053",
   "flags": [],
   "history": [
@@ -3132,7 +3132,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010054",
   "flags": [],
   "history": [
@@ -3244,7 +3244,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010055",
   "flags": [],
   "history": [
@@ -3356,7 +3356,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010056",
   "flags": [],
   "history": [
@@ -3468,7 +3468,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010059",
   "flags": [],
   "history": [
@@ -3580,7 +3580,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010060",
   "flags": [],
   "history": [
@@ -3692,7 +3692,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010061",
   "flags": [],
   "history": [
@@ -3804,7 +3804,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010062",
   "flags": [],
   "history": [
@@ -3916,7 +3916,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010064",
   "flags": [],
   "history": [
@@ -4028,7 +4028,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010068",
   "flags": [],
   "history": [
@@ -4140,7 +4140,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010069",
   "flags": [],
   "history": [
@@ -4252,7 +4252,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010071",
   "flags": [],
   "history": [
@@ -4364,7 +4364,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010072",
   "flags": [],
   "history": [
@@ -4476,7 +4476,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010077",
   "flags": [],
   "history": [
@@ -4588,7 +4588,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010078",
   "flags": [],
   "history": [
@@ -4700,7 +4700,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010079",
   "flags": [
    "manual_override"
@@ -4821,7 +4821,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010080",
   "flags": [],
   "history": [
@@ -4933,7 +4933,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010081",
   "flags": [],
   "history": [
@@ -5045,7 +5045,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010082",
   "flags": [],
   "history": [
@@ -5157,7 +5157,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010083",
   "flags": [],
   "history": [
@@ -5269,7 +5269,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010084",
   "flags": [],
   "history": [
@@ -5381,7 +5381,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010085",
   "flags": [],
   "history": [
@@ -5493,7 +5493,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010087",
   "flags": [],
   "history": [
@@ -5605,7 +5605,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010088",
   "flags": [],
   "history": [
@@ -5717,7 +5717,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010090",
   "flags": [],
   "history": [
@@ -5829,7 +5829,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010091",
   "flags": [],
   "history": [
@@ -5941,7 +5941,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010092",
   "flags": [],
   "history": [
@@ -6053,7 +6053,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010093",
   "flags": [],
   "history": [
@@ -6165,7 +6165,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010095",
   "flags": [],
   "history": [
@@ -6277,7 +6277,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010097",
   "flags": [],
   "history": [
@@ -6389,7 +6389,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010098",
   "flags": [],
   "history": [
@@ -6501,7 +6501,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010101",
   "flags": [],
   "history": [
@@ -6564,7 +6564,7 @@
   },
   "anticipated_submission_raw": "January 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010102",
   "flags": [],
   "anticipated_submission_date": "2027-01-31",
@@ -6677,7 +6677,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010103",
   "flags": [],
   "history": [
@@ -6789,7 +6789,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010106",
   "flags": [],
   "history": [
@@ -6901,7 +6901,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010107",
   "flags": [],
   "history": [
@@ -7013,7 +7013,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010109",
   "flags": [],
   "history": [
@@ -7125,7 +7125,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010110",
   "flags": [],
   "history": [
@@ -7237,7 +7237,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010112",
   "flags": [],
   "history": [
@@ -7349,7 +7349,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010114",
   "flags": [],
   "history": [
@@ -7461,7 +7461,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010115",
   "flags": [],
   "history": [
@@ -7573,7 +7573,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010116",
   "flags": [],
   "history": [
@@ -7685,7 +7685,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010117",
   "flags": [],
   "history": [
@@ -7797,7 +7797,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010118",
   "flags": [],
   "history": [
@@ -7909,7 +7909,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010119",
   "flags": [],
   "history": [
@@ -8021,7 +8021,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010120",
   "flags": [],
   "history": [
@@ -8133,7 +8133,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010121",
   "flags": [],
   "history": [
@@ -8245,7 +8245,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010122",
   "flags": [],
   "history": [
@@ -8357,7 +8357,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010123",
   "flags": [],
   "history": [
@@ -8469,7 +8469,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010125",
   "flags": [],
   "history": [
@@ -8581,7 +8581,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010127",
   "flags": [],
   "history": [
@@ -8693,7 +8693,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010128",
   "flags": [],
   "history": [
@@ -8805,7 +8805,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010129",
   "flags": [],
   "history": [
@@ -8917,7 +8917,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010130",
   "flags": [],
   "history": [
@@ -9029,7 +9029,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010131",
   "flags": [],
   "history": [
@@ -9141,7 +9141,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010132",
   "flags": [],
   "history": [
@@ -9253,7 +9253,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010133",
   "flags": [],
   "history": [
@@ -9365,7 +9365,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010135",
   "flags": [],
   "history": [
@@ -9477,7 +9477,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010136",
   "flags": [],
   "history": [
@@ -9589,7 +9589,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010137",
   "flags": [],
   "history": [
@@ -9701,7 +9701,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010138",
   "flags": [],
   "history": [
@@ -9813,7 +9813,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010139",
   "flags": [],
   "history": [
@@ -9925,7 +9925,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010140",
   "flags": [],
   "history": [
@@ -9972,7 +9972,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 8,
+  "time_in_stage_days": 9,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -10030,14 +10030,14 @@
     "deadline": "2027-02-26",
     "end": null,
     "state": "running",
-    "days_taken": 8,
-    "days_vs_deadline": -84,
+    "days_taken": 9,
+    "days_vs_deadline": -83,
     "overrun_days": 0,
     "start_field": "Date of recommendation",
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010141",
   "flags": [],
   "history": [
@@ -10149,7 +10149,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010142",
   "flags": [],
   "history": [
@@ -10261,7 +10261,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010143",
   "flags": [],
   "history": [
@@ -10324,7 +10324,7 @@
   },
   "anticipated_submission_raw": "in June 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010144",
   "flags": [],
   "anticipated_submission_date": "2027-06-30",
@@ -10437,7 +10437,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010147",
   "flags": [],
   "history": [
@@ -10484,7 +10484,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 53,
+  "time_in_stage_days": 54,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -10530,14 +10530,14 @@
     "deadline": "2027-01-12",
     "end": null,
     "state": "running",
-    "days_taken": 53,
-    "days_vs_deadline": -39,
+    "days_taken": 54,
+    "days_vs_deadline": -38,
     "overrun_days": 0,
     "start_field": "Date Examination closed",
     "end_field": "Date of recommendation"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010148",
   "flags": [],
   "history": [
@@ -10649,7 +10649,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010149",
   "flags": [],
   "history": [
@@ -10712,7 +10712,7 @@
   },
   "anticipated_submission_raw": "To be confirmed",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010150",
   "flags": [],
   "history": [
@@ -10824,7 +10824,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010151",
   "flags": [],
   "history": [
@@ -10936,7 +10936,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010152",
   "flags": [],
   "history": [
@@ -11048,7 +11048,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010153",
   "flags": [],
   "history": [
@@ -11095,7 +11095,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 59,
+  "time_in_stage_days": 60,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -11153,14 +11153,14 @@
     "deadline": "2027-01-06",
     "end": null,
     "state": "running",
-    "days_taken": 59,
-    "days_vs_deadline": -33,
+    "days_taken": 60,
+    "days_vs_deadline": -32,
     "overrun_days": 0,
     "start_field": "Date of recommendation",
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010154",
   "flags": [],
   "history": [
@@ -11272,7 +11272,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010155",
   "flags": [],
   "history": [
@@ -11335,7 +11335,7 @@
   },
   "anticipated_submission_raw": "Hydref / October 2026",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010156",
   "flags": [],
   "history": [
@@ -11447,7 +11447,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010157",
   "flags": [],
   "history": [
@@ -11494,7 +11494,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 11,
+  "time_in_stage_days": 12,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -11552,14 +11552,14 @@
     "deadline": "2027-02-23",
     "end": null,
     "state": "running",
-    "days_taken": 11,
-    "days_vs_deadline": -81,
+    "days_taken": 12,
+    "days_vs_deadline": -80,
     "overrun_days": 0,
     "start_field": "Date of recommendation",
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010158",
   "flags": [],
   "history": [
@@ -11671,7 +11671,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010159",
   "flags": [],
   "history": [
@@ -11734,7 +11734,7 @@
   },
   "anticipated_submission_raw": "April 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010161",
   "flags": [],
   "anticipated_submission_date": "2028-04-30",
@@ -11847,7 +11847,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010162",
   "flags": [],
   "history": [
@@ -11959,7 +11959,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010163",
   "flags": [],
   "history": [
@@ -12006,7 +12006,7 @@
   "delay_days": 0,
   "delay_running": false,
   "total_overrun_days": 0,
-  "time_in_stage_days": 7,
+  "time_in_stage_days": 8,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -12035,7 +12035,7 @@
     "end_field": "Date application accepted"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010165",
   "flags": [],
   "history": [
@@ -12097,7 +12097,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 86,
+  "time_in_stage_days": 87,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -12155,14 +12155,14 @@
     "deadline": "2026-12-09",
     "end": null,
     "state": "running",
-    "days_taken": 86,
-    "days_vs_deadline": -5,
+    "days_taken": 87,
+    "days_vs_deadline": -4,
     "overrun_days": 0,
     "start_field": "Date of recommendation",
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010166",
   "flags": [],
   "history": [
@@ -12209,7 +12209,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 1,
-  "time_in_stage_days": 43,
+  "time_in_stage_days": 44,
   "blocker": "planning_consent",
   "blocker_evidence": "Stage=Recommendation; Date Examination started=2026-04-21; Date Examination closed=2026-10-22; statutory deadline 2026-10-21 (1 days over)",
   "cost_m": null,
@@ -12255,14 +12255,14 @@
     "deadline": "2027-01-22",
     "end": null,
     "state": "running",
-    "days_taken": 43,
-    "days_vs_deadline": -49,
+    "days_taken": 44,
+    "days_vs_deadline": -48,
     "overrun_days": 0,
     "start_field": "Date Examination closed",
     "end_field": "Date of recommendation"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010168",
   "flags": [],
   "history": [
@@ -12309,7 +12309,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 87,
+  "time_in_stage_days": 88,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -12343,14 +12343,14 @@
     "deadline": "2027-03-08",
     "end": null,
     "state": "running",
-    "days_taken": 87,
-    "days_vs_deadline": -94,
+    "days_taken": 88,
+    "days_vs_deadline": -93,
     "overrun_days": 0,
     "start_field": "Date Examination started",
     "end_field": "Date Examination closed"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010169",
   "flags": [],
   "history": [
@@ -12462,7 +12462,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010170",
   "flags": [],
   "history": [
@@ -12525,7 +12525,7 @@
   },
   "anticipated_submission_raw": "April 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010171",
   "flags": [],
   "anticipated_submission_date": "2027-04-30",
@@ -12570,12 +12570,12 @@
   "baseline_type": "statutory_deadline",
   "baseline_stage": "decision",
   "forecast_date": null,
-  "delay_days": 28,
+  "delay_days": 29,
   "delay_running": true,
-  "total_overrun_days": 28,
-  "time_in_stage_days": 120,
+  "total_overrun_days": 29,
+  "time_in_stage_days": 121,
   "blocker": "ministerial_decision",
-  "blocker_evidence": "Stage=Decision; Date of recommendation=2026-08-06; no Date of decision as at 2026-12-04; statutory deadline 2026-11-06 (28 days over)",
+  "blocker_evidence": "Stage=Decision; Date of recommendation=2026-08-06; no Date of decision as at 2026-12-05; statutory deadline 2026-11-06 (29 days over)",
   "cost_m": null,
   "dates": {
    "applied": "2025-08-29",
@@ -12631,14 +12631,14 @@
     "deadline": "2026-11-06",
     "end": null,
     "state": "running",
-    "days_taken": 120,
-    "days_vs_deadline": 28,
-    "overrun_days": 28,
+    "days_taken": 121,
+    "days_vs_deadline": 29,
+    "overrun_days": 29,
     "start_field": "Date of recommendation",
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110001",
   "flags": [],
   "history": [
@@ -12701,7 +12701,7 @@
   },
   "anticipated_submission_raw": "26 February 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110002",
   "flags": [],
   "anticipated_submission_date": "2027-02-28",
@@ -12765,7 +12765,7 @@
   },
   "anticipated_submission_raw": "January 2029",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110006",
   "flags": [],
   "anticipated_submission_date": "2029-01-31",
@@ -12844,7 +12844,7 @@
   },
   "anticipated_submission_raw": "April 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110007",
   "flags": [],
   "anticipated_submission_date": "2027-04-30",
@@ -12908,7 +12908,7 @@
   },
   "anticipated_submission_raw": "September 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110008",
   "flags": [],
   "anticipated_submission_date": "2027-09-30",
@@ -12972,7 +12972,7 @@
   },
   "anticipated_submission_raw": "March 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110009",
   "flags": [],
   "history": [
@@ -13035,7 +13035,7 @@
   },
   "anticipated_submission_raw": "May 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110010",
   "flags": [],
   "anticipated_submission_date": "2027-05-31",
@@ -13099,7 +13099,7 @@
   },
   "anticipated_submission_raw": "June 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110011",
   "flags": [],
   "anticipated_submission_date": "2027-06-30",
@@ -13147,7 +13147,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 129,
+  "time_in_stage_days": 130,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -13181,14 +13181,14 @@
     "deadline": "2027-01-28",
     "end": null,
     "state": "running",
-    "days_taken": 129,
-    "days_vs_deadline": -55,
+    "days_taken": 130,
+    "days_vs_deadline": -54,
     "overrun_days": 0,
     "start_field": "Date Examination started",
     "end_field": "Date Examination closed"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110012",
   "flags": [],
   "history": [
@@ -13235,7 +13235,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 28,
+  "time_in_stage_days": 29,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -13281,14 +13281,14 @@
     "deadline": "2027-02-06",
     "end": null,
     "state": "running",
-    "days_taken": 28,
-    "days_vs_deadline": -64,
+    "days_taken": 29,
+    "days_vs_deadline": -63,
     "overrun_days": 0,
     "start_field": "Date Examination closed",
     "end_field": "Date of recommendation"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110013",
   "flags": [],
   "history": [
@@ -13335,7 +13335,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 80,
+  "time_in_stage_days": 81,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -13369,14 +13369,14 @@
     "deadline": "2027-03-15",
     "end": null,
     "state": "running",
-    "days_taken": 80,
-    "days_vs_deadline": -101,
+    "days_taken": 81,
+    "days_vs_deadline": -100,
     "overrun_days": 0,
     "start_field": "Date Examination started",
     "end_field": "Date Examination closed"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110014",
   "flags": [],
   "history": [
@@ -13439,7 +13439,7 @@
   },
   "anticipated_submission_raw": "July 2026",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110016",
   "flags": [],
   "history": [
@@ -13502,7 +13502,7 @@
   },
   "anticipated_submission_raw": "November 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110017",
   "flags": [],
   "anticipated_submission_date": "2027-11-30",
@@ -13566,7 +13566,7 @@
   },
   "anticipated_submission_raw": "June 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110018",
   "flags": [],
   "anticipated_submission_date": "2027-06-30",
@@ -13630,7 +13630,7 @@
   },
   "anticipated_submission_raw": "March 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110019",
   "flags": [],
   "anticipated_submission_date": "2027-03-31",
@@ -13678,7 +13678,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 24,
+  "time_in_stage_days": 25,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -13712,14 +13712,14 @@
     "deadline": "2027-05-10",
     "end": null,
     "state": "running",
-    "days_taken": 24,
-    "days_vs_deadline": -157,
+    "days_taken": 25,
+    "days_vs_deadline": -156,
     "overrun_days": 0,
     "start_field": "Date Examination started",
     "end_field": "Date Examination closed"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110020",
   "flags": [],
   "history": [
@@ -13782,7 +13782,7 @@
   },
   "anticipated_submission_raw": "July 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110023",
   "flags": [],
   "anticipated_submission_date": "2027-07-31",
@@ -13830,7 +13830,7 @@
   "delay_days": 0,
   "delay_running": false,
   "total_overrun_days": 0,
-  "time_in_stage_days": 49,
+  "time_in_stage_days": 50,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -13859,7 +13859,7 @@
     "end_field": "Date application accepted"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110025",
   "flags": [],
   "history": [
@@ -13922,7 +13922,7 @@
   },
   "anticipated_submission_raw": "August 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110026",
   "flags": [],
   "anticipated_submission_date": "2027-08-31",
@@ -13986,7 +13986,7 @@
   },
   "anticipated_submission_raw": "March 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110027",
   "flags": [],
   "anticipated_submission_date": "2027-03-31",
@@ -14050,7 +14050,7 @@
   },
   "anticipated_submission_raw": "January 2029",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110029",
   "flags": [],
   "anticipated_submission_date": "2029-01-31",
@@ -14114,7 +14114,7 @@
   },
   "anticipated_submission_raw": "March 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110030",
   "flags": [],
   "anticipated_submission_date": "2027-03-31",
@@ -14178,7 +14178,7 @@
   },
   "anticipated_submission_raw": "in December 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110031",
   "flags": [],
   "anticipated_submission_date": "2027-12-31",
@@ -14242,7 +14242,7 @@
   },
   "anticipated_submission_raw": "August 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110032",
   "flags": [],
   "anticipated_submission_date": "2027-08-31",
@@ -14306,7 +14306,7 @@
   },
   "anticipated_submission_raw": "April 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110033",
   "flags": [],
   "anticipated_submission_date": "2027-04-30",
@@ -14370,7 +14370,7 @@
   },
   "anticipated_submission_raw": "August 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110035",
   "flags": [],
   "anticipated_submission_date": "2027-08-31",
@@ -14434,7 +14434,7 @@
   },
   "anticipated_submission_raw": "September 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110036",
   "flags": [],
   "anticipated_submission_date": "2028-09-30",
@@ -14498,7 +14498,7 @@
   },
   "anticipated_submission_raw": "April 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110037",
   "flags": [],
   "anticipated_submission_date": "2027-04-30",
@@ -14562,7 +14562,7 @@
   },
   "anticipated_submission_raw": "in June 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110038",
   "flags": [],
   "anticipated_submission_date": "2027-06-30",
@@ -14626,7 +14626,7 @@
   },
   "anticipated_submission_raw": "October 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110039",
   "flags": [],
   "anticipated_submission_date": "2027-10-31",
@@ -14690,7 +14690,7 @@
   },
   "anticipated_submission_raw": null,
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110040",
   "flags": [],
   "anticipated_submission_date": null,
@@ -14754,7 +14754,7 @@
   },
   "anticipated_submission_raw": "July 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110041",
   "flags": [],
   "anticipated_submission_date": "2027-07-31",
@@ -14818,7 +14818,7 @@
   },
   "anticipated_submission_raw": "July 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110042",
   "flags": [],
   "anticipated_submission_date": "2027-07-31",
@@ -14882,7 +14882,7 @@
   },
   "anticipated_submission_raw": "November 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110043",
   "flags": [],
   "anticipated_submission_date": "2027-11-30",
@@ -14946,7 +14946,7 @@
   },
   "anticipated_submission_raw": "September 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110044",
   "flags": [],
   "anticipated_submission_date": "2027-09-30",
@@ -15010,7 +15010,7 @@
   },
   "anticipated_submission_raw": "September 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110045",
   "flags": [],
   "anticipated_submission_date": "2027-09-30",
@@ -15074,7 +15074,7 @@
   },
   "anticipated_submission_raw": "October 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110046",
   "flags": [],
   "anticipated_submission_date": "2027-10-31",
@@ -15138,7 +15138,7 @@
   },
   "anticipated_submission_raw": "May 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110047",
   "flags": [],
   "anticipated_submission_date": "2027-05-31",
@@ -15202,7 +15202,7 @@
   },
   "anticipated_submission_raw": "April 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110048",
   "flags": [],
   "anticipated_submission_date": "2027-04-30",
@@ -15315,7 +15315,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020001",
   "flags": [],
   "history": [
@@ -15427,7 +15427,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020002",
   "flags": [],
   "history": [
@@ -15539,7 +15539,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020003",
   "flags": [],
   "history": [
@@ -15583,12 +15583,12 @@
   "baseline_type": "applicant_forecast",
   "baseline_stage": "submission",
   "forecast_date": null,
-  "delay_days": 338,
+  "delay_days": 339,
   "delay_running": true,
   "total_overrun_days": null,
   "time_in_stage_days": null,
   "blocker": "unknown",
-  "blocker_evidence": "Stage=Pre-application; Anticipated submission period='2024/2025' has passed as at 2026-12-04",
+  "blocker_evidence": "Stage=Pre-application; Anticipated submission period='2024/2025' has passed as at 2026-12-05",
   "cost_m": null,
   "dates": {
    "applied": null,
@@ -15602,7 +15602,7 @@
   },
   "anticipated_submission_raw": "2024/2025",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020008",
   "flags": [
    "anticipated_submission_passed"
@@ -15717,7 +15717,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020009",
   "flags": [],
   "history": [
@@ -15780,7 +15780,7 @@
   },
   "anticipated_submission_raw": "TBC",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020010",
   "flags": [],
   "history": [
@@ -15892,7 +15892,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020014",
   "flags": [],
   "history": [
@@ -16004,7 +16004,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020016",
   "flags": [],
   "history": [
@@ -16116,7 +16116,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020017",
   "flags": [],
   "history": [
@@ -16228,7 +16228,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020019",
   "flags": [],
   "history": [
@@ -16340,7 +16340,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020021",
   "flags": [],
   "history": [
@@ -16384,10 +16384,10 @@
   "baseline_type": "statutory_deadline",
   "baseline_stage": "decision",
   "forecast_date": null,
-  "delay_days": 1913,
+  "delay_days": 1914,
   "delay_running": true,
-  "total_overrun_days": 1913,
-  "time_in_stage_days": 2005,
+  "total_overrun_days": 1914,
+  "time_in_stage_days": 2006,
   "blocker": "legal_challenge",
   "blocker_evidence": "Following an Order of the High Court made on 24 January 2023, the decision of the Secretary of State dated 20 January 2022 to refuse the application by AQUIND Limited for development consent for the proposed AQUIND Interconnector Project has been quashed.",
   "cost_m": null,
@@ -16445,21 +16445,21 @@
     "deadline": "2021-09-08",
     "end": null,
     "state": "running",
-    "days_taken": 2005,
-    "days_vs_deadline": 1913,
-    "overrun_days": 1913,
+    "days_taken": 2006,
+    "days_vs_deadline": 1914,
+    "overrun_days": 1914,
     "start_field": "Date of recommendation",
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020022",
   "flags": [
    "manual_override"
   ],
   "blocker_rule_based": {
    "blocker": "ministerial_decision",
-   "evidence": "Stage=Decision; Date of recommendation=2021-06-08; no Date of decision as at 2026-12-04; statutory deadline 2021-09-08 (1913 days over)"
+   "evidence": "Stage=Decision; Date of recommendation=2021-06-08; no Date of decision as at 2026-12-05; statutory deadline 2021-09-08 (1914 days over)"
   },
   "blocker_evidence_date": "13 February 2023",
   "blocker_evidence_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020022/project-updates",
@@ -16573,7 +16573,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020024",
   "flags": [],
   "history": [
@@ -16636,7 +16636,7 @@
   },
   "anticipated_submission_raw": "between April and June 2029",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020025",
   "flags": [],
   "history": [
@@ -16748,7 +16748,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020026",
   "flags": [],
   "history": [
@@ -16795,7 +16795,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 24,
+  "time_in_stage_days": 25,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -16853,14 +16853,14 @@
     "deadline": "2027-02-10",
     "end": null,
     "state": "running",
-    "days_taken": 24,
-    "days_vs_deadline": -68,
+    "days_taken": 25,
+    "days_vs_deadline": -67,
     "overrun_days": 0,
     "start_field": "Date of recommendation",
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020027",
   "flags": [],
   "history": [
@@ -16972,7 +16972,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020032",
   "flags": [],
   "history": [
@@ -17035,7 +17035,7 @@
   },
   "anticipated_submission_raw": "April 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020033",
   "flags": [],
   "anticipated_submission_date": "2027-04-30",
@@ -17098,7 +17098,7 @@
   "delay_days": 0,
   "delay_running": false,
   "total_overrun_days": 0,
-  "time_in_stage_days": 22,
+  "time_in_stage_days": 23,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -17127,7 +17127,7 @@
     "end_field": "Date application accepted"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020034",
   "flags": [],
   "history": [
@@ -17190,7 +17190,7 @@
   },
   "anticipated_submission_raw": "February 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020035",
   "flags": [],
   "anticipated_submission_date": "2027-02-28",
@@ -17254,7 +17254,7 @@
   },
   "anticipated_submission_raw": "in June  2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020036",
   "flags": [],
   "anticipated_submission_date": "2027-06-30",
@@ -17318,7 +17318,7 @@
   },
   "anticipated_submission_raw": "June 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210001",
   "flags": [],
   "anticipated_submission_date": "2027-06-30",
@@ -17366,7 +17366,7 @@
   "delay_days": 0,
   "delay_running": false,
   "total_overrun_days": 0,
-  "time_in_stage_days": 7,
+  "time_in_stage_days": 8,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -17395,7 +17395,7 @@
     "end_field": "Date application accepted"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210003",
   "flags": [],
   "history": [
@@ -17473,7 +17473,7 @@
   },
   "anticipated_submission_raw": "January 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210004",
   "flags": [],
   "anticipated_submission_date": "2028-01-31",
@@ -17537,7 +17537,7 @@
   },
   "anticipated_submission_raw": "Q3 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210005",
   "flags": [],
   "anticipated_submission_date": "2027-09-30",
@@ -17601,7 +17601,7 @@
   },
   "anticipated_submission_raw": "in October 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210006",
   "flags": [],
   "history": [
@@ -17664,7 +17664,7 @@
   },
   "anticipated_submission_raw": "March 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210007",
   "flags": [],
   "anticipated_submission_date": "2028-03-31",
@@ -17728,7 +17728,7 @@
   },
   "anticipated_submission_raw": "March 2029",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210008",
   "flags": [],
   "anticipated_submission_date": "2029-03-31",
@@ -17792,7 +17792,7 @@
   },
   "anticipated_submission_raw": "July 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210009",
   "flags": [],
   "anticipated_submission_date": "2028-07-31",
@@ -17856,7 +17856,7 @@
   },
   "anticipated_submission_raw": "between July and September 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210010",
   "flags": [],
   "anticipated_submission_date": "2027-09-30",
@@ -17920,7 +17920,7 @@
   },
   "anticipated_submission_raw": "September 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0210011",
   "flags": [],
   "anticipated_submission_date": "2028-09-30",
@@ -18033,7 +18033,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN030001",
   "flags": [],
   "history": [
@@ -18145,7 +18145,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN030002",
   "flags": [],
   "history": [
@@ -18208,7 +18208,7 @@
   },
   "anticipated_submission_raw": "in October 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN030003",
   "flags": [],
   "anticipated_submission_date": "2027-10-31",
@@ -18272,7 +18272,7 @@
   },
   "anticipated_submission_raw": "April 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0310001",
   "flags": [],
   "anticipated_submission_date": "2027-04-30",
@@ -18336,7 +18336,7 @@
   },
   "anticipated_submission_raw": "July 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0310002",
   "flags": [],
   "anticipated_submission_date": "2027-07-31",
@@ -18449,7 +18449,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN060001",
   "flags": [],
   "history": [
@@ -18561,7 +18561,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN060004",
   "flags": [],
   "history": [
@@ -18624,7 +18624,7 @@
   },
   "anticipated_submission_raw": "Dec 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN060006",
   "flags": [],
   "anticipated_submission_date": "2027-12-31",
@@ -18688,7 +18688,7 @@
   },
   "anticipated_submission_raw": "December 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0610001",
   "flags": [],
   "anticipated_submission_date": "2028-12-31",
@@ -18801,7 +18801,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070001",
   "flags": [],
   "history": [
@@ -18913,7 +18913,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070003",
   "flags": [],
   "history": [
@@ -19025,7 +19025,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070005",
   "flags": [],
   "history": [
@@ -19137,7 +19137,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070007",
   "flags": [],
   "history": [
@@ -19249,7 +19249,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070008",
   "flags": [],
   "history": [
@@ -19361,7 +19361,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN070009",
   "flags": [],
   "history": [
@@ -19424,7 +19424,7 @@
   },
   "anticipated_submission_raw": "March 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710001",
   "flags": [],
   "anticipated_submission_date": "2028-03-31",
@@ -19488,7 +19488,7 @@
   },
   "anticipated_submission_raw": "February 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710002",
   "flags": [],
   "anticipated_submission_date": "2028-02-29",
@@ -19552,7 +19552,7 @@
   },
   "anticipated_submission_raw": "February 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710003",
   "flags": [],
   "anticipated_submission_date": "2027-02-28",
@@ -19616,7 +19616,7 @@
   },
   "anticipated_submission_raw": "February 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710005",
   "flags": [],
   "anticipated_submission_date": "2027-02-28",
@@ -19680,7 +19680,7 @@
   },
   "anticipated_submission_raw": "December 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710006",
   "flags": [],
   "anticipated_submission_date": "2027-12-31",
@@ -19744,7 +19744,7 @@
   },
   "anticipated_submission_raw": "December 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710007",
   "flags": [],
   "anticipated_submission_date": "2028-12-31",
@@ -19808,7 +19808,7 @@
   },
   "anticipated_submission_raw": "November 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710008",
   "flags": [],
   "anticipated_submission_date": "2028-11-30",
@@ -19872,7 +19872,7 @@
   },
   "anticipated_submission_raw": "March 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710009",
   "flags": [],
   "anticipated_submission_date": "2028-03-31",
@@ -19936,7 +19936,7 @@
   },
   "anticipated_submission_raw": "February 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710010",
   "flags": [],
   "anticipated_submission_date": "2028-02-29",
@@ -20049,7 +20049,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010002",
   "flags": [],
   "history": [
@@ -20161,7 +20161,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010006",
   "flags": [],
   "history": [
@@ -20273,7 +20273,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010007",
   "flags": [],
   "history": [
@@ -20385,7 +20385,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010008",
   "flags": [],
   "history": [
@@ -20497,7 +20497,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010009",
   "flags": [],
   "history": [
@@ -20609,7 +20609,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010010",
   "flags": [],
   "history": [
@@ -20721,7 +20721,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010011",
   "flags": [],
   "history": [
@@ -20833,7 +20833,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010014",
   "flags": [],
   "history": [
@@ -20945,7 +20945,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010015",
   "flags": [],
   "history": [
@@ -21057,7 +21057,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010016",
   "flags": [],
   "history": [
@@ -21169,7 +21169,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010017",
   "flags": [],
   "history": [
@@ -21281,7 +21281,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010018",
   "flags": [],
   "history": [
@@ -21393,7 +21393,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010019",
   "flags": [],
   "history": [
@@ -21505,7 +21505,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010020",
   "flags": [],
   "history": [
@@ -21617,7 +21617,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010021",
   "flags": [],
   "history": [
@@ -21729,7 +21729,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010022",
   "flags": [
    "manual_override"
@@ -21850,7 +21850,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010023",
   "flags": [],
   "history": [
@@ -21962,7 +21962,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010024",
   "flags": [],
   "history": [
@@ -22074,7 +22074,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010025",
   "flags": [
    "manual_override"
@@ -22201,7 +22201,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010026",
   "flags": [],
   "history": [
@@ -22313,7 +22313,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010027",
   "flags": [],
   "history": [
@@ -22425,7 +22425,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010029",
   "flags": [],
   "history": [
@@ -22537,7 +22537,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010030",
   "flags": [],
   "history": [
@@ -22649,7 +22649,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010031",
   "flags": [],
   "history": [
@@ -22761,7 +22761,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010032",
   "flags": [],
   "history": [
@@ -22873,7 +22873,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010034",
   "flags": [],
   "history": [
@@ -22985,7 +22985,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010035",
   "flags": [],
   "history": [
@@ -23097,7 +23097,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010036",
   "flags": [],
   "history": [
@@ -23209,7 +23209,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010037",
   "flags": [],
   "history": [
@@ -23321,7 +23321,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010038",
   "flags": [],
   "history": [
@@ -23433,7 +23433,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010039",
   "flags": [
    "manual_override"
@@ -23553,7 +23553,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010040",
   "flags": [],
   "history": [
@@ -23665,7 +23665,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010043",
   "flags": [],
   "history": [
@@ -23777,7 +23777,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010044",
   "flags": [],
   "history": [
@@ -23889,7 +23889,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010054",
   "flags": [],
   "history": [
@@ -24001,7 +24001,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010055",
   "flags": [],
   "history": [
@@ -24113,7 +24113,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010056",
   "flags": [],
   "history": [
@@ -24225,7 +24225,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010059",
   "flags": [
    "manual_override"
@@ -24345,7 +24345,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010060",
   "flags": [],
   "history": [
@@ -24457,7 +24457,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010062",
   "flags": [],
   "history": [
@@ -24569,7 +24569,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010063",
   "flags": [],
   "history": [
@@ -24681,7 +24681,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010064",
   "flags": [],
   "history": [
@@ -24793,7 +24793,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010065",
   "flags": [],
   "history": [
@@ -24905,7 +24905,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR010066",
   "flags": [],
   "history": [
@@ -25017,7 +25017,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020001",
   "flags": [],
   "history": [
@@ -25129,7 +25129,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020002",
   "flags": [
    "manual_override"
@@ -25140,7 +25140,7 @@
   },
   "blocker_evidence_date": "16 February 2021",
   "blocker_evidence_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020002/project-updates",
-  "blocker_evidence_snapshot": "data/raw/pins/2026-11-26/pages/TR020002/project-updates.html",
+  "blocker_evidence_snapshot": "data/raw/pins/2026-12-05/pages/TR020002/project-updates.html",
   "history": [
    {
     "snapshot_date": "2026-11-26",
@@ -25201,7 +25201,7 @@
   },
   "anticipated_submission_raw": "December 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020003",
   "flags": [],
   "anticipated_submission_date": "2027-12-31",
@@ -25266,7 +25266,7 @@
   },
   "anticipated_submission_raw": "November 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020004",
   "flags": [],
   "anticipated_submission_date": "2027-11-30",
@@ -25378,7 +25378,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR020005",
   "flags": [],
   "history": [
@@ -25490,7 +25490,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030001",
   "flags": [],
   "history": [
@@ -25602,7 +25602,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030002",
   "flags": [],
   "history": [
@@ -25714,7 +25714,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030003",
   "flags": [],
   "history": [
@@ -25826,7 +25826,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030006",
   "flags": [],
   "history": [
@@ -25938,7 +25938,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030007",
   "flags": [],
   "history": [
@@ -26050,7 +26050,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030008",
   "flags": [],
   "history": [
@@ -26113,7 +26113,7 @@
   },
   "anticipated_submission_raw": "June 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR0310002",
   "flags": [],
   "history": [
@@ -26225,7 +26225,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR040001",
   "flags": [],
   "history": [
@@ -26337,7 +26337,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR040002",
   "flags": [],
   "history": [
@@ -26449,7 +26449,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR040004",
   "flags": [],
   "history": [
@@ -26561,7 +26561,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR040005",
   "flags": [],
   "history": [
@@ -26673,7 +26673,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR040011",
   "flags": [],
   "history": [
@@ -26736,7 +26736,7 @@
   },
   "anticipated_submission_raw": "August 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR040012",
   "flags": [],
   "anticipated_submission_date": "2027-08-31",
@@ -26849,7 +26849,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050001",
   "flags": [],
   "history": [
@@ -26961,7 +26961,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050002",
   "flags": [],
   "history": [
@@ -27073,7 +27073,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050005",
   "flags": [],
   "history": [
@@ -27185,7 +27185,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050006",
   "flags": [],
   "history": [
@@ -27297,7 +27297,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050007",
   "flags": [],
   "history": [
@@ -27344,7 +27344,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 66,
+  "time_in_stage_days": 67,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -27378,14 +27378,14 @@
     "deadline": "2027-03-29",
     "end": null,
     "state": "running",
-    "days_taken": 66,
-    "days_vs_deadline": -115,
+    "days_taken": 67,
+    "days_vs_deadline": -114,
     "overrun_days": 0,
     "start_field": "Date Examination started",
     "end_field": "Date Examination closed"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR050008",
   "flags": [],
   "history": [
@@ -27448,7 +27448,7 @@
   },
   "anticipated_submission_raw": "May 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR0510001",
   "flags": [],
   "anticipated_submission_date": "2027-05-31",
@@ -27496,7 +27496,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 85,
+  "time_in_stage_days": 86,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -27542,14 +27542,14 @@
     "deadline": "2026-12-10",
     "end": null,
     "state": "running",
-    "days_taken": 85,
-    "days_vs_deadline": -6,
+    "days_taken": 86,
+    "days_vs_deadline": -5,
     "overrun_days": 0,
     "start_field": "Date Examination closed",
     "end_field": "Date of recommendation"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR0510002",
   "flags": [
    "withdrawn_date_conflicts_stage"
@@ -27598,7 +27598,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 23,
+  "time_in_stage_days": 24,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -27632,14 +27632,14 @@
     "deadline": "2027-05-11",
     "end": null,
     "state": "running",
-    "days_taken": 23,
-    "days_vs_deadline": -158,
+    "days_taken": 24,
+    "days_vs_deadline": -157,
     "overrun_days": 0,
     "start_field": "Date Examination started",
     "end_field": "Date Examination closed"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA010002",
   "flags": [],
   "history": [
@@ -27702,7 +27702,7 @@
   },
   "anticipated_submission_raw": "November 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA010003",
   "flags": [],
   "anticipated_submission_date": "2028-11-30",
@@ -27766,7 +27766,7 @@
   },
   "anticipated_submission_raw": "September 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA010004",
   "flags": [],
   "anticipated_submission_date": "2028-09-30",
@@ -27814,7 +27814,7 @@
   "delay_days": 0,
   "delay_running": true,
   "total_overrun_days": 0,
-  "time_in_stage_days": 15,
+  "time_in_stage_days": 16,
   "blocker": null,
   "blocker_evidence": null,
   "cost_m": null,
@@ -27836,14 +27836,14 @@
     "deadline": "2026-12-17",
     "end": null,
     "state": "running",
-    "days_taken": 15,
-    "days_vs_deadline": -13,
+    "days_taken": 16,
+    "days_vs_deadline": -12,
     "overrun_days": 0,
     "start_field": "Date of application",
     "end_field": "Date application accepted"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA010005",
   "flags": [],
   "history": [
@@ -27906,7 +27906,7 @@
   },
   "anticipated_submission_raw": "March 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA010006",
   "flags": [],
   "anticipated_submission_date": "2027-03-31",
@@ -27972,7 +27972,7 @@
   },
   "anticipated_submission_raw": "July 2027",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA0210001",
   "flags": [],
   "anticipated_submission_date": "2027-07-31",
@@ -28036,7 +28036,7 @@
   },
   "anticipated_submission_raw": "April 2028",
   "stages": [],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA0210003",
   "flags": [],
   "anticipated_submission_date": "2028-04-30",
@@ -28149,7 +28149,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WS010001",
   "flags": [],
   "history": [
@@ -28261,7 +28261,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WS010003",
   "flags": [],
   "history": [
@@ -28373,7 +28373,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WS010005",
   "flags": [],
   "history": [
@@ -28485,7 +28485,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WW010001",
   "flags": [],
   "history": [
@@ -28597,7 +28597,7 @@
     "end_field": "Date of decision"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source_url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WW010003",
   "flags": [],
   "history": [
