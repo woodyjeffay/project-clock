@@ -11,7 +11,13 @@
   "EN0110003",
   "EN0110022"
  ],
- "stage_mismatch": [],
+ "stage_mismatch": [
+  {
+   "ref": "EN010166",
+   "pins": "Withdrawn",
+   "planning_data": "decision"
+  }
+ ],
  "start_date_vs_application_date_mismatch": [],
  "point_more_than_5km_apart": [
   {
