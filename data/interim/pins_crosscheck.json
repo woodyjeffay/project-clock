@@ -1,5 +1,5 @@
 {
- "planning_data_snapshot": "data/raw/planning_data/2026-12-03/infrastructure-project.csv",
+ "planning_data_snapshot": "data/raw/planning_data/2026-12-09/infrastructure-project.csv",
  "pins_projects": 292,
  "planning_data_rows": 294,
  "matched": 291,
@@ -11,13 +11,7 @@
   "EN0110003",
   "EN0110022"
  ],
- "stage_mismatch": [
-  {
-   "ref": "EN010166",
-   "pins": "Withdrawn",
-   "planning_data": "decision"
-  }
- ],
+ "stage_mismatch": [],
  "start_date_vs_application_date_mismatch": [],
  "point_more_than_5km_apart": [
   {
