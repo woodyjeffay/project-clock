@@ -11,7 +11,18 @@
   "EN0110003",
   "EN0110022"
  ],
- "stage_mismatch": [],
+ "stage_mismatch": [
+  {
+   "ref": "BC0410001",
+   "pins": "Decision",
+   "planning_data": "recommendation"
+  },
+  {
+   "ref": "TR0510002",
+   "pins": "Decision",
+   "planning_data": "recommendation"
+  }
+ ],
  "start_date_vs_application_date_mismatch": [],
  "point_more_than_5km_apart": [
   {
