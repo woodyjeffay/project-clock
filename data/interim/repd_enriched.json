@@ -388,7 +388,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Hornsea Power Station 4' (ORSTED HORNSEA PROJECT FOUR LIMITED) is contracted to connect at Creyke Beck 400kV Substation from 2028-10-30 (status: Scoping). REPD: planning permission granted 2023-07-12, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Hornsea Power Station 4' (ORSTED HORNSEA PROJECT FOUR LIMITED) is contracted to connect at Creyke Beck 400kV Substation from 2028-10-30 (status: Scoping). REPD: planning permission granted 2023-07-12, awaiting construction."
 },
 {
 "ref": "2541",
@@ -956,7 +956,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Mona Offshore Wind Farm' (Mona Offshore Wind Limited) is contracted to connect at Bodelwyddan 400kV Substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2025-07-04, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Mona Offshore Wind Farm' (Mona Offshore Wind Limited) is contracted to connect at Bodelwyddan 400kV Substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2025-07-04, awaiting construction."
 },
 {
 "ref": "10919",
@@ -1028,7 +1028,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Morgan Offshore Wind Farm' (Morgan Offshore Wind Limited) is contracted to connect at Penwortham 400kV Substation from 2029-11-30 (status: Scoping). REPD: planning permission granted 2025-08-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Morgan Offshore Wind Farm' (Morgan Offshore Wind Limited) is contracted to connect at Penwortham 400kV Substation from 2029-11-30 (status: Scoping). REPD: planning permission granted 2025-08-29, awaiting construction."
 },
 {
 "ref": "11109",
@@ -1100,7 +1100,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Dogger Bank South East' (RWE Renewables UK Dogger Bank South (East) Limited) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Dogger Bank South East' (RWE Renewables UK Dogger Bank South (East) Limited) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
 },
 {
 "ref": "11663",
@@ -1231,7 +1231,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Dogger Bank South West' (RWE RENEWABLES UK DOGGER BANK SOUTH (WEST) LIMITED) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Dogger Bank South West' (RWE RENEWABLES UK DOGGER BANK SOUTH (WEST) LIMITED) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
 },
 {
 "ref": "6947",
@@ -2264,7 +2264,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Five Estuaries Offshore Wind Farm' (FIVE ESTUARIES OFFSHORE WIND FARM LIMITED) is contracted to connect at Five Estuaries 220/66 kV Offshore Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2025-12-17, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Five Estuaries Offshore Wind Farm' (FIVE ESTUARIES OFFSHORE WIND FARM LIMITED) is contracted to connect at Five Estuaries 220/66 kV Offshore Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2025-12-17, awaiting construction."
 },
 {
 "ref": "14018",
@@ -2515,7 +2515,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'North Falls Offshore Wind Farm' (NORTH FALLS OFFSHORE WIND FARM LIMITED) is contracted to connect at North Falls Offshore Platform Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'North Falls Offshore Wind Farm' (NORTH FALLS OFFSHORE WIND FARM LIMITED) is contracted to connect at North Falls Offshore Platform Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
 },
 {
 "ref": "11613",
@@ -3826,7 +3826,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'East Anglia Two' (EAST ANGLIA TWO LIMITED) is contracted to connect at EA2A and EA2B 275/66kV Offshore Platform from 2028-03-31 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'East Anglia Two' (EAST ANGLIA TWO LIMITED) is contracted to connect at EA2A and EA2B 275/66kV Offshore Platform from 2028-03-31 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
 },
 {
 "ref": "12588",
@@ -4261,7 +4261,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'East Anglia One North' (EAST ANGLIA ONE NORTH LIMITED) is contracted to connect at Friston 400kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'East Anglia One North' (EAST ANGLIA ONE NORTH LIMITED) is contracted to connect at Friston 400kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
 },
 {
 "ref": "7699",
@@ -4331,7 +4331,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Awel Y Mor' (AWEL Y MOR OFFSHORE WIND FARM LIMITED) is contracted to connect at Bodelwyddan 400kV Substation from 2028-04-01 (status: Scoping). REPD: planning permission granted 2023-09-20, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Awel Y Mor' (AWEL Y MOR OFFSHORE WIND FARM LIMITED) is contracted to connect at Bodelwyddan 400kV Substation from 2028-04-01 (status: Scoping). REPD: planning permission granted 2023-09-20, awaiting construction."
 },
 {
 "ref": "15528",
@@ -4589,7 +4589,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'One Earth Solar Farm' (ONE EARTH SOLAR FARM LIMITED) is contracted to connect at High Marnham 400kV Substation from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-07-08, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'One Earth Solar Farm' (ONE EARTH SOLAR FARM LIMITED) is contracted to connect at High Marnham 400kV Substation from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-07-08, awaiting construction."
 },
 {
 "ref": "15425",
@@ -4659,7 +4659,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Auchentiber Farm 700MW BESS' (GPC 700 Ltd) is contracted to connect at Auchentiber Farm BESS 400kV Substation from 2029-10-17 (status: Scoping). REPD: planning permission granted 2024-09-11, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Auchentiber Farm 700MW BESS' (GPC 700 Ltd) is contracted to connect at Auchentiber Farm BESS 400kV Substation from 2029-10-17 (status: Scoping). REPD: planning permission granted 2024-09-11, awaiting construction."
 },
 {
 "ref": "13362",
@@ -4847,7 +4847,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Cottam Solar PV + BESS' (COTTAM SOLAR PROJECT LIMITED) is contracted to connect at Cottam 400kV Substation from 2029-09-01 (status: Consents Approved). REPD: planning permission granted 2024-09-05, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Cottam Solar PV + BESS' (COTTAM SOLAR PROJECT LIMITED) is contracted to connect at Cottam 400kV Substation from 2029-09-01 (status: Consents Approved). REPD: planning permission granted 2024-09-05, awaiting construction."
 },
 {
 "ref": "13600",
@@ -4987,7 +4987,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Daines BESS' (SSE DAINES BESS LIMITED) is contracted to connect at Daines 400kV Substation from 2028-10-27 (status: Scoping). REPD: planning permission granted 2025-05-15, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Daines BESS' (SSE DAINES BESS LIMITED) is contracted to connect at Daines 400kV Substation from 2028-10-27 (status: Scoping). REPD: planning permission granted 2025-05-15, awaiting construction."
 },
 {
 "ref": "18138",
@@ -5116,7 +5116,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Cruachan Expansion' (Drax Cruachan Expansion Limited) is contracted to connect at Cruachan 275kV Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2023-07-21, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Cruachan Expansion' (Drax Cruachan Expansion Limited) is contracted to connect at Cruachan 275kV Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2023-07-21, awaiting construction."
 },
 {
 "ref": "9954",
@@ -5245,7 +5245,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Green Volt Offshore Windfarm' (Green Volt Offshore Windfarm Ltd) is contracted to connect at New Deer 400kV from 2029-03-31 (status: Scoping). REPD: planning permission granted 2024-04-19, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Green Volt Offshore Windfarm' (Green Volt Offshore Windfarm Ltd) is contracted to connect at New Deer 400kV from 2029-03-31 (status: Scoping). REPD: planning permission granted 2024-04-19, awaiting construction."
 },
 {
 "ref": "15797",
@@ -5374,7 +5374,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Spalding PV and BESS Station' (ETP UK 1 LTD) is contracted to connect at Weston Marsh 400kV Substation from 2033-07-30 (status: Scoping). REPD: planning permission granted 2023-06-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Spalding PV and BESS Station' (ETP UK 1 LTD) is contracted to connect at Weston Marsh 400kV Substation from 2033-07-30 (status: Scoping). REPD: planning permission granted 2023-06-14, awaiting construction."
 },
 {
 "ref": "17000",
@@ -5444,7 +5444,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Eggborough' (SSE EGGBOROUGH LIMITED) is contracted to connect at Eggborough 400kV Substation from 2032-06-16 (status: Scoping). REPD: planning permission granted 2025-05-30, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Eggborough' (SSE EGGBOROUGH LIMITED) is contracted to connect at Eggborough 400kV Substation from 2032-06-16 (status: Scoping). REPD: planning permission granted 2025-05-30, awaiting construction."
 },
 {
 "ref": "14144",
@@ -6738,7 +6738,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Redshaw Energy Park' (Redshaw Energy Park Developments LLP) is contracted to connect at Redshaw Energy Park 132kV substation from 2031-10-30 (status: Scoping). REPD: planning permission granted 2025-08-20, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Redshaw Energy Park' (Redshaw Energy Park Developments LLP) is contracted to connect at Redshaw Energy Park 132kV substation from 2031-10-30 (status: Scoping). REPD: planning permission granted 2025-08-20, awaiting construction."
 },
 {
 "ref": "16723",
@@ -7715,7 +7715,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Sunnica' (SUNNICA LIMITED) is contracted to connect at South Anglia Connection Node D 400kV Substation from 2030-10-31 (status: Consents Approved). REPD: planning permission granted 2024-07-12, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Sunnica' (SUNNICA LIMITED) is contracted to connect at South Anglia Connection Node D 400kV Substation from 2030-10-31 (status: Consents Approved). REPD: planning permission granted 2024-07-12, awaiting construction."
 },
 {
 "ref": "8162",
@@ -7785,7 +7785,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Longfield Solar' (LONGFIELD SOLAR ENERGY FARM LIMITED) is contracted to connect at Bulls Lodge 400kV Substation from 2028-10-31 (status: Scoping). REPD: planning permission granted 2023-06-26, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Longfield Solar' (LONGFIELD SOLAR ENERGY FARM LIMITED) is contracted to connect at Bulls Lodge 400kV Substation from 2028-10-31 (status: Scoping). REPD: planning permission granted 2023-06-26, awaiting construction."
 },
 {
 "ref": "9248",
@@ -7914,7 +7914,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Heckington Fen Solar Park' (Ecotricity (Heck Fen Solar) Limited) is contracted to connect at Bicker Fen 400kV Substation from 2028-10-01 (status: Scoping). REPD: planning permission granted 2025-01-24, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Heckington Fen Solar Park' (Ecotricity (Heck Fen Solar) Limited) is contracted to connect at Bicker Fen 400kV Substation from 2028-10-01 (status: Scoping). REPD: planning permission granted 2025-01-24, awaiting construction."
 },
 {
 "ref": "10916",
@@ -7984,7 +7984,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'West Burton Solar Project' (WEST BURTON SOLAR PROJECT LIMITED) is contracted to connect at West Burton 400kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2025-01-24, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'West Burton Solar Project' (WEST BURTON SOLAR PROJECT LIMITED) is contracted to connect at West Burton 400kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2025-01-24, awaiting construction."
 },
 {
 "ref": "10922",
@@ -9280,7 +9280,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Glenside Farm BESS' (GPC 1211 Ltd) is contracted to connect at Denny North 275/132kV from 2031-10-31 (status: Scoping). REPD: planning permission granted 2025-02-25, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Glenside Farm BESS' (GPC 1211 Ltd) is contracted to connect at Denny North 275/132kV from 2031-10-31 (status: Scoping). REPD: planning permission granted 2025-02-25, awaiting construction."
 },
 {
 "ref": "15005",
@@ -10080,7 +10080,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Great Oak Solar' (RWE Renewables UK Solar and Storage Limited) is contracted to connect at South Anglia Connection Node B 400kV Substation from 2034-10-31 (status: Scoping). REPD: planning permission granted 2025-03-28, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Great Oak Solar' (RWE Renewables UK Solar and Storage Limited) is contracted to connect at South Anglia Connection Node B 400kV Substation from 2034-10-31 (status: Scoping). REPD: planning permission granted 2025-03-28, awaiting construction."
 },
 {
 "ref": "17754",
@@ -10880,7 +10880,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Glenmuckloch Pumped Storage' (GLENMUCKLOCH PUMPED STORAGE HYDRO LIMITED) is contracted to connect at Glenmuckloch 132kV Substation from 2029-05-18 (status: Consents Approved). REPD: planning permission granted 2016-11-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Glenmuckloch Pumped Storage' (GLENMUCKLOCH PUMPED STORAGE HYDRO LIMITED) is contracted to connect at Glenmuckloch 132kV Substation from 2029-05-18 (status: Consents Approved). REPD: planning permission granted 2016-11-29, awaiting construction."
 },
 {
 "ref": "9427",
@@ -11820,7 +11820,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Red Moss Farm' (QAIR RENEWABLES UK LIMITED) is contracted to connect at Red Moss Farm 132kV from 2031-05-30 (status: Scoping). REPD: planning permission granted 2025-06-19, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Red Moss Farm' (QAIR RENEWABLES UK LIMITED) is contracted to connect at Red Moss Farm 132kV from 2031-05-30 (status: Scoping). REPD: planning permission granted 2025-06-19, awaiting construction."
 },
 {
 "ref": "14542",
@@ -12609,7 +12609,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Newarthill Energy Park' (Dalzell (Newarthill) Ltd) is contracted to connect at Newarthill Energy Park 275kV from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-02-04, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Newarthill Energy Park' (Dalzell (Newarthill) Ltd) is contracted to connect at Newarthill Energy Park 275kV from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-02-04, awaiting construction."
 },
 {
 "ref": "14987",
@@ -14080,7 +14080,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Stracathro BESS' (Opdenergy UK 8 Limited) is contracted to connect at Stracathro BESS 275kV Substation from 2032-06-30 (status: Scoping). REPD: planning permission granted 2025-08-13, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Stracathro BESS' (Opdenergy UK 8 Limited) is contracted to connect at Stracathro BESS 275kV Substation from 2032-06-30 (status: Scoping). REPD: planning permission granted 2025-08-13, awaiting construction."
 },
 {
 "ref": "15779",
@@ -14810,7 +14810,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Fenwick Solar Project' (FENWICK SOLAR PROJECT LIMITED) is contracted to connect at Thorpe Marsh 400kV Substation from 2032-04-16 (status: Scoping). REPD: planning permission granted 2026-02-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Fenwick Solar Project' (FENWICK SOLAR PROJECT LIMITED) is contracted to connect at Thorpe Marsh 400kV Substation from 2032-04-16 (status: Scoping). REPD: planning permission granted 2026-02-18, awaiting construction."
 },
 {
 "ref": "10936",
@@ -14940,17 +14940,17 @@
 "tec_match": {
 "tec_project_id": "a0l8e0000010wUMAAY",
 "tec_name": "Smeaton BESS",
-"tec_customer": "KONA ASSET 3 LIMITED",
+"tec_customer": "SMEATON BESS LIMITED",
 "tec_site": "Smeaton 400kV",
 "tec_status": "Consents Approved",
 "tec_first_connection": "2028-07-31",
 "tec_mw": 228.0,
 "confidence": "high",
 "name_set": 100.0,
-"org_agree": true
+"org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Smeaton BESS' (KONA ASSET 3 LIMITED) is contracted to connect at Smeaton 400kV from 2028-07-31 (status: Consents Approved). REPD: planning permission granted 2024-08-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Smeaton BESS' (SMEATON BESS LIMITED) is contracted to connect at Smeaton 400kV from 2028-07-31 (status: Consents Approved). REPD: planning permission granted 2024-08-29, awaiting construction."
 },
 {
 "ref": "18621",
@@ -15208,7 +15208,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Clash Gour' (CLASH GOUR WINDFARM HOLDINGS LIMITED) is contracted to connect at Clash Gour Wind Farm 132kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2022-04-19, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Clash Gour' (CLASH GOUR WINDFARM HOLDINGS LIMITED) is contracted to connect at Clash Gour Wind Farm 132kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2022-04-19, awaiting construction."
 },
 {
 "ref": "8999",
@@ -15794,7 +15794,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'WORSET LANE BESS' (FIELD HARTMOOR LTD) is contracted to connect at Hartmoor 275kV Substation from 2029-05-31 (status: Consents Approved). REPD: planning permission granted 2023-01-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'WORSET LANE BESS' (FIELD HARTMOOR LTD) is contracted to connect at Hartmoor 275kV Substation from 2029-05-31 (status: Consents Approved). REPD: planning permission granted 2023-01-18, awaiting construction."
 },
 {
 "ref": "11656",
@@ -15982,7 +15982,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Spennymoor Greener Grid Park' (Spennymoor Grid Solutions Limited) is contracted to connect at Spennymoor 400kV Substation from 2028-10-01 (status: Consents Approved). REPD: planning permission granted 2025-07-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Spennymoor Greener Grid Park' (Spennymoor Grid Solutions Limited) is contracted to connect at Spennymoor 400kV Substation from 2028-10-01 (status: Consents Approved). REPD: planning permission granted 2025-07-14, awaiting construction."
 },
 {
 "ref": "13607",
@@ -16170,7 +16170,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Bolney Farm' (Dragon Green 2 Renewables Ltd) is contracted to connect at Bolney 400kV Substation from 2037-10-30 (status: Scoping). REPD: planning permission granted 2024-09-05, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Bolney Farm' (Dragon Green 2 Renewables Ltd) is contracted to connect at Bolney 400kV Substation from 2037-10-30 (status: Scoping). REPD: planning permission granted 2024-09-05, awaiting construction."
 },
 {
 "ref": "14677",
@@ -16369,7 +16369,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Salters Battery Storage' (BUCCLEUCH ESTATES, LTD. (THE)) is contracted to connect at Dalkeith 400kV Substation from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-05-12, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Salters Battery Storage' (BUCCLEUCH ESTATES, LTD. (THE)) is contracted to connect at Dalkeith 400kV Substation from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-05-12, awaiting construction."
 },
 {
 "ref": "15375",
@@ -16734,7 +16734,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Knocknagael BESS' (FIELD KNOCKNAGAEL LTD) is contracted to connect at Knocknagael 132kV Substation from 2029-07-30 (status: Awaiting Consents). REPD: planning permission granted 2026-02-04, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Knocknagael BESS' (FIELD KNOCKNAGAEL LTD) is contracted to connect at Knocknagael 132kV Substation from 2029-07-30 (status: Awaiting Consents). REPD: planning permission granted 2026-02-04, awaiting construction."
 },
 {
 "ref": "16212",
@@ -16992,7 +16992,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'North Lanrigg Battery Storage' (North Lanrigg Battery Storage Ltd) is contracted to connect at North Lanrigg Substation from 2028-10-30 (status: Scoping). REPD: planning permission granted 2025-07-24, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'North Lanrigg Battery Storage' (North Lanrigg Battery Storage Ltd) is contracted to connect at North Lanrigg Substation from 2028-10-30 (status: Scoping). REPD: planning permission granted 2025-07-24, awaiting construction."
 },
 {
 "ref": "17028",
@@ -17239,7 +17239,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Fyrish Battery Storage' (Field Fyrish Ltd) is contracted to connect at Fyrish 132kV Substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2026-09-07, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Fyrish Battery Storage' (Field Fyrish Ltd) is contracted to connect at Fyrish 132kV Substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2026-09-07, awaiting construction."
 },
 {
 "ref": "17161",
@@ -17309,7 +17309,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Sunbury BESS' (SUNBURY BESS LTD) is contracted to connect at Laleham GSP (SEPD) from 2031-02-24 (status: Scoping). REPD: planning permission granted 2026-01-16, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Sunbury BESS' (SUNBURY BESS LTD) is contracted to connect at Laleham GSP (SEPD) from 2031-02-24 (status: Scoping). REPD: planning permission granted 2026-01-16, awaiting construction."
 },
 {
 "ref": "17325",
@@ -18345,7 +18345,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Heysham 200MW BESS' (Decerna Limited) is contracted to connect at Heysham 132kV Substation from 2037-10-31 (status: Scoping). REPD: planning permission granted 2022-05-23, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Heysham 200MW BESS' (Decerna Limited) is contracted to connect at Heysham 132kV Substation from 2037-10-31 (status: Scoping). REPD: planning permission granted 2022-05-23, awaiting construction."
 },
 {
 "ref": "9592",
@@ -18592,7 +18592,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Stornoway Wind Farm' (STORNOWAY WIND FARM LIMITED) is contracted to connect at Arnish 275kV Substation from 2030-10-31 (status: Consents Approved). REPD: planning permission granted 2022-01-05, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Stornoway Wind Farm' (STORNOWAY WIND FARM LIMITED) is contracted to connect at Arnish 275kV Substation from 2030-10-31 (status: Consents Approved). REPD: planning permission granted 2022-01-05, awaiting construction."
 },
 {
 "ref": "13569",
@@ -21412,7 +21412,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Clashindarroch Windfarm Extension' (CLASHINDARROCH WINDFARM EXTENSION LIMITED) is contracted to connect at Clashindarroch Windfarm Extension 132kV Substation from 2033-10-31 (status: Scoping). REPD: planning permission granted 2025-12-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Clashindarroch Windfarm Extension' (CLASHINDARROCH WINDFARM EXTENSION LIMITED) is contracted to connect at Clashindarroch Windfarm Extension 132kV Substation from 2033-10-31 (status: Scoping). REPD: planning permission granted 2025-12-18, awaiting construction."
 },
 {
 "ref": "15422",
@@ -22457,7 +22457,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Energy Isles' (ENERGY ISLES SHETLAND LIMITED) is contracted to connect at Energy Isles 132kV Substation from 2032-10-30 (status: Consents Approved). REPD: planning permission granted 2023-10-02, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Energy Isles' (ENERGY ISLES SHETLAND LIMITED) is contracted to connect at Energy Isles 132kV Substation from 2032-10-30 (status: Consents Approved). REPD: planning permission granted 2023-10-02, awaiting construction."
 },
 {
 "ref": "15544",
@@ -23972,7 +23972,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Dunside Wind Farm (Formally Fallago Rig 2 Wind Farm)' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at Fallago 400/33kV from 2029-04-30 (status: Awaiting Consents). REPD: planning permission granted 2026-03-24, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Dunside Wind Farm (Formally Fallago Rig 2 Wind Farm)' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at Fallago 400/33kV from 2029-04-30 (status: Awaiting Consents). REPD: planning permission granted 2026-03-24, awaiting construction."
 },
 {
 "ref": "13176",
@@ -24536,7 +24536,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Ourack Wind Farm' (OURACK WIND FARM LLP) is contracted to connect at Ourack 132/33kV Substation from 2032-03-31 (status: Consents Approved). REPD: planning permission granted 2025-03-25, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Ourack Wind Farm' (OURACK WIND FARM LLP) is contracted to connect at Ourack 132/33kV Substation from 2032-03-31 (status: Consents Approved). REPD: planning permission granted 2025-03-25, awaiting construction."
 },
 {
 "ref": "13002",
@@ -25100,7 +25100,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Shaftesbury Energy Park' (TAGENERGY DEVELOPMENT UK LIMITED) is contracted to connect at Shaftesbury 132kV Substation from 2036-12-06 (status: Consents Approved). REPD: planning permission granted 2023-03-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Shaftesbury Energy Park' (TAGENERGY DEVELOPMENT UK LIMITED) is contracted to connect at Shaftesbury 132kV Substation from 2036-12-06 (status: Consents Approved). REPD: planning permission granted 2023-03-29, awaiting construction."
 },
 {
 "ref": "10876",
@@ -25465,7 +25465,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Pentland Floating Offshore Wind Farm' (HIGHLAND WIND LIMITED) is contracted to connect at Pentland Floating Offshore Wind Farm 132/66kV from 2028-04-03 (status: Consents Approved). REPD: planning permission granted 2023-06-28, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Pentland Floating Offshore Wind Farm' (HIGHLAND WIND LIMITED) is contracted to connect at Pentland Floating Offshore Wind Farm 132/66kV from 2028-04-03 (status: Consents Approved). REPD: planning permission granted 2023-06-28, awaiting construction."
 },
 {
 "ref": "12026",
@@ -26313,7 +26313,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Flemyland Battery Storage' (Flemyland Battery Storage Limited) is contracted to connect at Kilwinning 132/33kV from 2029-04-27 (status: Consents Approved). REPD: planning permission granted 2024-12-06, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Flemyland Battery Storage' (Flemyland Battery Storage Limited) is contracted to connect at Kilwinning 132/33kV from 2029-04-27 (status: Consents Approved). REPD: planning permission granted 2024-12-06, awaiting construction."
 },
 {
 "ref": "13835",
@@ -31348,7 +31348,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Mid Moile Wind Farm' (ENERGIEKONTOR UK LTD) is contracted to connect at Mid Moile Wind Farm 275/132kV Substatio from 2031-10-31 (status: Scoping). REPD: planning permission granted 2025-01-30, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Mid Moile Wind Farm' (ENERGIEKONTOR UK LTD) is contracted to connect at Mid Moile Wind Farm 275/132kV Substatio from 2031-10-31 (status: Scoping). REPD: planning permission granted 2025-01-30, awaiting construction."
 },
 {
 "ref": "20307",
@@ -32609,7 +32609,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Chleansaid Wind Farm' (ESB ASSET DEVELOPMENT UK LIMITED) is contracted to connect at Chleansaid Wind Farm 132kV Substation from 2028-09-10 (status: Consents Approved). REPD: planning permission granted 2023-12-15, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Chleansaid Wind Farm' (ESB ASSET DEVELOPMENT UK LIMITED) is contracted to connect at Chleansaid Wind Farm 132kV Substation from 2028-09-10 (status: Consents Approved). REPD: planning permission granted 2023-12-15, awaiting construction."
 },
 {
 "ref": "11621",
@@ -33175,7 +33175,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Craiginmoddie Wind Farm' (ENERGYFARM UK CRAIGINMODDIE LLP) is contracted to connect at Maybole 132/33kV from 2031-09-30 (status: Scoping). REPD: planning permission granted 2025-11-05, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Craiginmoddie Wind Farm' (ENERGYFARM UK CRAIGINMODDIE LLP) is contracted to connect at Maybole 132/33kV from 2031-09-30 (status: Scoping). REPD: planning permission granted 2025-11-05, awaiting construction."
 },
 {
 "ref": "9468",
@@ -34738,7 +34738,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Garn Fach Wind Farm' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at MID WALES CONNECTION NODE A 400KV SUBSTATION from 2037-10-31 (status: Scoping). REPD: planning permission granted 2024-10-22, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Garn Fach Wind Farm' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at MID WALES CONNECTION NODE A 400KV SUBSTATION from 2037-10-31 (status: Scoping). REPD: planning permission granted 2024-10-22, awaiting construction."
 },
 {
 "ref": "8482",
@@ -35077,7 +35077,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Bhlaraidh Extension Wind Farm' (SSE GENERATION LIMITED) is contracted to connect at Bhlaraidh 132/33kV Substation from 2029-08-17 (status: Scoping). REPD: planning permission granted 2022-08-30, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Bhlaraidh Extension Wind Farm' (SSE GENERATION LIMITED) is contracted to connect at Bhlaraidh 132/33kV Substation from 2029-08-17 (status: Scoping). REPD: planning permission granted 2022-08-30, awaiting construction."
 },
 {
 "ref": "8364",
@@ -35147,7 +35147,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Tomchrasky Wind Farm' (E Power Limited) is contracted to connect at Tomchrasky Wind Farm 132/33kV Substation from 2032-03-31 (status: Consents Approved). REPD: planning permission granted 2025-05-06, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Tomchrasky Wind Farm' (E Power Limited) is contracted to connect at Tomchrasky Wind Farm 132/33kV Substation from 2032-03-31 (status: Consents Approved). REPD: planning permission granted 2025-05-06, awaiting construction."
 },
 {
 "ref": "16026",
@@ -35287,7 +35287,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Kirkan Wind Farm' (KIRKAN WIND FARM LIMITED) is contracted to connect at Corriemoillie 2 400/132kV Substation from 2033-10-31 (status: Scoping). REPD: planning permission granted 2023-07-25, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Kirkan Wind Farm' (KIRKAN WIND FARM LIMITED) is contracted to connect at Corriemoillie 2 400/132kV Substation from 2033-10-31 (status: Scoping). REPD: planning permission granted 2023-07-25, awaiting construction."
 },
 {
 "ref": "3417",
@@ -35593,7 +35593,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Tealing Solar & Storage' (SIRIUS ECODEV (TEALING) LTD) is contracted to connect at Tealing IDNO 132/33kV from 2028-10-31 (status: Awaiting Consents). REPD: planning permission granted 2023-12-13, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Tealing Solar & Storage' (SIRIUS ECODEV (TEALING) LTD) is contracted to connect at Tealing IDNO 132/33kV from 2028-10-31 (status: Awaiting Consents). REPD: planning permission granted 2023-12-13, awaiting construction."
 },
 {
 "ref": "11869",
@@ -36275,7 +36275,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Tangy IV WF' (SSE Renewables Services (UK) Limited) is contracted to connect at Tangy IV 132KV Substation from 2029-04-30 (status: Scoping). REPD: planning permission granted 2019-12-20, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Tangy IV WF' (SSE Renewables Services (UK) Limited) is contracted to connect at Tangy IV 132KV Substation from 2029-04-30 (status: Scoping). REPD: planning permission granted 2019-12-20, awaiting construction."
 },
 {
 "ref": "7587",
@@ -36345,7 +36345,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Heathland Wind Farm' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at Heathland 132/33kV Substation from 2028-09-29 (status: Scoping). REPD: planning permission granted 2022-02-09, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Heathland Wind Farm' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at Heathland 132/33kV Substation from 2028-09-29 (status: Scoping). REPD: planning permission granted 2022-02-09, awaiting construction."
 },
 {
 "ref": "8455",
@@ -37213,7 +37213,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Achany Extension Wind Farm' (SSE GENERATION LIMITED) is contracted to connect at ACHANY EXTENSION WIND FARM 132/33KV Substation from 2029-03-26 (status: Awaiting Consents). REPD: planning permission granted 2023-05-22, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Achany Extension Wind Farm' (SSE GENERATION LIMITED) is contracted to connect at ACHANY EXTENSION WIND FARM 132/33KV Substation from 2029-03-26 (status: Awaiting Consents). REPD: planning permission granted 2023-05-22, awaiting construction."
 },
 {
 "ref": "12117",
@@ -38074,7 +38074,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Strath Oykel Wind Farm' (ENERGYFARM STRATH OYKEL LLP) is contracted to connect at Shin 1 GSP from 2032-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-01-08, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Strath Oykel Wind Farm' (ENERGYFARM STRATH OYKEL LLP) is contracted to connect at Shin 1 GSP from 2032-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-01-08, awaiting construction."
 },
 {
 "ref": "5195",
@@ -39781,7 +39781,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Cairn Duhie Wind Farm' (CAIRN DUHIE ENERGY LIMITED) is contracted to connect at Berryburn 275/33kV GSP Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-02-02, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Cairn Duhie Wind Farm' (CAIRN DUHIE ENERGY LIMITED) is contracted to connect at Berryburn 275/33kV GSP Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-02-02, awaiting construction."
 },
 {
 "ref": "7871",
@@ -39851,7 +39851,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Artfield Forest Wind Farm' (ARTFIELD FOREST WIND FARM LTD) is contracted to connect at Artfield Forest Wind Farm 132kV Substation from 2030-06-28 (status: Consents Approved). REPD: planning permission granted 2023-02-10, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Artfield Forest Wind Farm' (ARTFIELD FOREST WIND FARM LTD) is contracted to connect at Artfield Forest Wind Farm 132kV Substation from 2030-06-28 (status: Consents Approved). REPD: planning permission granted 2023-02-10, awaiting construction."
 },
 {
 "ref": "8418",
@@ -40109,7 +40109,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Bankend Rig III Wind Farm' (WILSON RENEWABLES III LLP) is contracted to connect at Bankend Rig III 132kV Collector Substation from 2030-04-30 (status: Scoping). REPD: planning permission granted 2025-11-21, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Bankend Rig III Wind Farm' (WILSON RENEWABLES III LLP) is contracted to connect at Bankend Rig III 132kV Collector Substation from 2030-04-30 (status: Scoping). REPD: planning permission granted 2025-11-21, awaiting construction."
 },
 {
 "ref": "15542",
@@ -40297,7 +40297,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Lethans Wind Farm Extension' (LETHANS EAST WIND FARM LIMITED) is contracted to connect at Lethans Collector 132kV Substation from 2029-10-31 (status: Consents Approved). REPD: planning permission granted 2024-08-08, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Lethans Wind Farm Extension' (LETHANS EAST WIND FARM LIMITED) is contracted to connect at Lethans Collector 132kV Substation from 2029-10-31 (status: Consents Approved). REPD: planning permission granted 2024-08-08, awaiting construction."
 },
 {
 "ref": "13625",
@@ -40614,7 +40614,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Carn Fearna Wind Farm' (Carn Fearna Wind Farm Limited) is contracted to connect at Carn Fearna Wind Farm 132/33kV Substation from 2030-06-30 (status: Scoping). REPD: planning permission granted 2026-08-06, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Carn Fearna Wind Farm' (Carn Fearna Wind Farm Limited) is contracted to connect at Carn Fearna Wind Farm 132/33kV Substation from 2030-06-30 (status: Scoping). REPD: planning permission granted 2026-08-06, awaiting construction."
 },
 {
 "ref": "19493",
@@ -40743,7 +40743,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Lorg Wind Farm' (RWE Renewables UK Onshore Wind Limited) is contracted to connect at Lorg Wind Farm 132/32kV from 2028-04-07 (status: Awaiting Consents). REPD: planning permission granted 2026-01-20, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Lorg Wind Farm' (RWE Renewables UK Onshore Wind Limited) is contracted to connect at Lorg Wind Farm 132/32kV from 2028-04-07 (status: Awaiting Consents). REPD: planning permission granted 2026-01-20, awaiting construction."
 },
 {
 "ref": "10541",
@@ -40883,7 +40883,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Dolphingstone Farm' (BSSL EAST LOTHIAN 1 LTD) is contracted to connect at Cockenzie 275/33kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2025-07-04, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Dolphingstone Farm' (BSSL EAST LOTHIAN 1 LTD) is contracted to connect at Cockenzie 275/33kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2025-07-04, awaiting construction."
 },
 {
 "ref": "7582",
@@ -41517,7 +41517,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Knockkippen Energy Park' (KNOCKKIPPEN WIND ENERGY LIMITED) is contracted to connect at Ayr GSP from 2028-08-30 (status: Scoping). REPD: planning permission granted 2025-04-30, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Knockkippen Energy Park' (KNOCKKIPPEN WIND ENERGY LIMITED) is contracted to connect at Ayr GSP from 2028-08-30 (status: Scoping). REPD: planning permission granted 2025-04-30, awaiting construction."
 },
 {
 "ref": "11864",
@@ -42977,7 +42977,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Beaw Field Wind Farm' (BEAW FIELD SHETLAND LIMITED) is contracted to connect at Beaw Field 132/33kV Substation from 2032-10-29 (status: Consents Approved). REPD: planning permission granted 2017-11-30, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Beaw Field Wind Farm' (BEAW FIELD SHETLAND LIMITED) is contracted to connect at Beaw Field 132/33kV Substation from 2032-10-29 (status: Consents Approved). REPD: planning permission granted 2017-11-30, awaiting construction."
 },
 {
 "ref": "10774",
@@ -43366,7 +43366,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Knockcronal Wind Farm' (Knockcronal Wind Farm Limited) is contracted to connect at Knockcronal Wind Farm 33kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2025-11-05, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Knockcronal Wind Farm' (Knockcronal Wind Farm Limited) is contracted to connect at Knockcronal Wind Farm 33kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2025-11-05, awaiting construction."
 },
 {
 "ref": "9980",
@@ -44166,7 +44166,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Penwortham BESS' (PENWORTHAM (BES) LTD) is contracted to connect at Penwortham 400kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2022-04-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Penwortham BESS' (PENWORTHAM (BES) LTD) is contracted to connect at Penwortham 400kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2022-04-29, awaiting construction."
 },
 {
 "ref": "11559",
@@ -44708,7 +44708,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Fferm Solar Pentir' (LIGHTSOURCE SPV 191 LIMITED) is contracted to connect at Pentir 400kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-09-09, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Fferm Solar Pentir' (LIGHTSOURCE SPV 191 LIMITED) is contracted to connect at Pentir 400kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-09-09, awaiting construction."
 },
 {
 "ref": "16131",
@@ -45497,7 +45497,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Cloud Hill Windfarm' (Cloud Hill Windfarm Limited) is contracted to connect at Glenglass 132/33kV from 2030-05-31 (status: Awaiting Consents). REPD: planning permission granted 2025-12-16, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Cloud Hill Windfarm' (Cloud Hill Windfarm Limited) is contracted to connect at Glenglass 132/33kV from 2030-05-31 (status: Awaiting Consents). REPD: planning permission granted 2025-12-16, awaiting construction."
 },
 {
 "ref": "20388",
@@ -46179,7 +46179,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Sclenteuch Energy Park' (SCLENTEUCH ENERGY LIMITED) is contracted to connect at Sclenteuch Energy Park 132kV from 2029-10-31 (status: Scoping). REPD: planning permission granted 2025-12-16, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Sclenteuch Energy Park' (SCLENTEUCH ENERGY LIMITED) is contracted to connect at Sclenteuch Energy Park 132kV from 2029-10-31 (status: Scoping). REPD: planning permission granted 2025-12-16, awaiting construction."
 },
 {
 "ref": "17154",
@@ -46496,7 +46496,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Ditcher Law' (E Power Limited) is contracted to connect at Dunlaw Extension 132/33kV from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-02-13, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Ditcher Law' (E Power Limited) is contracted to connect at Dunlaw Extension 132/33kV from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-02-13, awaiting construction."
 },
 {
 "ref": "17593",
@@ -52416,7 +52416,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Hollandmey Renewable Energy Development' (ScottishPower Renewables (UK) Limited) is contracted to connect at Hollandmey Renewable Energy Development132/33kV from 2030-05-31 (status: Consents Approved). REPD: planning permission granted 2024-09-16, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Hollandmey Renewable Energy Development' (ScottishPower Renewables (UK) Limited) is contracted to connect at Hollandmey Renewable Energy Development132/33kV from 2030-05-31 (status: Consents Approved). REPD: planning permission granted 2024-09-16, awaiting construction."
 },
 {
 "ref": "8278",
@@ -59750,7 +59750,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Corshellach Battery Energy Storage System' (Corshellach Energy Storage Limited) is contracted to connect at Berryburn 275/33kV GSP Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-12-19, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Corshellach Battery Energy Storage System' (Corshellach Energy Storage Limited) is contracted to connect at Berryburn 275/33kV GSP Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-12-19, awaiting construction."
 },
 {
 "ref": "13369",
@@ -62626,7 +62626,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Carseview Road BESS' (Vital Energi Solutions Limited) is contracted to connect at Lunanhead 2 GSP from 2032-10-31 (status: Scoping). REPD: planning permission granted 2025-06-11, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Carseview Road BESS' (Vital Energi Solutions Limited) is contracted to connect at Lunanhead 2 GSP from 2032-10-31 (status: Scoping). REPD: planning permission granted 2025-06-11, awaiting construction."
 },
 {
 "ref": "15548",
@@ -65056,7 +65056,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'BLINDWELLS FARM BESS' (OPDE UK LIMITED) is contracted to connect at Arbroath GSP from 2032-06-30 (status: Awaiting Consents). REPD: planning permission granted 2026-02-04, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'BLINDWELLS FARM BESS' (OPDE UK LIMITED) is contracted to connect at Arbroath GSP from 2032-06-30 (status: Awaiting Consents). REPD: planning permission granted 2026-02-04, awaiting construction."
 },
 {
 "ref": "18150",
@@ -67427,7 +67427,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Glen Ullinish Wind Farm' (GLEN ULLINISH WF LIMITED) is contracted to connect at Glen Ullinish 132/33kV Substation from 2031-11-25 (status: Consents Approved). REPD: planning permission granted 2015-03-24, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Glen Ullinish Wind Farm' (GLEN ULLINISH WF LIMITED) is contracted to connect at Glen Ullinish 132/33kV Substation from 2031-11-25 (status: Consents Approved). REPD: planning permission granted 2015-03-24, awaiting construction."
 },
 {
 "ref": "3371",
@@ -68666,7 +68666,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'EMERGE Centre' (Uniper UK Limited) is contracted to connect at Ratcliffe-On-Soar 132kV Substation from 2029-06-29 (status: Scoping). REPD: planning permission granted 2022-03-24, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'EMERGE Centre' (Uniper UK Limited) is contracted to connect at Ratcliffe-On-Soar 132kV Substation from 2029-06-29 (status: Scoping). REPD: planning permission granted 2022-03-24, awaiting construction."
 },
 {
 "ref": "7767",
@@ -68983,7 +68983,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Margree Wind Farm' (ENERGYFARM UK MARGREE LLP) is contracted to connect at SPT Margree collector substation from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2022-03-21, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Margree Wind Farm' (ENERGYFARM UK MARGREE LLP) is contracted to connect at SPT Margree collector substation from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2022-03-21, awaiting construction."
 },
 {
 "ref": "7887",
@@ -71901,7 +71901,7 @@
 "tec_match": {
 "tec_project_id": "a0l4L0000005ibaQAA",
 "tec_name": "Mannington",
-"tec_customer": "BAYWA R.E. UK LIMITED",
+"tec_customer": "Woodlands Mannington Solar Limited",
 "tec_site": "Mannington 400kV Substation",
 "tec_status": "Scoping",
 "tec_first_connection": "2028-04-28",
@@ -75045,7 +75045,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Windy Standard 1 Repower' (FRED OLSEN RENEWABLES LIMITED) is contracted to connect at Dun Hill 132/33kV from 2031-06-30 (status: Scoping). REPD: planning permission granted 2025-08-26, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Windy Standard 1 Repower' (FRED OLSEN RENEWABLES LIMITED) is contracted to connect at Dun Hill 132/33kV from 2031-06-30 (status: Scoping). REPD: planning permission granted 2025-08-26, awaiting construction."
 },
 {
 "ref": "15787",
@@ -76269,7 +76269,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Glasvaar' (E Power Limited) is contracted to connect at Craig Murrail GSP from 2037-10-31 (status: Scoping). REPD: planning permission granted 2024-12-20, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Glasvaar' (E Power Limited) is contracted to connect at Craig Murrail GSP from 2037-10-31 (status: Scoping). REPD: planning permission granted 2024-12-20, awaiting construction."
 },
 {
 "ref": "15308",
@@ -76940,7 +76940,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Fell Wind Farm' (ENERGYFARM UK FELL LLP) is contracted to connect at SPT Margree collector substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2021-11-02, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Fell Wind Farm' (ENERGYFARM UK FELL LLP) is contracted to connect at SPT Margree collector substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2021-11-02, awaiting construction."
 },
 {
 "ref": "7828",
@@ -77799,7 +77799,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'High Constellation Windfarm' (HIGH CONSTELLATION WINDFARM LIMITED) is contracted to connect at High Constellation 132/33kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2020-06-26, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'High Constellation Windfarm' (HIGH CONSTELLATION WINDFARM LIMITED) is contracted to connect at High Constellation 132/33kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2020-06-26, awaiting construction."
 },
 {
 "ref": "8002",
@@ -78599,7 +78599,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Mossy Hill Wind Farm' (MOSSY HILL SHETLAND LIMITED) is contracted to connect at Mossy Hill 132kV Substation from 2029-06-29 (status: Consents Approved). REPD: planning permission granted 2019-05-27, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Mossy Hill Wind Farm' (MOSSY HILL SHETLAND LIMITED) is contracted to connect at Mossy Hill 132kV Substation from 2029-06-29 (status: Consents Approved). REPD: planning permission granted 2019-05-27, awaiting construction."
 },
 {
 "ref": "7406",
@@ -81357,7 +81357,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'High Marnham Solar Farm' (ANESCO LIMITED) is contracted to connect at High Marnham 400kV Substation from 2031-10-31 (status: Scoping). REPD: planning permission granted 2023-01-05, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'High Marnham Solar Farm' (ANESCO LIMITED) is contracted to connect at High Marnham 400kV Substation from 2031-10-31 (status: Scoping). REPD: planning permission granted 2023-01-05, awaiting construction."
 },
 {
 "ref": "10483",
@@ -82522,7 +82522,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Gladsmuir Wind Farm' (WIND ESTATE (UK) LIMITED) is contracted to connect at Harburn 132/33kV Grid Supply Point Substation from 2032-10-29 (status: Scoping). REPD: planning permission granted 2025-10-13, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Gladsmuir Wind Farm' (WIND ESTATE (UK) LIMITED) is contracted to connect at Harburn 132/33kV Grid Supply Point Substation from 2032-10-29 (status: Scoping). REPD: planning permission granted 2025-10-13, awaiting construction."
 },
 {
 "ref": "15085",
@@ -85249,7 +85249,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Kellwood Road BESS' (Geocore (Kellwood) Ltd) is contracted to connect at Dumfries 132/33kV from 2030-07-30 (status: Consents Approved). REPD: planning permission granted 2025-04-15, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Kellwood Road BESS' (Geocore (Kellwood) Ltd) is contracted to connect at Dumfries 132/33kV from 2030-07-30 (status: Consents Approved). REPD: planning permission granted 2025-04-15, awaiting construction."
 },
 {
 "ref": "16562",
@@ -85850,7 +85850,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Glasgow Road 40MW BESS' (GPC 1137 Ltd) is contracted to connect at Giffnock 275/33kV from 2028-10-31 (status: Scoping). REPD: planning permission granted 2025-04-15, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Glasgow Road 40MW BESS' (GPC 1137 Ltd) is contracted to connect at Giffnock 275/33kV from 2028-10-31 (status: Scoping). REPD: planning permission granted 2025-04-15, awaiting construction."
 },
 {
 "ref": "18215",
@@ -87417,7 +87417,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'JBM Solar -Minety' (JBM SOLAR PROJECTS 14 LTD) is contracted to connect at Minety 400kV Substation from 2028-11-30 (status: Scoping). REPD: planning permission granted 2022-04-07, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'JBM Solar -Minety' (JBM SOLAR PROJECTS 14 LTD) is contracted to connect at Minety 400kV Substation from 2028-11-30 (status: Scoping). REPD: planning permission granted 2022-04-07, awaiting construction."
 },
 {
 "ref": "7969",
@@ -87605,7 +87605,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Meall Buidhe Wind Farm' (MUIRDEN ENERGY LLP) is contracted to connect at Shin 1 GSP from 2032-10-31 (status: Scoping). REPD: planning permission granted 2023-06-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Meall Buidhe Wind Farm' (MUIRDEN ENERGY LLP) is contracted to connect at Shin 1 GSP from 2032-10-31 (status: Scoping). REPD: planning permission granted 2023-06-14, awaiting construction."
 },
 {
 "ref": "8115",
@@ -89290,7 +89290,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Kellas Wind Farm' (E Power Limited) is contracted to connect at Kellas Wind Farm 132kV Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2026-01-22, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Kellas Wind Farm' (E Power Limited) is contracted to connect at Kellas Wind Farm 132kV Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2026-01-22, awaiting construction."
 },
 {
 "ref": "7204",
@@ -90407,7 +90407,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'STOR Field 9 BESS' (EKU ENERGY FAUNE PROJECTS (UK) LIMITED) is contracted to connect at Inverkeithing GSP from 2029-07-30 (status: Scoping). REPD: planning permission granted 2026-06-05, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'STOR Field 9 BESS' (EKU ENERGY FAUNE PROJECTS (UK) LIMITED) is contracted to connect at Inverkeithing GSP from 2029-07-30 (status: Scoping). REPD: planning permission granted 2026-06-05, awaiting construction."
 },
 {
 "ref": "8910",
@@ -91513,7 +91513,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Hare Craig Wind Farm' (HARE CRAIG WINDFARM LLP) is contracted to connect at Hare Craig 33kV Substation from 2028-10-31 (status: Awaiting Consents). REPD: planning permission granted 2022-07-12, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Hare Craig Wind Farm' (HARE CRAIG WINDFARM LLP) is contracted to connect at Hare Craig 33kV Substation from 2028-10-31 (status: Awaiting Consents). REPD: planning permission granted 2022-07-12, awaiting construction."
 },
 {
 "ref": "7476",
@@ -93792,7 +93792,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Craigneil Wind Farm' (ESB ASSET DEVELOPMENT UK LIMITED) is contracted to connect at Fetteresso 132/33kV from 2030-10-31 (status: Scoping). REPD: planning permission granted 2022-09-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Craigneil Wind Farm' (ESB ASSET DEVELOPMENT UK LIMITED) is contracted to connect at Fetteresso 132/33kV from 2030-10-31 (status: Scoping). REPD: planning permission granted 2022-09-29, awaiting construction."
 },
 {
 "ref": "7471",
@@ -93980,7 +93980,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Thainstone Energy Park' (AGILE ENERGY RECOVERY (INVERURIE) LIMITED) is contracted to connect at Kintore GSP from 2029-10-31 (status: Consents Approved). REPD: planning permission granted 2021-06-25, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Thainstone Energy Park' (AGILE ENERGY RECOVERY (INVERURIE) LIMITED) is contracted to connect at Kintore GSP from 2029-10-31 (status: Consents Approved). REPD: planning permission granted 2021-06-25, awaiting construction."
 },
 {
 "ref": "8485",
@@ -95112,7 +95112,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Glenmuckloch Wind Farm' (GLENMUCKLOCH RENEWABLE ENERGY LIMITED) is contracted to connect at Glenmuckloch 132/33kV from 2029-05-31 (status: Consents Approved). REPD: planning permission granted 2017-05-16, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Glenmuckloch Wind Farm' (GLENMUCKLOCH RENEWABLE ENERGY LIMITED) is contracted to connect at Glenmuckloch 132/33kV from 2029-05-31 (status: Consents Approved). REPD: planning permission granted 2017-05-16, awaiting construction."
 },
 {
 "ref": "11652",
@@ -98864,7 +98864,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Meiklelaught Farm BESS' (GPC 1127 Ltd) is contracted to connect at Saltcoats 132/33kV from 2028-08-21 (status: Scoping). REPD: planning permission granted 2023-12-13, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Meiklelaught Farm BESS' (GPC 1127 Ltd) is contracted to connect at Saltcoats 132/33kV from 2028-08-21 (status: Scoping). REPD: planning permission granted 2023-12-13, awaiting construction."
 },
 {
 "ref": "14795",
@@ -99111,7 +99111,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Ditcher Law' (E Power Limited) is contracted to connect at Dunlaw Extension 132/33kV from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-02-13, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Ditcher Law' (E Power Limited) is contracted to connect at Dunlaw Extension 132/33kV from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-02-13, awaiting construction."
 },
 {
 "ref": "15013",
@@ -108697,7 +108697,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Bankhead 25MW BESS' (GPC 1169 Ltd) is contracted to connect at Devonside 132/33kV from 2030-04-30 (status: Scoping). REPD: planning permission granted 2024-05-02, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Bankhead 25MW BESS' (GPC 1169 Ltd) is contracted to connect at Devonside 132/33kV from 2030-04-30 (status: Scoping). REPD: planning permission granted 2024-05-02, awaiting construction."
 },
 {
 "ref": "14541",
@@ -114700,7 +114700,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Cairnmore Hill Wind Farm' (Cairnmore Hill Energy Limited) is contracted to connect at Thurso South GSP from 2028-05-31 (status: Awaiting Consents). REPD: planning permission granted 2026-07-27, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Cairnmore Hill Wind Farm' (Cairnmore Hill Energy Limited) is contracted to connect at Thurso South GSP from 2028-05-31 (status: Awaiting Consents). REPD: planning permission granted 2026-07-27, awaiting construction."
 },
 {
 "ref": "10656",
@@ -115607,7 +115607,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Frome Valley Energy Park' (BIOSOUTH ENERGY LIMITED) is contracted to connect at Chickerell-Mannington 400kV Substation from 2039-10-31 (status: Scoping). REPD: planning permission granted 2025-07-07, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Frome Valley Energy Park' (BIOSOUTH ENERGY LIMITED) is contracted to connect at Chickerell-Mannington 400kV Substation from 2039-10-31 (status: Scoping). REPD: planning permission granted 2025-07-07, awaiting construction."
 },
 {
 "ref": "18327",
@@ -115854,7 +115854,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Hesta Head Wind Farm' (HESTA HEAD WIND FARM LIMITED) is contracted to connect at Hesta Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Hesta Head Wind Farm' (HESTA HEAD WIND FARM LIMITED) is contracted to connect at Hesta Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
 },
 {
 "ref": "17395",
@@ -127157,7 +127157,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Shire End Solar Farm' (QAIR SCOTLAND LIMITED) is contracted to connect at Abernethy 2 GSP from 2033-10-31 (status: Scoping). REPD: planning permission granted 2016-02-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Shire End Solar Farm' (QAIR SCOTLAND LIMITED) is contracted to connect at Abernethy 2 GSP from 2033-10-31 (status: Scoping). REPD: planning permission granted 2016-02-18, awaiting construction."
 },
 {
 "ref": "5603",
@@ -127819,7 +127819,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-07): 'Costa Head Wind Farm' (COSTA HEAD WIND FARM LIMITED) is contracted to connect at Costa Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-10): 'Costa Head Wind Farm' (COSTA HEAD WIND FARM LIMITED) is contracted to connect at Costa Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
 },
 {
 "ref": "12861",
