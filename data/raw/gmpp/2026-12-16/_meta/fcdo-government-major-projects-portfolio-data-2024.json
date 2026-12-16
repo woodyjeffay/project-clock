@@ -1,0 +1,348 @@
+{
+  "analytics_identifier": null,
+  "base_path": "/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+  "content_id": "aa6ba6f0-8e95-47ff-a457-3d4ba3d1e0a8",
+  "description": "Foreign, Commonwealth & Development Office (FCDO) March 2024 Government Major Projects Portfolio data that supports the 2023-24 Infrastructure and Projects Authority (IPA) annual report.",
+  "details": {
+    "attachments": [
+      {
+        "accessible": true,
+        "alternative_format_contact_email": "accessible.formats@cabinetoffice.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "6787e1d83f1182a1e258a2b7",
+            "filename": "FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.csv"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "text/csv",
+        "file_size": 7330,
+        "filename": "FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.csv",
+        "hoc_paper_number": "",
+        "id": "8415653",
+        "isbn": "",
+        "title": "FCDO Government Major Projects Portfolio Data March 2024",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/6787e1d83f1182a1e258a2b7/FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.csv"
+      },
+      {
+        "accessible": false,
+        "alternative_format_contact_email": "accessible.formats@cabinetoffice.gov.uk",
+        "assets": [
+          {
+            "asset_manager_id": "6787e1e23f1182a1e258a2b8",
+            "filename": "FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx"
+          }
+        ],
+        "attachment_type": "file",
+        "command_paper_number": "",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "file_size": 7879,
+        "filename": "FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx",
+        "hoc_paper_number": "",
+        "id": "8415654",
+        "isbn": "",
+        "title": "FCDO Government Major Projects Portfolio Data March 2024",
+        "unique_reference": "",
+        "unnumbered_command_paper": false,
+        "unnumbered_hoc_paper": false,
+        "url": "https://assets.publishing.service.gov.uk/media/6787e1e23f1182a1e258a2b8/FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx"
+      }
+    ],
+    "body": "<div class=\"govspeak\"><p>Each government department has published detailed information about projects on the Government Major Projects Portfolio (GMPP). This includes a Delivery Confidence Assessment rating, financial information (whole life cost, annual budget and forecast spend), project schedule and project narrative.</p>\n\n<p>The data reflects the status of the GMPP at 31 March 2024 and is published in support of the <a href=\"https://www.gov.uk/government/publications/infrastructure-and-projects-authority-annual-report-2023-24\">2024 Infrastructure and Projects Authority (IPA) annual report</a>.</p>\n</div>",
+    "change_history": [
+      {
+        "note": "First published.",
+        "public_timestamp": "2025-01-16T09:00:03Z"
+      }
+    ],
+    "document_type_label": "Transparency data",
+    "documents": [
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/6787e1d83f1182a1e258a2b7/FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.csv\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/6787e1d83f1182a1e258a2b7/FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.csv\">FCDO Government Major Projects Portfolio Data March 2024</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\"><abbr title=\"Comma-separated Values\" class=\"gem-c-attachment__abbr\">CSV</abbr></span>, <span class=\"gem-c-attachment__attribute\">7.16 KB</span></p>\n\n      <p class=\"gem-c-attachment__metadata\"><a class=\"govuk-link\" aria-label=\"View FCDO Government Major Projects Portfolio Data March 2024 online\" href=\"/csv-preview/6787e1d83f1182a1e258a2b7/FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.csv\">View online</a></p>\n\n\n\n</div></section>",
+      "<section data-module=\"ga4-link-tracker\" class=\"gem-c-attachment govuk-!-margin-bottom-6\">\n  <div class=\"gem-c-attachment__thumbnail govuk-!-display-none-print\">\n    <a class=\"govuk-link\" target=\"_self\" tabindex=\"-1\" aria-hidden=\"true\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/6787e1e23f1182a1e258a2b8/FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx\">\n        <svg class=\"gem-c-attachment__thumbnail-image gem-c-attachment__thumbnail-image--spreadsheet\" version=\"1.1\" viewBox=\"0 0 99 140\" width=\"99\" height=\"140\" aria-hidden=\"true\">\n  <path d=\"M12 12h75v27H12zm0 47h18.75v63H12zm55 2v59H51V61h16m2-2H49v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M49 61.05V120H32.8V61.05H49m2-2H30.75v63H51V59zm34 2V120H69.05V61.05H85m2-2H67v63h20V59z\" stroke-width=\"0\" />\n  <path d=\"M30 68.5h56.5M30 77.34h56.5M30 112.7h56.5M30 95.02h56.5M30 86.18h56.5M30 103.86h56.5\" fill=\"none\" stroke-miterlimit=\"10\" stroke-width=\"2\" />\n</svg>\n\n</a></div>\n  <div class=\"gem-c-attachment__details\">\n    <h2 class=\"gem-c-attachment__title\">\n      <a class=\"govuk-link\" target=\"_self\" data-ga4-link=\"{&quot;event_name&quot;:&quot;file_download&quot;,&quot;type&quot;:&quot;attachment&quot;}\" href=\"https://assets.publishing.service.gov.uk/media/6787e1e23f1182a1e258a2b8/FCDO_Government_Major_Projects_Portofolio_AR_Data_March_2024.xlsx\">FCDO Government Major Projects Portfolio Data March 2024</a>\n</h2>\n\n\n      <p class=\"gem-c-attachment__metadata\"><span class=\"gem-c-attachment__attribute\">MS Excel Spreadsheet</span>, <span class=\"gem-c-attachment__attribute\">7.69 KB</span></p>\n\n\n\n\n      <p class=\"gem-c-attachment__metadata\">This file may not be suitable for users of assistive technology.</p>\n      <details data-module=\"ga4-event-tracker\" data-ga4-event=\"{&quot;event_name&quot;:&quot;select_content&quot;,&quot;type&quot;:&quot;detail&quot;,&quot;text&quot;:&quot;Request an accessible format.&quot;,&quot;section&quot;:&quot;Request an accessible format.&quot;,&quot;index_section&quot;:1}\" class=\"gem-c-details govuk-details govuk-!-margin-bottom-0\" title=\"Request an accessible format.\">\n  <summary class=\"govuk-details__summary\">\n    <span class=\"govuk-details__summary-text\"  data-ga4-expandable>\n      Request an accessible format.\n    </span>\n</summary>  <div class=\"govuk-details__text\">\n    \n        If you use assistive technology (such as a screen reader) and need a version of this document in a more accessible format, please email <a href='mailto:accessible.formats@cabinetoffice.gov.uk' target='_blank' class='govuk-link'>accessible.formats@cabinetoffice.gov.uk</a>. Please tell us what format you need. It will help us if you say what assistive technology you use.\n\n  </div>\n</details></div></section>"
+    ],
+    "emphasised_organisations": [
+      "f9fcf3fe-2751-4dca-97ca-becaeceb4b26"
+    ],
+    "featured_attachments": [
+      "8415653",
+      "8415654"
+    ],
+    "first_public_at": "2025-01-16T09:00:03.000+00:00",
+    "political": false,
+    "tags": {
+      "browse_pages": []
+    }
+  },
+  "document_type": "transparency",
+  "first_published_at": "2025-01-16T09:00:03+00:00",
+  "links": {
+    "available_translations": [
+      {
+        "api_path": "/api/content/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+        "api_url": "https://www.gov.uk/api/content/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+        "base_path": "/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+        "content_id": "aa6ba6f0-8e95-47ff-a457-3d4ba3d1e0a8",
+        "document_type": "transparency",
+        "links": {},
+        "locale": "en",
+        "public_updated_at": "2025-01-16T09:00:03Z",
+        "schema_name": "publication",
+        "title": "FCDO Government Major Projects Portfolio data, 2024",
+        "web_url": "https://www.gov.uk/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+        "withdrawn": false
+      }
+    ],
+    "document_collections": [
+      {
+        "api_path": "/api/content/government/collections/major-projects-data",
+        "api_url": "https://www.gov.uk/api/content/government/collections/major-projects-data",
+        "base_path": "/government/collections/major-projects-data",
+        "content_id": "5eb849f0-7631-11e4-a3cb-005056011aef",
+        "document_type": "document_collection",
+        "links": {
+          "documents": [
+            {
+              "api_path": "/api/content/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+              "api_url": "https://www.gov.uk/api/content/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+              "base_path": "/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+              "content_id": "aa6ba6f0-8e95-47ff-a457-3d4ba3d1e0a8",
+              "document_type": "transparency",
+              "links": {},
+              "locale": "en",
+              "public_updated_at": "2025-01-16T09:00:03Z",
+              "schema_name": "publication",
+              "title": "FCDO Government Major Projects Portfolio data, 2024",
+              "web_url": "https://www.gov.uk/government/publications/fcdo-government-major-projects-portfolio-data-2024",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "public_updated_at": "2026-07-13T07:30:03Z",
+        "schema_name": "document_collection",
+        "title": "Major projects data",
+        "web_url": "https://www.gov.uk/government/collections/major-projects-data",
+        "withdrawn": false
+      }
+    ],
+    "government": [
+      {
+        "api_path": "/api/content/government/2024-starmer-labour-government",
+        "api_url": "https://www.gov.uk/api/content/government/2024-starmer-labour-government",
+        "base_path": "/government/2024-starmer-labour-government",
+        "content_id": "9dbff654-cdeb-4ebe-9a12-cd4cc20a033e",
+        "details": {
+          "current": false,
+          "ended_on": "2026-07-20T00:00:00+00:00",
+          "started_on": "2024-07-05T00:00:00+00:00"
+        },
+        "document_type": "government",
+        "links": {},
+        "locale": "en",
+        "title": "2024 to 2026 Starmer Labour government",
+        "web_url": "https://www.gov.uk/government/2024-starmer-labour-government"
+      }
+    ],
+    "organisations": [
+      {
+        "analytics_identifier": "D1315",
+        "api_path": "/api/content/government/organisations/foreign-commonwealth-development-office",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/foreign-commonwealth-development-office",
+        "base_path": "/government/organisations/foreign-commonwealth-development-office",
+        "content_id": "f9fcf3fe-2751-4dca-97ca-becaeceb4b26",
+        "details": {
+          "acronym": "FCDO",
+          "brand": "foreign-commonwealth-development-office",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/621e4de4e90e0710be0354d7/s960_fcdo-main-building.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/621e4de48fa8f5490aff83b4/s300_fcdo-main-building.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Foreign, Commonwealth<br/>&amp; Development Office"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Foreign, Commonwealth & Development Office",
+        "web_url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
+        "withdrawn": false
+      }
+    ],
+    "original_primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D1315",
+        "api_path": "/api/content/government/organisations/foreign-commonwealth-development-office",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/foreign-commonwealth-development-office",
+        "base_path": "/government/organisations/foreign-commonwealth-development-office",
+        "content_id": "f9fcf3fe-2751-4dca-97ca-becaeceb4b26",
+        "details": {
+          "acronym": "FCDO",
+          "brand": "foreign-commonwealth-development-office",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/621e4de4e90e0710be0354d7/s960_fcdo-main-building.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/621e4de48fa8f5490aff83b4/s300_fcdo-main-building.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Foreign, Commonwealth<br/>&amp; Development Office"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Foreign, Commonwealth & Development Office",
+        "web_url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
+        "withdrawn": false
+      }
+    ],
+    "primary_publishing_organisation": [
+      {
+        "analytics_identifier": "D1315",
+        "api_path": "/api/content/government/organisations/foreign-commonwealth-development-office",
+        "api_url": "https://www.gov.uk/api/content/government/organisations/foreign-commonwealth-development-office",
+        "base_path": "/government/organisations/foreign-commonwealth-development-office",
+        "content_id": "f9fcf3fe-2751-4dca-97ca-becaeceb4b26",
+        "details": {
+          "acronym": "FCDO",
+          "brand": "foreign-commonwealth-development-office",
+          "default_news_image": {
+            "high_resolution_url": "https://assets.publishing.service.gov.uk/media/621e4de4e90e0710be0354d7/s960_fcdo-main-building.jpg",
+            "url": "https://assets.publishing.service.gov.uk/media/621e4de48fa8f5490aff83b4/s300_fcdo-main-building.jpg"
+          },
+          "logo": {
+            "crest": "single-identity",
+            "formatted_title": "Foreign, Commonwealth<br/>&amp; Development Office"
+          },
+          "organisation_govuk_status": {
+            "status": "live",
+            "updated_at": null,
+            "url": null
+          }
+        },
+        "document_type": "organisation",
+        "links": {},
+        "locale": "en",
+        "schema_name": "organisation",
+        "title": "Foreign, Commonwealth & Development Office",
+        "web_url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
+        "withdrawn": false
+      }
+    ],
+    "taxons": [
+      {
+        "api_path": "/api/content/government/major-project-management",
+        "api_url": "https://www.gov.uk/api/content/government/major-project-management",
+        "base_path": "/government/major-project-management",
+        "content_id": "03cfc876-f08b-46e1-94eb-81e6e728b1b0",
+        "details": {
+          "internal_name": "Major project management [P]",
+          "notes_for_editors": "",
+          "visible_to_departmental_editors": false
+        },
+        "document_type": "taxon",
+        "links": {
+          "parent_taxons": [
+            {
+              "api_path": "/api/content/government/government-efficiency-transparency-and-accountability",
+              "api_url": "https://www.gov.uk/api/content/government/government-efficiency-transparency-and-accountability",
+              "base_path": "/government/government-efficiency-transparency-and-accountability",
+              "content_id": "f3f4b5d3-49c4-487b-bd5b-be75f11ec8c5",
+              "details": {
+                "internal_name": "Government efficiency, transparency and accountability [PA] (level 2)",
+                "notes_for_editors": "",
+                "visible_to_departmental_editors": false
+              },
+              "document_type": "taxon",
+              "links": {
+                "parent_taxons": [
+                  {
+                    "api_path": "/api/content/government/all",
+                    "api_url": "https://www.gov.uk/api/content/government/all",
+                    "base_path": "/government/all",
+                    "content_id": "e48ab80a-de80-4e83-bf59-26316856a5f9",
+                    "description": "",
+                    "details": {
+                      "internal_name": "Government",
+                      "notes_for_editors": "",
+                      "visible_to_departmental_editors": true
+                    },
+                    "document_type": "taxon",
+                    "links": {
+                      "root_taxon": [
+                        {
+                          "api_path": "/api/content/",
+                          "api_url": "https://www.gov.uk/api/content/",
+                          "base_path": "/",
+                          "content_id": "f3bbdec2-0e62-4520-a7fd-6ffd5d36e03a",
+                          "document_type": "homepage",
+                          "links": {},
+                          "locale": "en",
+                          "public_updated_at": "2026-02-18T13:00:23Z",
+                          "schema_name": "homepage",
+                          "title": "GOV.UK homepage",
+                          "web_url": "https://www.gov.uk/",
+                          "withdrawn": false
+                        }
+                      ]
+                    },
+                    "locale": "en",
+                    "phase": "live",
+                    "public_updated_at": "2018-09-16T20:29:39Z",
+                    "schema_name": "taxon",
+                    "title": "Government",
+                    "web_url": "https://www.gov.uk/government/all",
+                    "withdrawn": false
+                  }
+                ]
+              },
+              "locale": "en",
+              "phase": "live",
+              "public_updated_at": "2018-08-17T15:32:41Z",
+              "schema_name": "taxon",
+              "title": "Government efficiency, transparency and accountability",
+              "web_url": "https://www.gov.uk/government/government-efficiency-transparency-and-accountability",
+              "withdrawn": false
+            }
+          ]
+        },
+        "locale": "en",
+        "phase": "live",
+        "public_updated_at": "2018-08-17T15:32:41Z",
+        "schema_name": "taxon",
+        "title": "Major project management",
+        "web_url": "https://www.gov.uk/government/major-project-management",
+        "withdrawn": false
+      }
+    ]
+  },
+  "locale": "en",
+  "phase": "live",
+  "public_updated_at": "2025-01-16T09:00:03+00:00",
+  "publishing_app": "whitehall",
+  "publishing_request_id": "21-1763996290.565-10.13.22.247-2506",
+  "publishing_scheduled_at": "2025-01-16T09:00:00+00:00",
+  "rendering_app": "frontend",
+  "scheduled_publishing_delay_seconds": 4,
+  "schema_name": "publication",
+  "title": "FCDO Government Major Projects Portfolio data, 2024",
+  "updated_at": "2026-12-15T08:44:42+00:00",
+  "withdrawn_notice": {}
+}
