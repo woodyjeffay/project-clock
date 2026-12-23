@@ -4,31 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Project Clock: how late is UK infrastructure?</title>
-  <meta name="description" content="Tracks delayed and in-progress UK infrastructure projects against the dates that were promised, using public data only.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23c8102e' stroke-width='3'/%3E%3Cpath d='M16 8v8l5 4' stroke='%23c8102e' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <meta name="description" content="UK infrastructure projects that are running late, measured against the dates that were promised. Public data only.">
+  <meta name="theme-color" content="#ffc61a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffc61a'/%3E%3Cpath d='M4 16h24' stroke='%23000' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/cabin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#/">
-      <svg aria-hidden="true" viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 8v8l5 4" stroke="var(--late)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-      Project Clock
-    </a>
-    <nav aria-label="Main">
-      <a href="#/" data-nav="home">Timeline</a>
-      <a href="#/about" data-nav="about">About &amp; methods</a>
-    </nav>
+  <header>
+    <div class="in">
+      <nav class="top" aria-label="Main">
+        <a class="brand" href="#/">Project Clock</a>
+        <a href="#/about" data-nav="about">How this is measured</a>
+      </nav>
+      <div id="hero"><h1>Loading projects</h1></div>
+    </div>
   </header>
-  <main id="main" tabindex="-1">
-    <p class="loading">Loading projects…</p>
-  </main>
-  <footer class="site-footer">
-    <p>Public data only: Planning Inspectorate national infrastructure register; Government Major Projects Portfolio (NISTA).
-      Delay means different things in different sources. <a href="#/about">Read how it is measured</a>.</p>
-    <p id="build-info"></p>
+  <main id="main" class="in" tabindex="-1"></main>
+  <footer class="in">
+    <p>Every project here has a date that someone published: an end date in a government report, a contracted grid connection, or a deadline for a planning application. These are different kinds of promise, so the site doesn’t add them into one total. <a href="#/about">How this is measured</a></p>
+    <p class="from" id="build-info"></p>
   </footer>
-  <div id="tooltip" role="tooltip" hidden></div>
   <script type="module" src="app.js"></script>
 </body>
 </html>

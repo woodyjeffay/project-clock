@@ -2,26 +2,28 @@
 // All source-derived text is inserted with textContent (via h()), never innerHTML.
 
 const DAY = 86400000;
-const BLOCKER_LABEL = {
+const PAGE = 40;
+const REASON = {
   planning_consent: "Planning consent",
-  ministerial_decision: "Ministerial decision",
+  ministerial_decision: "Waiting for a minister’s decision",
   legal_challenge: "Legal challenge",
   grid_connection: "Grid connection",
-  funding_spending_review: "Funding / spending review",
-  delivery_contractor: "Delivery / contractor",
-  policy_political: "Policy / political",
-  left_portfolio_or_cancelled: "Left portfolio / cancelled",
-  unknown: "Unknown",
+  funding_spending_review: "Funding",
+  delivery_contractor: "Delivery problems",
+  policy_political: "Change of policy",
+  left_portfolio_or_cancelled: "Left the portfolio or cancelled",
 };
-const SOURCE_LABEL = { pins: "Planning register", gmpp: "Major Projects Portfolio", repd: "Renewables database", tec: "Grid queue" };
-const DOMAIN = [Date.UTC(2012, 0, 1), Date.UTC(2053, 0, 1)];
-const PAGE = 150;
+const DEPARTMENT = {
+  CO: "Cabinet Office", DBT: "Business and Trade", DCMS: "Culture, Media and Sport", DEFRA: "Environment, Food and Rural Affairs",
+  DESNZ: "Energy Security and Net Zero", DFE: "Education", DFT: "Transport", DHSC: "Health and Social Care",
+  DSIT: "Science, Innovation and Technology", DWP: "Work and Pensions", FCDO: "Foreign, Commonwealth and Development Office",
+  HMLR: "HM Land Registry", HMRC: "HM Revenue and Customs", HMT: "HM Treasury", HO: "Home Office",
+  MHCLG: "Housing, Communities and Local Government", MOD: "Defence", MOJ: "Justice", NCA: "National Crime Agency", VOA: "Valuation Office Agency",
+};
 
 let PROJECTS = [];
 let META = {};
-// The list is always live, late infrastructure projects, most days late first.
-const state = { q: "", source: "", blocker: "", limit: PAGE };
-const timers = new Set();
+const state = { view: "all", q: "", limit: PAGE };
 
 // ------------------------------------------------------------------ helpers
 function h(tag, attrs = {}, ...kids) {
@@ -29,7 +31,6 @@ function h(tag, attrs = {}, ...kids) {
   for (const [k, v] of Object.entries(attrs || {})) {
     if (v == null || v === false) continue;
     if (k === "class") el.className = v;
-    else if (k === "style") el.setAttribute("style", v);
     else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
     else el.setAttribute(k, v === true ? "" : v);
   }
@@ -39,82 +40,80 @@ function h(tag, attrs = {}, ...kids) {
   }
   return el;
 }
-const SVGNS = "http://www.w3.org/2000/svg";
-function s(tag, attrs = {}, text) {
-  const el = document.createElementNS(SVGNS, tag);
-  for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, v);
-  if (text != null) el.textContent = text;
-  return el;
-}
-const ms = (iso) => (iso ? Date.parse(iso + "T00:00:00Z") : null);
-const fmtDate = (iso) => iso ? new Date(ms(iso)).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "–";
-const fmtMonth = (iso) => iso ? new Date(ms(iso)).toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" }) : "–";
+const $ = (id) => document.getElementById(id);
+const hidden = (text) => h("span", { class: "hid" }, text);
+const ms = (iso) => Date.parse(iso + "T00:00:00Z");
+const fmt = (iso, opts) => new Date(ms(iso)).toLocaleDateString("en-GB", { ...opts, timeZone: "UTC" }).replace("Sept ", "Sep ");
+const fmtMonth = (iso) => (iso ? fmt(iso, { month: "short", year: "numeric" }) : "–");
+const fmtDate = (iso) => (iso ? fmt(iso, { day: "numeric", month: "long", year: "numeric" }) : "–");
 const fmtInt = (n) => Math.floor(n).toLocaleString("en-GB");
-const pad = (n) => String(Math.floor(n)).padStart(2, "0");
-function fmtYears(days) {
-  const y = days / 365.25;
-  if (y >= 1) return `${y.toFixed(1)} yrs`;
-  return `${Math.round(days)} days`;
+const capital = (t) => t[0].toUpperCase() + t.slice(1);
+function duration(days) {
+  if (days >= 365) {
+    const y = (days / 365.25).toFixed(1).replace(".0", "");
+    return `${y} year${y === "1" ? "" : "s"}`;
+  }
+  if (days >= 60) return `${Math.round(days / 30.44)} months`;
+  return `${days} day${days === 1 ? "" : "s"}`;
 }
-function hms(fracDay) {
-  const t = fracDay * 86400;
-  return `${pad(t / 3600)}:${pad((t % 3600) / 60)}:${pad(t % 60)}`;
-}
-const blockerKey = (p) => (p.blocker && BLOCKER_LABEL[p.blocker] ? p.blocker : "none");
-const blockerName = (p) => (p.blocker ? BLOCKER_LABEL[p.blocker] || p.blocker : "No delay recorded");
-const colorVar = (p) => `var(--b-${blockerKey(p)})`;
 
-/** Delay right now, in days. Running clocks keep growing after the snapshot date. */
-function delayNow(p, now = Date.now()) {
+/** Some sources publish names in capitals. Put those in normal case, leaving acronyms and codes alone. */
+const ACRONYMS = new Set(["AUKUS", "BEGA", "BESS", "CENOS", "INTOG", "SIXEP", "UK"]);
+const SMALL_WORDS = new Set(["and", "for", "of", "the", "to"]);
+function tidyName(name) {
+  const text = name.replace(/\s+/g, " ").trim();
+  if (text !== text.toUpperCase() || text.length < 8) return text;
+  return text.split(" ").map((word, i) => {
+    const bare = word.replace(/[^A-Z0-9]/g, "");
+    const isCode = /\d/.test(bare) || /^[IVX]+$/.test(bare) || ACRONYMS.has(bare) || !/[AEIOUY]/.test(bare)
+      || (/^\(.*\)$/.test(word) && word !== "(FIXED)");
+    if (isCode) return word;
+    const lower = word.toLowerCase();
+    if (i && SMALL_WORDS.has(lower)) return lower;
+    return lower.replace(/(^|[-(])([a-z])/g, (_, lead, c) => lead + c.toUpperCase());
+  }).join(" ").replace("Transpennine", "TransPennine");
+}
+
+/** Whole days late now. A live project still waiting keeps getting later after the snapshot date. */
+function daysLate(p, now = Date.now()) {
   if (p.delay_days == null) return null;
-  if (!p.delay_running) return p.delay_days;
-  // Running clock: time since the promised date, never less than what the snapshot recorded.
-  return Math.max(p.delay_days, (now - ms(p.baseline_date)) / DAY);
+  if (!p.delay_running || !p.live) return p.delay_days;
+  return Math.max(p.delay_days, Math.floor((now - ms(p.baseline_date)) / DAY));
 }
-/** Where the red bar ends: today for a running clock, else the forecast date. */
-function barEnd(p, now = Date.now()) {
-  if (p.delay_running) return now;
-  if (p.forecast_date) return ms(p.forecast_date);
-  return null;
-}
+/** Grid connection dates that moved between register editions. Listed on their own, because one
+ *  queue reform re-dated hundreds at once and would swamp everything else. */
+const isMovedGridDate = (p) => p.source === "tec" && !p.delay_running;
+const isListed = (p) => p.live && p.infrastructure && daysLate(p) > 0;
+const reason = (p) => REASON[p.blocker] || null;
+const projectHref = (id) => `#/project/${encodeURIComponent(id)}`;
 
-function chip(text, k, cls = "") {
-  return h("span", { class: `chip ${cls}`, style: k ? `--k:${k}` : null }, k ? h("span", { class: "key" }) : null, text);
-}
-function blockerChip(p) { return chip(blockerName(p), colorVar(p)); }
-
-// ------------------------------------------------------------------ tooltip
-const tip = () => document.getElementById("tooltip");
-/** Fill the tooltip, skipping empty parts (DOM append() would print "null"). */
-function setTip(...parts) { const t = tip(); t.replaceChildren(...parts.filter(Boolean)); t.hidden = false; return t; }
-function showTip(evt, p) {
-  const d = delayNow(p);
-  setTip(
-    h("div", { class: "v" }, d == null
-      ? (p.time_in_stage_days != null ? `${fmtInt(p.time_in_stage_days)} days in stage` : "No promised date")
-      : d > 0 ? `${fmtInt(d)} days late` : "On time so far"),
-    d == null && p.time_in_stage_days != null ? h("div", { class: "r" }, `${p.status_label} since ${fmtDate(p.stage_start)}. No promised date, so no delay figure.`) : null,
-    h("div", { class: "n" }, p.name),
-    p.baseline_date ? h("div", { class: "r" }, `Promised: ${fmtDate(p.baseline_date)}`) : null,
-    p.baseline_label ? h("div", { class: "r" }, `(${p.baseline_label})`) : null,
-    d == null ? null : h("div", { class: "r" }, p.delay_running ? "Still waiting" : `Forecast: ${fmtDate(p.forecast_date)}`),
-    h("div", { class: "r", style: `--k:${colorVar(p)}` }, h("i"), blockerName(p)),
-  );
-  moveTip(evt);
-}
-function moveTip(evt) {
-  const t = tip();
-  if (t.hidden) return;
-  let x, y;
-  if (evt.clientX != null && evt.type !== "focus") { x = evt.clientX + 14; y = evt.clientY + 14; }
-  else { const r = evt.currentTarget.getBoundingClientRect(); x = r.left + r.width * 0.5; y = r.bottom + 6; }
-  const w = t.offsetWidth, hgt = t.offsetHeight;
-  if (x + w > innerWidth - 8) x = innerWidth - w - 8;
-  if (y + hgt > innerHeight - 8) y = y - hgt - 28;
-  t.style.left = `${Math.max(8, x)}px`;
-  t.style.top = `${Math.max(8, y)}px`;
-}
-function hideTip() { tip().hidden = true; }
+const VIEWS = {
+  all: {
+    tab: "All", has: (p) => !isMovedGridDate(p),
+    title: (n) => `${n} UK infrastructure project${n === 1 ? " is" : "s are"} running late`,
+    note: () => "Measured against a date that was published for each one.",
+  },
+  gmpp: {
+    tab: "Government projects", has: (p) => p.source === "gmpp",
+    title: (n) => `${n} government project${n === 1 ? " now ends" : "s now end"} later than first promised`,
+    note: () => `From the Major Projects reports, 2012 to ${fmtMonth(META.snapshots.gmpp)}.`,
+  },
+  tec: {
+    tab: "Grid connections", has: (p) => p.source === "tec" && p.delay_running,
+    title: (n) => `${n} project${n === 1 ? " has passed its" : "s have passed their"} grid connection date and ${n === 1 ? "is" : "are"} still waiting`,
+    note: () => `From the national grid connection register, dated ${fmtDate(META.snapshots.tec)}. The register can lag behind what has been built.`,
+  },
+  pins: {
+    tab: "Planning", has: (p) => p.source === "pins",
+    title: (n) => `${n} planning case${n === 1 ? " is past the date it was" : "s are past the date they were"} due`,
+    note: () => `From the Planning Inspectorate register, dated ${fmtDate(META.snapshots.pins)}.`,
+  },
+  moved: {
+    tab: "Moved grid dates", has: isMovedGridDate,
+    title: (n) => `${n} grid connection${n === 1 ? " has" : "s have"} been given a later date`,
+    note: () => `Changes since ${fmtMonth(META.snapshots.tec_first)}. Counted separately, because the 2025 queue reform moved hundreds of them at once.`,
+  },
+};
 
 // ------------------------------------------------------------------ data
 async function load() {
@@ -123,498 +122,340 @@ async function load() {
     fetch("data/meta.json").then((r) => r.json()),
   ]);
   PROJECTS = p;
+  for (const project of PROJECTS) project.name = tidyName(project.name);
   META = m;
-  document.getElementById("build-info").textContent =
-    `Data snapshots: planning register ${fmtDate(m.snapshots.pins)}; Major Projects report as at ${fmtDate(m.snapshots.gmpp)}. Built ${fmtDate(m.built_at.slice(0, 10))}.`;
+  $("build-info").textContent = `Planning register ${fmtDate(m.snapshots.pins)}. Grid register ${fmtDate(m.snapshots.tec)}. `
+    + `Major Projects report ${fmtDate(m.snapshots.gmpp)}. Renewables database ${fmtDate(m.snapshots.repd)}. Updated ${fmtDate(m.built_at.slice(0, 10))}.`;
 }
 
-
-function filtered() {
-  const q = state.q.trim().toLowerCase();
-  return PROJECTS.filter((p) => {
-    if (!p.infrastructure || !p.live || !(delayNow(p) > 0)) return false;
-    if (state.source && p.source !== state.source) return false;
-    if (state.blocker && (p.blocker || "") !== state.blocker) return false;
-    if (q && !(`${p.name} ${p.owner || ""} ${p.source_ref}`.toLowerCase().includes(q))) return false;
-    return true;
-  }).sort((a, b) => delayNow(b) - delayNow(a));
+// ------------------------------------------------------------------ bars
+/** Map dates to a percentage across the track, wide enough for every row and today. */
+function scale(times) {
+  const start = Math.min(...times), end = Math.max(...times);
+  return (t) => `${(((t - start) / (end - start || 1)) * 100).toFixed(2)}%`;
+}
+function track(x, from, to, label, struck) {
+  return h("span", { class: struck ? "track" : "track past" },
+    h("span", { class: "t", style: `--now:${x(Date.now())};--a:${x(from)};--z:${x(to)}` },
+      struck ? h("s", {}, struck) : null, h("span", { class: "bar" }), h("b", {}, label)));
 }
 
 // ------------------------------------------------------------------ home
-/** Grid connection dates that moved between register editions: shown as their own figure,
- *  because one queue reform re-dated hundreds at once and would swamp the headline. */
-const isGridSlip = (p) => p.source === "tec" && !p.delay_running;
-function heroSet() {
-  return PROJECTS.filter((p) => p.live && p.infrastructure && delayNow(p) > 0 && !isGridSlip(p));
-}
-function gridSlipSet() {
-  return PROJECTS.filter((p) => p.live && isGridSlip(p) && delayNow(p) > 0);
-}
+function renderHome(hero, main) {
+  const view = VIEWS[state.view];
+  const set = PROJECTS.filter((p) => isListed(p) && view.has(p)).sort((a, b) => daysLate(b) - daysLate(a));
 
-function renderHome(main) {
-  const set = heroSet();
-  const running = set.filter((p) => p.delay_running && delayNow(p) > 0);
-  const byType = {};
-  for (const p of set) byType[p.baseline_type] = (byType[p.baseline_type] || 0) + 1;
-
-  const figure = h("p", { class: "figure", "aria-live": "off" });
-  const ticker = h("p", { class: "ticker" });
-  const tickHero = () => {
-    const now = Date.now();
-    const total = set.reduce((a, p) => a + delayNow(p, now), 0);
-    figure.replaceChildren(fmtInt(total), h("span", { class: "unit" }, "days late"));
-    const t = (total % 1) * 86400;
-    ticker.textContent = running.length
-      ? `and ${pad(t / 3600)}h ${pad((t % 3600) / 60)}m ${pad(t % 60)}s · ${running.length} clock${running.length > 1 ? "s" : ""} still running, adding ${running.length} second${running.length > 1 ? "s" : ""} every second`
-      : "";
-  };
-  tickHero();
-  const timer = setInterval(tickHero, 1000);
-  timers.add(timer);
-
-  const bySource = {};
-  for (const p of set) bySource[p.source] = (bySource[p.source] || 0) + 1;
-  const tecPast = set.filter((p) => p.source === "tec" && p.delay_running).length;
-  const grid = gridSlipSet();
-  const gridDays = grid.reduce((a, p) => a + p.delay_days, 0);
-  const gridMedian = grid.length ? [...grid].map((p) => p.delay_days).sort((a, b) => a - b)[Math.floor(grid.length / 2)] : 0;
-  const parts = [
-    bySource.gmpp ? `${bySource.gmpp} are slips in the government's own forecast end dates (Major Projects report, as at ${fmtDate(META.snapshots.gmpp)})` : null,
-    tecPast ? `${tecPast} are grid connections past their contracted date and not yet built` : null,
-    bySource.pins ? `${bySource.pins} are planning decisions or applications past a statutory or published date` : null,
-  ].filter(Boolean);
-  main.append(
-    h("section", { class: "hero", "aria-labelledby": "hero-label" },
-      h("p", { class: "eyebrow", id: "hero-label" }, "Combined delay across live UK infrastructure projects, measured against dates that were promised"),
-      figure, ticker,
-      h("p", { class: "sub" },
-        h("strong", {}, `${set.length} projects`), " are behind a promised date. ",
-        `${parts.join("; ")}. `,
-        "These are different kinds of lateness added together. ",
-        h("a", { href: "#/about" }, "How delay is measured"), "."),
-      grid.length ? h("div", { class: "side-stat" },
-        h("p", { class: "side-figure" }, fmtInt(gridDays), h("span", { class: "unit" }, "days")),
-        h("p", { class: "sub" },
-          h("strong", {}, `Counted separately: ${fmtInt(grid.length)} grid connections`),
-          ` have had their contracted connection date pushed back since ${fmtMonth(META.snapshots.tec_first)} (median ${fmtYears(gridMedian)}), across archived editions of the NESO connection register. Much of this came from the 2025 connection queue reform, which re-dated hundreds of projects at once.`)) : null,
-    ),
+  const search = h("input", { id: "q", type: "search", placeholder: "Find a project", autocomplete: "off" });
+  search.value = state.q;
+  search.addEventListener("input", () => { state.q = search.value; state.limit = PAGE; drawList(); });
+  hero.replaceChildren(
+    h("h1", {}, view.title(set.length)),
+    h("p", { class: "sub" }, view.note()),
+    h("div", { class: "tools" },
+      h("div", { class: "tabs", role: "group", "aria-label": "Show" }, Object.entries(VIEWS).map(([key, v]) =>
+        h("button", {
+          type: "button", "data-view": key, "aria-pressed": String(key === state.view),
+          onclick: () => {
+            state.view = key; state.limit = PAGE;
+            renderHome(hero, main);
+            hero.querySelector(`[data-view="${key}"]`).focus({ preventScroll: true });
+          },
+        }, v.tab))),
+      h("form", { role: "search", onsubmit: (e) => e.preventDefault() }, h("label", { class: "hid", for: "q" }, "Find a project"), search)),
   );
 
-  // Worst ten
-  const worst = [...set].sort((a, b) => delayNow(b) - delayNow(a)).slice(0, 10);
-  const list = h("ol", { class: "worst" });
-  worst.forEach((p, i) => {
-    const clock = h("div", { class: "clock" });
-    const tickCard = () => {
-      const d = delayNow(p);
-      clock.replaceChildren(fmtInt(d), h("small", {}, " days late"));
-      if (p.delay_running) clock.append(h("span", { class: "tick" }, `+ ${hms(d % 1)} still running`));
-    };
-    tickCard();
-    if (p.delay_running) timers.add(setInterval(tickCard, 1000));
-    list.append(h("li", {},
-      h("a", { class: "card", href: `#/project/${encodeURIComponent(p.id)}` },
-        h("span", { class: "rank" }, `#${i + 1}`),
-        h("span", { class: "name" }, p.name),
-        clock,
-        h("span", { class: "promise" },
-          `Promised ${fmtMonth(p.baseline_date)} → `,
-          p.delay_running ? "still waiting" : `now ${fmtMonth(p.forecast_date)}`),
-        h("span", { class: "meta" }, chip(SOURCE_LABEL[p.source]), blockerChip(p),
-          p.delay_running ? chip("Clock running", null, "running") : null),
-      )));
-  });
-  main.append(
-    h("h2", {}, "The ten furthest behind"),
-    h("p", { class: "section-note" }, "Running clocks tick from the last snapshot. Major Projects slips are fixed at the size last published."),
-    list,
-  );
+  const count = h("p", { class: "hid", "aria-live": "polite" });
+  const list = h("div");
+  main.replaceChildren(count, list);
 
-  // Main view
-  const wrap = h("section", { "aria-labelledby": "tl-title" });
-  main.append(
-    h("h2", { id: "tl-title" }, "Every late project"),
-    h("p", { class: "section-note" }, "Each bar runs from the promised date to the current forecast, or to today if it is still waiting. Its colour is what is holding the project back."),
-    wrap,
-  );
-  renderBrowser(wrap);
-}
-
-function renderBrowser(wrap) {
-  const search = h("input", { type: "search", placeholder: "Search by name, owner or reference", value: state.q, "aria-label": "Search projects" });
-  search.addEventListener("input", () => { state.q = search.value; state.limit = PAGE; drawBody(); });
-  const sel = (key, opts, all) => h("select", {
-    "aria-label": all,
-    onchange: (e) => { state[key] = e.target.value; state.limit = PAGE; drawBody(); },
-  }, h("option", { value: "" }, all), ...opts.map(([v, label]) => h("option", { value: v, selected: v === state[key] }, label)));
-
-  const filters = h("div", { class: "filters" },
-    search,
-    sel("source", Object.entries(SOURCE_LABEL), "All sources"),
-    sel("blocker", META.blockers.map((b) => [b, BLOCKER_LABEL[b]]), "All blockers"),
-  );
-  const count = h("p", { class: "count", "aria-live": "polite" });
-  const body = h("div");
-  wrap.replaceChildren(filters, count, body);
-
-  function drawBody() {
-    const rows = filtered();
-    count.textContent = `${rows.length.toLocaleString("en-GB")} project${rows.length === 1 ? "" : "s"}`;
-    body.replaceChildren(timeline(rows));
-    if (rows.length > state.limit) {
-      body.append(h("button", { class: "more", type: "button", onclick: () => { state.limit += PAGE; drawBody(); } },
-        `Show ${Math.min(PAGE, rows.length - state.limit)} more`));
+  function drawList() {
+    const q = state.q.trim().toLowerCase();
+    const rows = set.filter((p) => !q || `${p.name} ${p.owner || ""} ${DEPARTMENT[p.owner] || ""} ${p.source_ref}`.toLowerCase().includes(q));
+    count.textContent = `${rows.length} project${rows.length === 1 ? "" : "s"}`;
+    if (!rows.length) {
+      list.replaceChildren(h("p", { class: "none" }, q
+        ? `No late project here matches “${state.q.trim()}”. Try part of a name, or a company or department.`
+        : "Nothing in this group is late at the moment."));
+      return;
     }
-    requestAnimationFrame(drawTracks);
+    const now = Date.now();
+    const ends = (p) => (p.delay_running ? now : ms(p.forecast_date));
+    const x = scale([now, ...set.flatMap((p) => [ms(p.baseline_date), ends(p)])]);
+    list.replaceChildren(
+      h("div", { class: "row head", "aria-hidden": "true" },
+        h("span", { class: "name" }, "Project"),
+        h("span", { class: "track" }, h("span", { class: "t", style: `--now:${x(now)}` }, h("i", {}, "Today"))),
+        h("span", { class: "by" }, "Late by")),
+      ...rows.slice(0, state.limit).map((p) => {
+        const end = p.delay_running ? "still waiting" : fmtMonth(p.forecast_date);
+        const late = duration(daysLate(p));
+        const why = state.view === "moved" ? null : reason(p);
+        return h("a", {
+          class: "row", href: projectHref(p.id),
+          "aria-label": `${p.name}: promised ${fmtMonth(p.baseline_date)}, ${p.delay_running ? end : `now ${end}`}, ${late} late${why ? `. ${why}` : ""}`,
+        },
+        h("span", { class: "name" }, p.name, why ? h("small", {}, why) : null),
+        track(x, ms(p.baseline_date), ends(p), end, fmtMonth(p.baseline_date)),
+        h("span", { class: "by" }, late));
+      }),
+    );
+    if (rows.length > state.limit) {
+      list.append(h("button", { id: "more", type: "button", onclick: () => {
+        const next = state.limit;
+        state.limit = Infinity;
+        drawList();
+        list.querySelectorAll("a.row")[next].focus({ preventScroll: true });
+      } }, `Show all ${rows.length}`));
+    }
   }
-  drawBody();
-}
-
-// ------------------------------------------------------------------ timeline
-let trackRows = [];
-function timeline(rows) {
-  trackRows = [];
-  const axis = h("div", { class: "tl-axis" });
-  const root = h("div", { class: "timeline" },
-    h("div", { class: "tl-head" }, h("div", { class: "lbl" }, "Project"), axis));
-  for (const p of rows.slice(0, state.limit)) {
-    const track = h("div", { class: "tl-track" });
-    const d = delayNow(p);
-    const sub = h("div", { class: "tl-sub", style: `--k:${colorVar(p)}` },
-      h("span", { class: "key" }), blockerName(p));
-    const row = h("a", {
-      class: "tl-row", href: `#/project/${encodeURIComponent(p.id)}`,
-      "aria-label": `${p.name}: ${fmtInt(d)} days late; ${blockerName(p)}`,
-    }, h("div", { class: "tl-label" }, h("div", { class: "tl-name" }, p.name), sub), track);
-    row.addEventListener("pointermove", (e) => (tip().hidden ? showTip(e, p) : moveTip(e)));
-    row.addEventListener("pointerleave", hideTip);
-    row.addEventListener("focus", (e) => showTip(e, p));
-    row.addEventListener("blur", hideTip);
-    trackRows.push([track, p]);
-    root.append(row);
-  }
-  trackRows.axis = axis;
-  return root;
-}
-
-function drawTracks() {
-  if (!trackRows.length) return;
-  const W = trackRows[0][0].clientWidth;
-  if (!W) return;
-  const PADL = 8, PADR = 46;
-  const x = (t) => PADL + ((Math.min(Math.max(t, DOMAIN[0]), DOMAIN[1]) - DOMAIN[0]) / (DOMAIN[1] - DOMAIN[0])) * (W - PADL - PADR);
-  const now = Date.now();
-  const ticks = [];
-  for (let y = 2015; y <= 2050; y += 5) ticks.push(Date.UTC(y, 0, 1));
-
-  // axis
-  const ax = s("svg", { "aria-hidden": "true" });
-  for (const t of ticks) ax.append(s("text", { x: x(t), y: 19, "text-anchor": "middle" }, new Date(t).getUTCFullYear()));
-  ax.append(s("text", { x: x(now), y: 9, "text-anchor": "middle", fill: "var(--late)", style: "fill:var(--late)" }, "today"));
-  trackRows.axis.replaceChildren(ax);
-
-  for (const [track, p] of trackRows) {
-    const H = track.clientHeight || 40, cy = H / 2;
-    const svg = s("svg", { "aria-hidden": "true" });
-    for (const t of ticks) svg.append(s("line", { class: "gridline", x1: x(t), x2: x(t), y1: 0, y2: H }));
-    svg.append(s("line", { class: "todayline", x1: x(now), x2: x(now), y1: 0, y2: H }));
-    const b = ms(p.baseline_date), e = barEnd(p, now), d = delayNow(p, now);
-    const x0 = x(b), x1 = Math.max(x(e), x0 + 4);
-    svg.append(s("rect", { class: "bar", x: x0, y: cy - 4, width: x1 - x0, height: 8, fill: colorVar(p), style: `fill:${colorVar(p)}` }));
-    svg.append(s("text", { class: "value-label", x: x1 + 5, y: cy + 4 }, e > DOMAIN[1] ? `→ ${new Date(e).getUTCFullYear()}` : fmtYears(d)));
-    if (b < DOMAIN[0]) svg.append(s("text", { class: "value-label", x: PADL, y: cy - 9 }, `← ${new Date(b).getUTCFullYear()}`));
-    track.replaceChildren(svg);
-  }
+  drawList();
 }
 
 // ------------------------------------------------------------------ project page
-async function renderProject(main, id) {
-  const lean = PROJECTS.find((p) => p.id === id);
-  if (!lean) { main.append(h("p", {}, "Project not found. ", h("a", { href: "#/" }, "Back to all projects"))); return; }
-  const p = await fetch(`data/${lean.detail_file}`).then((r) => r.json());
-  const det = p.detail || {};
-  document.title = `${p.name}: Project Clock`;
-
-  const d = delayNow(p);
-  const lateFact = h("div", { class: "v late" });
-  const tick = () => {
-    const dn = delayNow(p);
-    lateFact.replaceChildren(dn == null ? "–" : dn > 0 ? `${fmtInt(dn)} days` : "On time");
-    if (p.delay_running && dn > 0) lateFact.append(h("div", { class: "s" }, `+ ${hms(dn % 1)} still running`));
-  };
-  tick();
-  if (p.delay_running) timers.add(setInterval(tick, 1000));
-
-  const fact = (k, v, sub, el) => h("div", { class: "fact" }, h("div", { class: "k" }, k), el || h("div", { class: "v" }, v), sub ? h("div", { class: "s" }, sub) : null);
-  const facts = h("div", { class: "facts" },
-    fact("Late against promised date", null, p.baseline_label || "No promised date in source", lateFact),
-    fact("Promised", fmtDate(p.baseline_date), p.baseline_type === "statutory_deadline" ? "Set by law" : p.baseline_type ? "As published" : null),
-    p.source === "repd" ? null : fact(p.delay_running ? "Status" : "Current forecast", p.delay_running ? "Still waiting" : fmtDate(p.forecast_date),
-      p.source === "gmpp" ? `From the ${fmtMonth(p.delay_asof)} report` : `Register checked ${fmtDate(p.delay_asof)}`),
-    p.time_in_stage_days != null ? fact("Time in current stage", `${fmtInt(p.time_in_stage_days)} days`, p.status_label) : null,
-    p.capacity_mw != null ? fact("Capacity", `${fmtInt(p.capacity_mw)} MW`, p.subsector) : null,
-    p.cost_m != null ? fact("Whole-life cost", `£${p.cost_m >= 1000 ? (p.cost_m / 1000).toFixed(1) + "bn" : fmtInt(p.cost_m) + "m"}`, "Latest published") : null,
-    det.dca ? fact("Delivery confidence", det.dca, "Latest assessment") : null,
-  );
-
-  main.append(
-    h("p", { class: "crumbs" }, h("a", { href: "#/" }, "← All projects")),
-    h("div", { class: "p-head" },
-      h("h1", {}, p.name),
-      h("div", { class: "meta" }, chip(SOURCE_LABEL[p.source]), chip(p.sector_label), chip(p.status_label), blockerChip(p),
-        p.delay_running ? chip("Clock running", null, "running") : null)),
-    facts,
-  );
-
-  // Date history
-  main.append(h("h2", {}, { pins: "Statutory stages", repd: "Planning and construction dates", tec: "Grid connection stages" }[p.source] || "How the promised date has moved"));
-  if (p.source === "pins") main.append(stageChart(p));
-  else if (p.source === "repd") main.append(repdPanel(p));
-  else if (p.source === "tec") main.append(tecPanel(p));
-  else main.append(historyChart(p));
-
-  // Blocker + evidence
-  main.append(h("h2", {}, "What is holding it back"));
-  const ev = h("div", { class: "panel", style: `--k:${colorVar(p)}` }, h("p", {}, blockerChip(p)));
-  if (p.blocker_evidence) {
-    ev.append(h("blockquote", { class: "evidence" }, p.blocker_evidence,
-      h("footer", {}, p.blocker_evidence_url ? "Quoted from " : p.blocker_evidence_source ? `Quoted from the department's ${p.blocker_evidence_source.toLowerCase()}, ${fmtMonth(p.blocker_evidence_date)} edition` : "Derived from source fields",
-        p.blocker_evidence_url ? h("a", { href: p.blocker_evidence_url, rel: "noopener" }, new URL(p.blocker_evidence_url).hostname + new URL(p.blocker_evidence_url).pathname) : null,
-        p.blocker_evidence_date ? `, update of ${p.blocker_evidence_date}` : "")));
-  } else {
-    ev.append(h("p", { class: "section-note" }, p.blocker === "unknown"
-      ? "No evidence yet. Narrative text for this project has not been classified."
-      : "No delay recorded, so no blocker."));
+/** The big line at the top: the promised date crossed out and what replaced it, or where things stand. */
+function headline(p) {
+  const late = daysLate(p);
+  if (late > 0) {
+    const left = !p.live && p.source === "tec";
+    const now = p.forecast_date ? fmtMonth(p.forecast_date) : left ? "Left the register" : p.delay_running ? "Still waiting" : p.status_label;
+    const after = p.live ? (p.delay_running ? " late and counting" : " late")
+      : p.source === "gmpp" ? " late when it left the portfolio"
+      : left ? " late when it left the grid register"
+      : ` late. ${p.status_label}.`;
+    return [
+      h("p", { class: "dates" }, h("s", {}, hidden("First promised "), fmtMonth(p.baseline_date)), " ", h("span", {}, now)),
+      h("p", { class: "gap" }, duration(late) + after)];
   }
-  if (det.blocker_review) ev.append(h("p", { class: "section-note" }, det.blocker_review.by_hand
-    ? `Classified from the department's narrative (${det.blocker_review.confidence} confidence) and reviewed by hand.`
-    : `Classified from the department's narrative by a language model and confirmed by a second, independent model review. Not yet checked by a person.`));
-  if (det.blocker_rule_based) ev.append(h("p", { class: "section-note" }, `Rule-based tag before hand review: ${BLOCKER_LABEL[det.blocker_rule_based.blocker] || det.blocker_rule_based.blocker}.`));
-  if (p.status_evidence) {
-    ev.append(h("p", {}, h("strong", {}, `Status: ${p.status_label}`)),
-      h("blockquote", { class: "evidence" }, p.status_evidence.quote,
-        h("footer", {}, "Quoted from ", h("a", { href: p.status_evidence.evidence_url, rel: "noopener" }, "project updates"),
-          p.status_evidence.date ? `, update of ${p.status_evidence.date}` : "")));
+  if (p.baseline_date) {
+    return [
+      h("p", { class: "dates" }, fmtMonth(p.forecast_date || p.baseline_date)),
+      h("p", { class: "gap" }, p.live ? "Not late so far" : `Not late. ${p.source === "tec" ? "No longer on the grid register" : p.status_label}.`)];
   }
-  main.append(ev);
-
-  // Baseline notes (GMPP)
-  if (p.source === "gmpp") {
-    const bl = h("div", { class: "panel" });
-    const bs = det.baseline_source || {};
-    bl.append(h("p", {}, bs.type === "schedule_narrative"
-      ? `The promised date comes from a schedule narrative in the ${fmtMonth(bs.edition)} edition:`
-      : bs.edition ? `The promised date is the earliest end date published in any edition, first seen in the ${fmtMonth(bs.edition)} edition.` : "No end date has been published."));
-    if (bs.quote) bl.append(h("blockquote", { class: "evidence" }, bs.quote));
-    if (det.baseline_reset) {
-      bl.append(h("p", {}, `The end date was redefined in the ${fmtMonth(det.baseline_reset.edition)} edition, so earlier dates are not counted as the promise:`),
-        h("blockquote", { class: "evidence" }, det.baseline_reset.quote));
-    }
-    if (det.narrative_slips?.length) {
-      bl.append(h("p", {}, "Date changes stated in the department's own narrative:"));
-      for (const sl of det.narrative_slips) {
-        bl.append(h("blockquote", { class: "evidence" }, sl.quote, h("footer", {}, `${fmtMonth(sl.edition)} edition: ${fmtDate(sl.from)} → ${fmtDate(sl.to)}`)));
-      }
-    }
-    if (det.schedule_narrative_latest) {
-      bl.append(h("details", {}, h("summary", {}, "Latest schedule narrative"), h("p", {}, det.schedule_narrative_latest)));
-    }
-    main.append(h("h2", {}, "Where the promised date comes from"), bl);
-  }
-
-  // Sources
-  const src = h("ul", {},
-    h("li", {}, h("a", { href: p.source_url, rel: "noopener" }, {
-      pins: "Project page (Planning Inspectorate)", gmpp: "Major projects data collection (GOV.UK)",
-      repd: "Renewable Energy Planning Database (GOV.UK)", tec: "TEC register (NESO data portal)",
-    }[p.source])),
-    det.source_file ? h("li", {}, "Archived file: ", h("code", {}, det.source_file)) : null,
-    det.source_ids?.length ? h("li", {}, `Source IDs: ${det.source_ids.join(", ")}`) : null,
-    p.source === "pins" ? h("li", {}, `Reference ${p.source_ref}${p.owner ? `, applicant ${p.owner}` : ""}`) : null,
-    p.source === "repd" ? h("li", {}, `REPD reference ${p.source_ref}${p.owner ? `, operator ${p.owner}` : ""}; ${det.edition || ""} extract`) : null,
-    p.source === "tec" ? h("li", {}, `TEC project ID ${p.source_ref}${p.owner ? `, customer ${p.owner}` : ""}`) : null,
-    det.department ? h("li", {}, `Department: ${det.department}; in ${det.editions} edition${det.editions > 1 ? "s" : ""} (${fmtMonth(det.first_edition)} to ${fmtMonth(det.last_edition)})`) : null,
-  );
-  main.append(h("h2", {}, "Sources"), src);
-  if (p.flags?.length) main.append(h("p", { class: "flags" }, "Data notes: ", p.flags.map((f) => f.replaceAll("_", " ")).join("; ")));
+  return [
+    h("p", { class: "dates words" }, p.status_label),
+    h("p", { class: "gap" }, p.time_in_stage_days != null ? `For ${duration(p.time_in_stage_days)}. ` : null,
+      "No end date is available, so there’s no delay to measure.")];
 }
 
-function historyChart(p) {
-  const pts = p.history.filter((x) => x.snapshot_date && x.forecast_date).map((x) => ({ ...x, t: ms(x.snapshot_date), v: ms(x.forecast_date) }));
-  const panel = h("div", { class: "panel" });
-  if (!pts.length) { panel.append(h("p", {}, "No end dates published.")); return panel; }
-  const box = h("div", { class: "chart-box" });
-  panel.append(h("p", { class: "section-note" }, "Each point is one annual report: the end date it gave (vertical) against when the report was published (horizontal). The dashed line is the promised date."), box);
+function table(headings, rows) {
+  return h("div", { class: "scroll" }, h("table", {},
+    h("thead", {}, h("tr", {}, headings.map((c) => h("th", { scope: "col" }, c)))),
+    h("tbody", {}, rows.map((r) => h("tr", {}, r.map((c) => h("td", {}, c ?? "–")))))));
+}
 
-  const draw = () => {
-    const W = box.clientWidth, H = box.clientHeight;
-    if (!W) return;
-    const L = 70, R = 20, T = 14, B = 28;
-    const bt = ms(p.baseline_date);
-    const tMin = Math.min(...pts.map((q) => q.t)) - 120 * DAY, tMax = Math.max(...pts.map((q) => q.t)) + 120 * DAY;
-    const vs = pts.map((q) => q.v).concat(bt ? [bt] : []);
-    let vMin = Math.min(...vs), vMax = Math.max(...vs);
-    const padV = Math.max((vMax - vMin) * 0.12, 180 * DAY);
-    vMin -= padV; vMax += padV;
-    const X = (t) => L + ((t - tMin) / (tMax - tMin)) * (W - L - R);
-    const Y = (v) => T + (1 - (v - vMin) / (vMax - vMin)) * (H - T - B);
-    const svg = s("svg", { role: "img", "aria-label": `End date in each report for ${p.name}` });
-    const y0 = new Date(vMin).getUTCFullYear(), y1 = new Date(vMax).getUTCFullYear();
-    const stepY = Math.max(1, Math.ceil((y1 - y0) / 6));
-    for (let y = y0 + 1; y <= y1; y += stepY) {
-      const v = Date.UTC(y, 0, 1);
-      svg.append(s("line", { class: "gridline", x1: L, x2: W - R, y1: Y(v), y2: Y(v) }), s("text", { x: L - 8, y: Y(v) + 4, "text-anchor": "end" }, y));
+/** One row per change of date, with runs of reports that gave the same date merged. */
+function dateHistory(p) {
+  const given = p.history.filter((r) => r.snapshot_date && r.forecast_date);
+  const out = [];
+  if (given.length > 1 && p.baseline_date) {
+    const runs = [];
+    for (const r of given) {
+      const last = runs.at(-1);
+      if (last && last.date === r.forecast_date) last.to = r.snapshot_date;
+      else runs.push({ from: r.snapshot_date, to: r.snapshot_date, date: r.forecast_date });
     }
-    const ty0 = new Date(tMin).getUTCFullYear(), ty1 = new Date(tMax).getUTCFullYear();
-    const stepT = Math.max(1, Math.ceil((ty1 - ty0) / 7));
-    for (let y = ty0 + 1; y <= ty1; y += stepT) {
-      svg.append(s("text", { x: X(Date.UTC(y, 0, 1)), y: H - 8, "text-anchor": "middle" }, y));
-    }
-    if (bt) {
-      svg.append(s("line", { class: "baseline-ref", x1: L, x2: W - R, y1: Y(bt), y2: Y(bt) }),
-        s("text", { class: "lbl", x: L + 4, y: Y(bt) - 6 }, `Promised: ${fmtMonth(p.baseline_date)}`));
-    }
-    let dpath = `M${X(pts[0].t)},${Y(pts[0].v)}`;
-    for (let i = 1; i < pts.length; i++) dpath += ` H${X(pts[i].t)} V${Y(pts[i].v)}`;
-    svg.append(s("path", { class: "series", d: dpath }));
-    const cross = s("line", { class: "crosshair", y1: T, y2: H - B, visibility: "hidden" });
-    svg.append(cross);
-    for (const q of pts) svg.append(s("circle", { class: "pt", cx: X(q.t), cy: Y(q.v), r: 5 }));
-    const last = pts[pts.length - 1];
-    svg.append(s("text", { class: "lbl", x: Math.min(X(last.t) + 8, W - R - 70), y: Y(last.v) - 9 }, fmtMonth(last.forecast_date)));
-    // hover: nearest report
-    const hit = s("rect", { x: L, y: T, width: W - L - R, height: H - T - B, fill: "transparent" });
-    hit.addEventListener("pointermove", (e) => {
-      const r = svg.getBoundingClientRect();
-      const mx = e.clientX - r.left;
-      const q = pts.reduce((a, b) => (Math.abs(X(b.t) - mx) < Math.abs(X(a.t) - mx) ? b : a));
-      cross.setAttribute("x1", X(q.t)); cross.setAttribute("x2", X(q.t)); cross.setAttribute("visibility", "visible");
-      setTip(
-        h("div", { class: "v" }, fmtDate(q.forecast_date)),
-        h("div", { class: "n" }, `End date in the ${fmtMonth(q.snapshot_date)} report`),
-        q.note ? h("div", { class: "r" }, q.note) : null,
-        bt ? h("div", { class: "r" }, q.v > bt ? `${fmtInt((q.v - bt) / DAY)} days after the promised date` : "On the promised date") : null);
-      moveTip(e);
-    });
-    hit.addEventListener("pointerleave", () => { cross.setAttribute("visibility", "hidden"); hideTip(); });
-    svg.append(hit);
-    box.replaceChildren(svg);
-  };
-  requestAnimationFrame(draw);
-  new ResizeObserver(draw).observe(box);
-
-  // table view of the same data
-  const tbl = h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Report"), h("th", {}, "End date given"), h("th", {}, "Note"))));
-  const tb = h("tbody");
-  for (const x of p.history) {
-    tb.append(h("tr", {}, h("td", {}, x.snapshot_date ? fmtMonth(x.snapshot_date) : "Later editions"),
-      h("td", {}, x.forecast_date ? fmtDate(x.forecast_date) : "–"), h("td", {}, x.note || (x.dca ? `Delivery confidence: ${x.dca}` : ""))));
+    const moves = runs.length - 1;
+    const reports = p.source === "gmpp";
+    const when = (iso) => (reports ? iso.slice(0, 4) : fmtMonth(iso));
+    const label = ({ from, to }) => {
+      const a = when(from), b = when(to);
+      if (a === b) return `${a} ${reports ? "report" : "register"}`;
+      return `${a} ${reports && b - a === 1 ? "and" : "to"} ${b}${reports ? " reports" : ""}`;
+    };
+    const base = ms(p.baseline_date);
+    const x = scale([Date.now(), base, ...runs.map((r) => ms(r.date))]);
+    out.push(h("h2", {}, !moves ? "The date hasn’t moved" : moves === 1 ? "The date has moved once" : moves === 2 ? "The date has moved twice" : `The date has moved ${["three", "four", "five", "six", "seven", "eight", "nine"][moves - 3] || moves} times`),
+      ...runs.map((r, i) => {
+        const shift = i ? Math.round((ms(r.date) - ms(runs[i - 1].date)) / DAY) : 0;
+        // A date earlier than the promise (after a redefinition) is a mark, not a bar of lateness.
+        return h("div", { class: "row" }, h("span", { class: "name" }, label(r)),
+          track(x, Math.min(base, ms(r.date)) === base ? base : ms(r.date), ms(r.date), fmtMonth(r.date)),
+          h("span", { class: "by" }, shift ? `${shift < 0 ? "−" : "+"}${duration(Math.abs(shift))}` : ""));
+      }));
   }
-  tbl.append(tb);
-  panel.append(h("details", {}, h("summary", {}, "Table of every report"), h("div", { class: "table-wrap" }, tbl)));
-  return panel;
-}
-
-function kvTable(rows) {
-  const tb = h("tbody");
-  for (const [k, v] of rows) if (v != null && v !== "") tb.append(h("tr", {}, h("th", { scope: "row" }, k), h("td", {}, v)));
-  return h("div", { class: "table-wrap" }, h("table", {}, tb));
-}
-
-function repdPanel(p) {
-  const det = p.detail || {};
-  const panel = h("div", { class: "panel" });
-  panel.append(h("p", { class: "section-note" }, "The Renewable Energy Planning Database records no promised dates, so this project has no delay figure. It shows how long the project has been in its current stage."));
-  const dates = Object.entries(det.dates || {}).filter(([, v]) => v).sort((a, b) => a[1].localeCompare(b[1]));
-  panel.append(kvTable([
-    ["Current stage", `${p.status_label} (${det.status_detail || ""})`],
-    ["In this stage since", p.stage_start ? `${fmtDate(p.stage_start)} (${det.stage_start_field})` : "Unknown"],
-    ["Time in stage", p.time_in_stage_days != null ? `${fmtInt(p.time_in_stage_days)} days` : null],
-    ["Planning authority", det.planning_authority],
-    ["Planning reference", det.planning_reference],
-    ["Location", [det.county, det.country].filter(Boolean).join(", ")],
-    ...dates.map(([k, v]) => [k, fmtDate(v)]),
-  ]));
-  if (det.tec_match) {
-    const m = det.tec_match;
-    panel.append(h("h3", {}, "Grid connection (matched in the NESO TEC register)"),
-      kvTable([
-        ["TEC project", `${m.tec_name} (${m.tec_customer || "customer not given"})`],
-        ["Connection site", m.tec_site],
-        ["Contracted from", fmtDate(m.tec_first_connection)],
-        ["TEC status", m.tec_status],
-        ["Match confidence", `${m.confidence}: matched by name, technology, region and capacity`],
-      ]),
-      h("p", {}, h("a", { href: `#/project/${encodeURIComponent("tec:" + m.tec_project_id)}` }, "Open the grid queue entry")));
+  if (p.source === "gmpp" && p.history.length) {
+    out.push(h("details", {}, h("summary", {}, "What every report said"),
+      table(["Report", "End date given", "Note"], p.history.map((r) => [
+        r.snapshot_date ? fmtMonth(r.snapshot_date) : "Later reports", r.forecast_date ? fmtDate(r.forecast_date) : null,
+        r.note || (r.dca ? `Delivery confidence: ${r.dca}` : "")]))));
   }
-  return panel;
+  return out;
 }
 
-function tecPanel(p) {
-  const det = p.detail || {};
-  const panel = h("div", { class: "panel" });
-  panel.append(h("p", { class: "section-note" }, det.editions_seen > 1
-    ? "Each stage adds capacity from its own contracted date. Delay is how far the first unbuilt stage's date has moved across archived registers."
-    : "Only one edition of the register is archived so far, so no movement can be measured yet. Older editions are being backfilled from the Wayback Machine."));
-  const tbl = h("table", {}, h("thead", {}, h("tr", {}, ...["Stage", "MW change", "Total MW", "Contracted from", "Earliest archived date", "Status"].map((c) => h("th", {}, c)))));
-  const tb = h("tbody");
-  for (const st of det.stages || []) {
-    tb.append(h("tr", {}, h("td", {}, st.stage), h("td", { class: "num" }, st.mw_change ?? "–"), h("td", { class: "num" }, st.mw_cumulative ?? "–"),
-      h("td", {}, fmtDate(st.effective_from)), h("td", {}, fmtDate(st.baseline_effective_from)), h("td", {}, st.row_status || "–")));
-  }
-  tbl.append(tb);
-  panel.append(kvTable([["Connection site", det.connection_site], ["Transmission owner", det.host_to], ["Plant type", det.plant_type],
-    ["Agreement", det.agreement_type], ["Gate", det.gate]]), h("div", { class: "table-wrap" }, tbl));
-  return panel;
-}
-
-function stageChart(p) {
-  const stages = (p.detail?.stages || []);
-  const panel = h("div", { class: "panel" });
+function planningStages(p) {
+  const stages = p.detail?.stages || [];
   if (!stages.length) {
-    panel.append(h("p", {}, p.detail?.anticipated_submission
-      ? `Not yet submitted. Applicant's anticipated submission period: “${p.detail.anticipated_submission}”.`
-      : "No statutory stages started yet."));
-    return panel;
+    return [h("h2", {}, "Planning stages"), h("p", {}, p.detail?.anticipated_submission
+      ? `Not submitted yet. The applicant expects to submit: ${p.detail.anticipated_submission}.`
+      : "No stage with a legal deadline has started yet.")];
   }
-  const LABEL = { acceptance: "Acceptance (28 days)", examination: "Examination (6 months)", recommendation: "Recommendation (3 months)", decision: "Decision (3 months)" };
-  const tbl = h("table", {}, h("thead", {}, h("tr", {}, ...["Stage", "Started", "Statutory deadline", "Completed", "Days over"].map((c, i) => h("th", { class: i === 4 ? "num" : null }, c)))));
-  const tb = h("tbody");
-  for (const st of stages) {
-    tb.append(h("tr", {},
-      h("td", {}, LABEL[st.stage] || st.stage),
-      h("td", {}, fmtDate(st.start)),
-      h("td", {}, fmtDate(st.deadline)),
-      h("td", {}, st.end ? fmtDate(st.end) : st.state === "running" ? "Still waiting" : st.state === "withdrawn" ? "Withdrawn" : "–"),
-      h("td", { class: "num" }, st.overrun_days ? fmtInt(st.overrun_days) : "0")));
+  return [
+    h("h2", {}, "Each stage against its legal deadline"),
+    ...stages.map((st) => {
+      const running = st.state === "running";
+      const over = running && p.live && st.deadline ? Math.max(st.overrun_days || 0, Math.floor((Date.now() - ms(st.deadline)) / DAY)) : st.overrun_days;
+      const end = st.end ? `finished ${fmtDate(st.end)}` : running ? "still waiting" : st.state === "withdrawn" ? "withdrawn" : null;
+      return h("div", { class: "row" }, h("span", { class: "name" }, capital(st.stage)),
+        h("span", { class: "mid" }, [st.deadline ? `Due ${fmtDate(st.deadline)}` : null, end].filter(Boolean).join(", ") || "No dates recorded"),
+        h("span", { class: "by" }, over > 0 ? duration(over) : st.end ? "On time" : ""));
+    }),
+    h("p", { class: "from" }, "Lawful extensions aren’t in the register, so an extended deadline still counts as late."),
+  ];
+}
+
+function gridStages(p) {
+  const stages = p.detail?.stages || [];
+  if (!stages.length) return [];
+  return [h("h2", {}, "Grid connection stages"), table(
+    ["Stage", "MW added", "Total MW", "Contracted from", "Earliest date seen", "Status"],
+    stages.map((st) => [st.stage, st.mw_change, st.mw_cumulative, fmtDate(st.effective_from), fmtDate(st.baseline_effective_from), st.row_status]))];
+}
+
+function renewableDates(p) {
+  const det = p.detail || {};
+  const dates = Object.entries(det.dates || {}).filter(([, v]) => v).sort((a, b) => a[1].localeCompare(b[1]));
+  const m = det.tec_match;
+  return [
+    dates.length ? h("h2", {}, "What has happened so far") : null,
+    dates.length ? table(["Step", "Date"], dates.map(([k, v]) => [k, fmtDate(v)])) : null,
+    m ? h("h2", {}, "Its grid connection") : null,
+    m ? h("p", {}, `Contracted from ${fmtDate(m.tec_first_connection)} at ${m.tec_site}. Matched to `,
+      h("a", { href: projectHref(`tec:${m.tec_project_id}`) }, m.tec_name),
+      ` in the grid register by name, technology, region and capacity (${m.confidence} confidence).`) : null,
+  ].filter(Boolean);
+}
+
+function whySection(p) {
+  const det = p.detail || {};
+  const late = daysLate(p) > 0;
+  const why = reason(p);
+  const out = [];
+  if (why || late) {
+    out.push(h("h2", {}, p.blocker === "left_portfolio_or_cancelled" ? "What happened to it"
+      : `${late ? "Why it’s late" : "What’s holding it up"}${why ? `: ${why[0].toLowerCase()}${why.slice(1)}` : ""}`));
   }
-  tbl.append(tb);
-  panel.append(h("p", { class: "section-note" }, "Each stage of a Development Consent Order application has a legal time limit. Days over are measured against the default limit; lawful extensions are not yet included."),
-    h("div", { class: "table-wrap" }, tbl));
-  if (p.detail?.total_overrun_days) panel.append(h("p", {}, `Total across stages: ${fmtInt(p.detail.total_overrun_days)} days over statutory limits.`));
-  return panel;
+  if (p.blocker_evidence) {
+    const quoted = p.blocker_evidence_url || p.blocker_evidence_source;
+    if (quoted) out.push(h("blockquote", {}, `“${p.blocker_evidence}”`));
+    else out.push(h("p", {}, p.blocker_evidence));
+    out.push(h("p", { class: "from" }, p.blocker_evidence_url
+      ? [h("a", { href: p.blocker_evidence_url, rel: "noopener" }, "Project updates"), p.blocker_evidence_date ? `, ${p.blocker_evidence_date}` : null]
+      : quoted ? `From the department’s ${p.blocker_evidence_source.toLowerCase()}, ${fmtMonth(p.blocker_evidence_date)} report`
+      : "Worked out from the source’s own fields"));
+  } else if (late && !why) {
+    out.push(h("p", {}, p.source === "gmpp"
+      ? (det.blocker_review ? "The department’s report doesn’t give a clear reason." : "No reason recorded yet. The department’s text for this project hasn’t been classified.")
+      : `The ${p.source === "pins" ? "planning" : "grid"} register doesn’t give a reason.`));
+  }
+  if (det.blocker_review) {
+    out.push(h("p", { class: "from" }, det.blocker_review.by_hand
+      ? `Classified from the department’s text (${det.blocker_review.confidence} confidence) and reviewed by hand.`
+      : "Classified from the department’s text by a language model and confirmed by a second, independent model review. Not yet checked by a person."));
+  }
+  if (p.status_evidence) {
+    out.push(h("h2", {}, `Status: ${p.status_label.toLowerCase()}`), h("blockquote", {}, `“${p.status_evidence.quote}”`),
+      h("p", { class: "from" }, h("a", { href: p.status_evidence.evidence_url, rel: "noopener" }, "Project updates"),
+        p.status_evidence.date ? `, ${p.status_evidence.date}` : null));
+  }
+  if (p.source === "gmpp") out.push(...promiseSource(det));
+  return out;
+}
+
+/** Where a Major Projects promised date came from, including any redefinition. */
+function promiseSource(det) {
+  const bs = det.baseline_source || {};
+  const out = [];
+  if (bs.edition) {
+    out.push(h("h2", {}, "Where the promised date comes from"), h("p", {}, bs.type === "schedule_narrative"
+      ? `The department’s own words in the ${fmtMonth(bs.edition)} report:`
+      : `The earliest end date counted, first published in the ${fmtMonth(bs.edition)} report.`));
+    if (bs.quote) out.push(h("blockquote", {}, `“${bs.quote}”`));
+  }
+  if (det.baseline_reset) {
+    out.push(h("p", {}, `The end date was redefined in the ${fmtMonth(det.baseline_reset.edition)} report, so earlier dates aren’t counted as the promise:`),
+      h("blockquote", {}, `“${det.baseline_reset.quote}”`));
+  }
+  const slips = det.narrative_slips || [];
+  if (slips.length) {
+    out.push(h("details", {}, h("summary", {}, "Date changes the department described"), slips.map((sl) => [
+      h("p", {}, `“${sl.quote}”`), h("p", { class: "from" }, `${fmtMonth(sl.edition)} report: ${fmtDate(sl.from)} to ${fmtDate(sl.to)}`)]).flat()));
+  }
+  if (det.schedule_narrative_latest) {
+    out.push(h("details", {}, h("summary", {}, "What the department says about the schedule"), h("p", { class: "said" }, det.schedule_narrative_latest)));
+  }
+  return out;
+}
+
+function detailsList(p) {
+  const det = p.detail || {};
+  const src = { pins: "Planning Inspectorate project page", gmpp: "Major Projects data on GOV.UK", repd: "Renewable Energy Planning Database", tec: "Grid connection register (NESO)" }[p.source];
+  const confidence = det.dca && (/^(red|amber|green)/i.test(det.dca) ? capital(det.dca.toLowerCase()) : det.dca);
+  const rows = [
+    ["Status", p.status_label + (det.status_detail && det.status_detail !== p.status_label ? ` (${det.status_detail})` : "")],
+    [p.live && daysLate(p) > 0 || !p.forecast_date ? "First promised" : "Promised", p.baseline_date && [fmtDate(p.baseline_date), p.baseline_label ? h("div", { class: "from" }, p.baseline_label) : null]],
+    [p.live ? "Now expected" : "Last date given", p.forecast_date && fmtDate(p.forecast_date)],
+    ["In this stage since", p.stage_start && fmtDate(p.stage_start)],
+    ["Cost", p.cost_m != null && (p.cost_m >= 1000 ? `£${(p.cost_m / 1000).toFixed(1)} billion` : `£${fmtInt(p.cost_m)} million`)],
+    ["Capacity", p.capacity_mw != null && `${fmtInt(p.capacity_mw)} MW`],
+    ["Type", p.subsector && p.subsector.replaceAll(";", ", ")],
+    ["Department", p.source === "gmpp" && (DEPARTMENT[p.owner] || p.owner)],
+    ["Company", p.source !== "gmpp" && p.owner],
+    ["Delivery confidence", confidence],
+    ["Location", det.location || [det.county, det.country].filter(Boolean).join(", ")],
+    ["Planning authority", det.planning_authority && [det.planning_authority, det.planning_reference ? ` (${det.planning_reference})` : null]],
+    ["Connection site", det.connection_site],
+    ["Transmission owner", det.host_to],
+    ["Agreement", [det.agreement_type, det.gate && `gate ${det.gate}`].filter(Boolean).join(", ")],
+    ["Reference", p.source_ref],
+    ["Source", h("a", { href: p.source_url, rel: "noopener" }, src)],
+    ["Archived file", det.source_file],
+    ["Data notes", p.flags?.length && capital(p.flags.map((f) => f.replaceAll("_", " ")).join("; "))],
+  ].filter(([, v]) => v);
+  return h("dl", {}, rows.map(([k, v]) => [h("dt", {}, k), h("dd", {}, v)]).flat());
+}
+
+async function renderProject(hero, main, id) {
+  const lean = PROJECTS.find((p) => p.id === id);
+  const back = h("a", { class: "back", href: "#/" }, "All late projects");
+  if (!lean) {
+    hero.replaceChildren(back, h("h1", {}, "Project not found"), h("p", { class: "sub" }, "It may have been renamed or removed from its source."));
+    return;
+  }
+  const res = await fetch(`data/${lean.detail_file}`);
+  if (!res.ok) throw new Error(`Project file returned ${res.status}`);
+  const p = await res.json();
+  if (location.hash !== projectHref(id) && decodeURIComponent(location.hash) !== `#/project/${id}`) return; // moved on while loading
+  p.name = lean.name;
+  document.title = `${p.name}: Project Clock`;
+  hero.replaceChildren(back, h("h1", {}, p.name), ...headline(p));
+  const body = { pins: planningStages, repd: renewableDates, tec: (q) => [...dateHistory(q), ...gridStages(q)], gmpp: dateHistory }[p.source](p);
+  const why = whySection(p);
+  const details = h("section", {}, h("h2", {}, "Details"), detailsList(p));
+  main.replaceChildren(...body, why.length ? h("div", { class: "two" }, h("section", {}, why), details) : details);
 }
 
 // ------------------------------------------------------------------ about
-function renderAbout(main) {
+function renderAbout(hero, main) {
+  document.title = "How this is measured: Project Clock";
+  hero.replaceChildren(h("h1", {}, "How this is measured"),
+    h("p", { class: "sub" }, "Project Clock tracks UK infrastructure projects that are late against a date someone promised, and records what is holding them back."));
   // Static text written by us (no source data), so innerHTML is safe here.
   const el = h("div", { class: "prose" });
   el.innerHTML = `
-  <h1>About Project Clock</h1>
-  <p>Project Clock tracks UK infrastructure projects that are late against a date someone promised, and records what is holding them back. It uses public data only and archives every download, because most sources only show the current state.</p>
-  <div class="warn-box"><strong>Delay means different things in different sources.</strong> A planning decision three months past its legal deadline and a rail programme whose forecast end date has moved by ten years are both counted as "days late". The headline number adds these together. Every figure on the site says which kind of promised date it is measured against.</div>
+  <p>It uses public data only and archives every download, because most sources only show the current state.</p>
+  <p><strong>Delay means different things in different sources.</strong> A planning decision three months past its legal deadline and a rail programme whose forecast end date has moved by ten years both count as late. The site counts late projects but never adds their delays into one total. Every project page says which kind of promised date it is measured against.</p>
 
   <h2>What counts as a promised date</h2>
-  <table>
+  <div class="scroll"><table>
     <thead><tr><th>Source</th><th>Promised date (baseline)</th><th>Delay</th></tr></thead>
     <tbody>
       <tr><td>Planning register</td><td><strong>Statutory deadline</strong> for the current stage: 28 days to accept an application, 6 months of examination, 3 months to write the recommendation, 3 months for the minister's decision.</td><td>Days past the deadline. Keeps growing (a <em>running clock</em>) until the stage completes.</td></tr>
       <tr><td>Planning register, pre-application</td><td>The applicant's own <strong>published submission period</strong>, when it has passed.</td><td>Days since the end of that period.</td></tr>
-      <tr><td>Grid connection queue (NESO TEC register)</td><td>The <strong>contracted connection date</strong>, or the earliest date in any archived edition of the register.</td><td>Days a passed connection date has gone unmet (a running clock), or how far the date has moved between editions. Only one edition is archived so far, so movement shows from the next update.</td></tr>
-      <tr><td>Renewable Energy Planning Database</td><td><strong>None.</strong> The database records what has happened, not what was promised.</td><td>No delay figure. Shown as <em>time in stage</em>: days since the project entered its current stage (application submitted, consented, under construction). Projects of 50 MW and over.</td></tr>
+      <tr><td>Grid connection queue (NESO TEC register)</td><td>The <strong>contracted connection date</strong>, or the earliest date in any archived edition of the register.</td><td>Days a passed connection date has gone unmet (a running clock), or how far the date has moved between editions.</td></tr>
+      <tr><td>Renewable Energy Planning Database</td><td><strong>None.</strong> The database records what has happened, not what was promised.</td><td>No delay figure. The project page shows how long it has been in its current stage: the time since the project entered its current stage (application submitted, consented, under construction). Projects of 50 MW and over.</td></tr>
       <tr><td>Major Projects Portfolio</td><td>The <strong>earliest end date published</strong> in any annual edition (2012 to 2026), or an earlier end date quoted in the department's schedule narrative ("changed from X to Y").</td><td>Latest published end date minus the promised date. Fixed at the size last published; it does not tick.</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>No baseline is ever invented. A project with no promised date in its source is shown as such and has no delay.</p>
 
   <h2>Caveats</h2>
@@ -627,8 +468,8 @@ function renderAbout(main) {
     <li><strong>Left portfolio:</strong> projects that leave the Major Projects Portfolio stay in the archive. Leaving the portfolio can mean finished, cancelled or simply reclassified.</li>
   </ul>
 
-  <h2>What is holding it back</h2>
-  <p>Each delay gets one blocker from a fixed list: planning consent, ministerial decision, legal challenge, grid connection, funding / spending review, delivery / contractor, policy / political, left portfolio / cancelled, or unknown. Every tag carries the source field or quoted sentence it came from. Planning tags come from rules (which stage is overdue) and from hand-reviewed quotes, such as High Court orders quashing a decision. Major Projects narratives are classified into the same list with a verbatim quote. Each classification is checked by a second, independent model review before it is published; the project page says whether a person has also checked it. Where the department's text gives no reason, the blocker is "Unknown".</p>
+  <h2>Why a project is late</h2>
+  <p>Each delay gets one reason from a fixed list: planning consent, waiting for a minister’s decision, legal challenge, grid connection, funding, delivery problems, change of policy, left the portfolio or cancelled, or unknown. Every tag carries the source field or quoted sentence it came from. Planning tags come from rules (which stage is overdue) and from hand-reviewed quotes, such as High Court orders quashing a decision. Major Projects narratives are classified into the same list with a verbatim quote. Each classification is checked by a second, independent model review before it is published; the project page says whether a person has also checked it. Where the department's text gives no reason, the reason is unknown, and the list shows none.</p>
 
   <h2>Grid connections</h2>
   <p>Renewables projects are matched to the grid connection queue by name, technology, region and capacity, because the two sources share no ID. Only high-confidence matches are used. A consented project waiting for construction whose contracted grid connection is more than a year away is tagged <em>grid connection</em>, and the register entry is quoted as evidence. Grid queue dates may lag reality: a passed date can mean the register has not been updated.</p>
@@ -642,35 +483,43 @@ function renderAbout(main) {
     <li><a href="https://www.planning.data.gov.uk/dataset/infrastructure-project">planning.data.gov.uk infrastructure-project</a>, used to cross-check locations.</li>
   </ul>
 `;
-  main.append(el);
+  main.replaceChildren(el);
 }
 
 // ------------------------------------------------------------------ router
+let homeScroll = 0;
+let onHome = false;
 async function route() {
-  for (const t of timers) clearInterval(t);
-  timers.clear();
-  hideTip();
-  trackRows = [];
-  const main = document.getElementById("main");
-  main.replaceChildren();
   const hash = location.hash || "#/";
-  document.querySelectorAll("nav a").forEach((a) => a.removeAttribute("aria-current"));
+  const hero = $("hero"), main = $("main");
+  const about = document.querySelector('[data-nav="about"]');
+  about.removeAttribute("aria-current");
   document.title = "Project Clock: how late is UK infrastructure?";
-  if (hash.startsWith("#/project/")) {
-    await renderProject(main, decodeURIComponent(hash.slice("#/project/".length)));
-  } else if (hash === "#/about") {
-    document.querySelector('[data-nav="about"]').setAttribute("aria-current", "page");
-    renderAbout(main);
-  } else {
-    document.querySelector('[data-nav="home"]').setAttribute("aria-current", "page");
-    renderHome(main);
+  const goingHome = !hash.startsWith("#/project/") && hash !== "#/about";
+  if (!goingHome) main.replaceChildren();
+  onHome = goingHome;
+  try {
+    if (hash.startsWith("#/project/")) await renderProject(hero, main, decodeURIComponent(hash.slice("#/project/".length)));
+    else if (hash === "#/about") { about.setAttribute("aria-current", "page"); renderAbout(hero, main); }
+    else renderHome(hero, main);
+  } catch (e) {
+    hero.replaceChildren(h("h1", {}, "This page didn’t load"), h("p", { class: "sub" }, "Check your connection and reload the page."));
+    main.replaceChildren(h("p", { class: "from" }, String(e)));
   }
-  if (hash !== "#/" && hash !== "") scrollTo(0, 0);
+  scrollTo(0, goingHome ? homeScroll : 0);
 }
 
-let resizeTimer;
-addEventListener("resize", () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(drawTracks, 120); });
+// Coming back to the list returns to the same place in it.
+addEventListener("scroll", () => { if (onHome) homeScroll = scrollY; }, { passive: true });
+document.querySelector(".brand").addEventListener("click", () => {
+  Object.assign(state, { view: "all", q: "", limit: PAGE });
+  homeScroll = 0;
+  if (onHome) route();
+});
+// The router owns the hash, so the skip link moves focus itself.
+document.querySelector(".skip").addEventListener("click", (e) => { e.preventDefault(); $("main").focus(); });
 addEventListener("hashchange", route);
 load().then(route).catch((e) => {
-  document.getElementById("main").replaceChildren(h("p", {}, "Could not load project data. ", String(e)));
+  $("hero").replaceChildren(h("h1", {}, "The project list didn’t load"), h("p", { class: "sub" }, "Check your connection and reload the page."));
+  $("main").replaceChildren(h("p", { class: "from" }, String(e)));
 });
