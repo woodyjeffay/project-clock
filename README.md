@@ -52,11 +52,10 @@ meta `source: wayback`, `wayback_timestamp`, `edition_file`).
 
 ## Scheduled refresh (`make refresh`)
 `scripts/refresh.sh` runs `make all` (fetch every source, normalise, build), exits non-zero on
-any failure, and prints which sources wrote new files this run. `scripts/refresh.sh --deploy`
-additionally runs `vercel deploy --cwd site --yes --archive=tgz` (a preview deploy; never `--prod`).
+any failure, and prints which sources wrote new files this run.
 
 `.github/workflows/refresh.yml` runs it daily at 06:30 UTC (06:30 UK in winter, 07:30 in summer;
 TEC changes twice weekly, PINS is live, REPD quarterly, GMPP annual) and on manual dispatch,
 then commits `data/raw`, `data/interim` and `site/data` back with the `github-actions[bot]`
-identity using the default `GITHUB_TOKEN` (`contents: write`). A preview deploy runs only when a
-`VERCEL_TOKEN` repository secret exists.
+identity using the default `GITHUB_TOKEN` (`contents: write`). Vercel is connected to this
+repository (root directory `site`) and deploys every push to `main` to production, so each refresh goes live.

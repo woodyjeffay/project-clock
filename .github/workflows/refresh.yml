@@ -20,11 +20,6 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    env:
-      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      # Which Vercel project to deploy to (site/.vercel is git-ignored). Repository variables, not secrets.
-      VERCEL_ORG_ID: ${{ vars.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
     steps:
       - uses: actions/checkout@v4
 
@@ -52,7 +47,3 @@ jobs:
             git commit -m "data: scheduled refresh $(TZ=Europe/London date +%Y-%m-%d)"
             git push
           fi
-
-      - name: Preview deploy (only if VERCEL_TOKEN is set)
-        if: ${{ env.VERCEL_TOKEN != '' }}
-        run: npx --yes vercel@latest deploy --cwd site --yes --archive=tgz --token "$VERCEL_TOKEN"

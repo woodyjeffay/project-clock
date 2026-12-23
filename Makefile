@@ -22,5 +22,5 @@ classify:     # optional LLM pass over Major Projects narratives (needs Claude A
 all: fetch normalise gmpp energy build
 backfill:     # older TEC editions from the Wayback Machine (resumable; MAX=60 per run)
 	cd pipeline && ../$(PY) 06_backfill_tec_wayback.py --max-captures $(or $(MAX),60)
-refresh:      # make all + summary of changed sources (scripts/refresh.sh --deploy for a preview deploy)
+refresh:      # make all + summary of changed sources
 	scripts/refresh.sh
