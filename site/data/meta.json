@@ -1,22 +1,22 @@
 {
- "built_at": "2026-12-29T15:22:06+00:00",
+ "built_at": "2026-12-30T14:40:16+00:00",
  "snapshots": {
-  "pins": "2026-12-29",
+  "pins": "2026-12-30",
   "gmpp": "2026-03-31",
   "repd": "2026-11-26",
-  "tec": "2026-12-17",
+  "tec": "2026-12-29",
   "tec_first": "2023-02-14"
  },
  "counts": {
-  "projects": 3491,
+  "projects": 2184,
   "by_source": {
    "pins": 292,
    "gmpp": 722,
    "repd": 857,
-   "tec": 1620
+   "tec": 313
   },
-  "live": 2629,
-  "live_late": 607
+  "live": 1321,
+  "live_late": 247
  },
  "blockers": [
   "planning_consent",

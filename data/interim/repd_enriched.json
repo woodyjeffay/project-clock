@@ -388,7 +388,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Hornsea Power Station 4' (ORSTED HORNSEA PROJECT FOUR LIMITED) is contracted to connect at Creyke Beck 400kV Substation from 2028-10-30 (status: Scoping). REPD: planning permission granted 2023-07-12, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Hornsea Power Station 4' (ORSTED HORNSEA PROJECT FOUR LIMITED) is contracted to connect at Creyke Beck 400kV Substation from 2028-10-30 (status: Scoping). REPD: planning permission granted 2023-07-12, awaiting construction."
 },
 {
 "ref": "2541",
@@ -565,18 +565,7 @@
 "stage_start": "2026-06-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZsQAI",
-"tec_name": "Machair Offshore Wind Farm",
-"tec_customer": "ScottishPower Renewables (UK) Limited",
-"tec_site": "Machair 275/66kV Offshore Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-09-16",
-"tec_mw": 2000.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-06-25; Planning Authority: Marine Scotland"
 },
@@ -943,20 +932,9 @@
 "stage_start": "2025-07-04"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZrQAI",
-"tec_name": "Mona Offshore Wind Farm",
-"tec_customer": "Mona Offshore Wind Limited",
-"tec_site": "Bodelwyddan 400kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 1500.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Mona Offshore Wind Farm' (Mona Offshore Wind Limited) is contracted to connect at Bodelwyddan 400kV from 2029-10-31 (status: Scoping). REPD: planning permission granted 2025-07-04, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10919",
@@ -1028,7 +1006,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Morgan Offshore Wind Farm' (Morgan Offshore Wind Limited) is contracted to connect at Penwortham 400kV from 2029-11-30 (status: Scoping). REPD: planning permission granted 2025-08-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Morgan Offshore Wind Farm' (Morgan Offshore Wind Limited) is contracted to connect at Penwortham 400kV from 2029-11-30 (status: Scoping). REPD: planning permission granted 2025-08-29, awaiting construction."
 },
 {
 "ref": "11109",
@@ -1100,7 +1078,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Dogger Bank South East' (RWE Renewables UK Dogger Bank South (East) Limited) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Dogger Bank South East' (RWE Renewables UK Dogger Bank South (East) Limited) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
 },
 {
 "ref": "11663",
@@ -1231,7 +1209,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Dogger Bank South West' (RWE RENEWABLES UK DOGGER BANK SOUTH (WEST) LIMITED) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Dogger Bank South West' (RWE RENEWABLES UK DOGGER BANK SOUTH (WEST) LIMITED) is contracted to connect at Birkhill Wood 400kV from 2030-10-30 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
 },
 {
 "ref": "6947",
@@ -1420,14 +1398,14 @@
 }
 ],
 "tec_match": {
-"tec_project_id": "a0l4L0000005iNOQAY",
-"tec_name": "Thorpe Marsh Energy Park",
-"tec_customer": "THORPE MARSH GREEN ENERGY HUB LIMITED",
+"tec_project_id": "a0l4L0000005igNQAQ",
+"tec_name": "Thorpe Marsh Green Energy Centre",
+"tec_customer": "THORPE MARSH NG LTD",
 "tec_site": "Thorpe Marsh 400kV",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2027-01-30",
-"tec_mw": 1400.0,
-"confidence": "high",
+"tec_status": "Awaiting Consents",
+"tec_first_connection": "2030-10-30",
+"tec_mw": 1025.0,
+"confidence": "medium",
 "name_set": 100.0,
 "org_agree": false
 },
@@ -1616,7 +1594,7 @@
 "tec_site": "East Anglia Project Three Offshore Platform",
 "tec_status": "Consents Approved",
 "tec_first_connection": "2026-01-31",
-"tec_mw": 1320.0,
+"tec_mw": 1300.0,
 "confidence": "high",
 "name_set": 100.0,
 "org_agree": false
@@ -1934,18 +1912,7 @@
 "stage_start": "2025-01-31"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iPEQAY",
-"tec_name": "CENOS",
-"tec_customer": "FLOTATION ENERGY LIMITED",
-"tec_site": "Peterhead 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2035-10-31",
-"tec_mw": 1350.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-01-31; Planning Authority: Marine Scotland"
 },
@@ -2063,18 +2030,7 @@
 "stage_start": "2022-03-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005imRQAQ",
-"tec_name": "Dogger Bank Project C",
-"tec_customer": "DOGGERBANK OFFSHORE WIND FARM PROJECT 3 PROJCO LIMITED",
-"tec_site": "Lackenby 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2025-04-01",
-"tec_mw": 1200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -2251,20 +2207,9 @@
 "stage_start": "2025-12-17"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005izvQAA",
-"tec_name": "Five Estuaries Offshore Wind Farm",
-"tec_customer": "FIVE ESTUARIES OFFSHORE WIND FARM LIMITED",
-"tec_site": "Five Estuaries 220/66 kV Offshore Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 1080.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Five Estuaries Offshore Wind Farm' (FIVE ESTUARIES OFFSHORE WIND FARM LIMITED) is contracted to connect at Five Estuaries 220/66 kV Offshore Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2025-12-17, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "14018",
@@ -2502,20 +2447,9 @@
 "stage_start": "2026-05-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005izVQAQ",
-"tec_name": "North Falls Offshore Wind Farm",
-"tec_customer": "NORTH FALLS OFFSHORE WIND FARM LIMITED",
-"tec_site": "North Falls Offshore Platform Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 1000.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'North Falls Offshore Wind Farm' (NORTH FALLS OFFSHORE WIND FARM LIMITED) is contracted to connect at North Falls Offshore Platform Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2026-05-14, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "11613",
@@ -2990,13 +2924,13 @@
 }
 ],
 "tec_match": {
-"tec_project_id": "a0l8e000000TPHnAAO",
-"tec_name": "Drakelow PV & BESS Station",
-"tec_customer": "IBV Elford Park Solar Limited",
+"tec_project_id": "a0l4L0000005ieqQAA",
+"tec_name": "Drakelow Green Energy Centre",
+"tec_customer": "DRAKELOW NG LIMITED",
 "tec_site": "Drakelow 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-30",
-"tec_mw": 400.0,
+"tec_status": "Awaiting Consents",
+"tec_first_connection": "2028-04-30",
+"tec_mw": 1025.0,
 "confidence": "medium",
 "name_set": 100.0,
 "org_agree": false
@@ -3743,18 +3677,7 @@
 "stage_start": "2026-03-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iNeQAI",
-"tec_name": "Spiorad Na Mara Offshore Wind Farm",
-"tec_customer": "SPIORAD NA MARA LIMITED",
-"tec_site": "Arnish Lewis Hub 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-12-31",
-"tec_mw": 900.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-03-11; Planning Authority: Marine Scotland"
 },
@@ -3826,7 +3749,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'East Anglia Two' (EAST ANGLIA TWO LIMITED) is contracted to connect at EA2A and EA2B 275/66kV Offshore Platform from 2028-03-31 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'East Anglia Two' (EAST ANGLIA TWO LIMITED) is contracted to connect at EA2A and EA2B 275/66kV Offshore Platform from 2028-03-31 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
 },
 {
 "ref": "12588",
@@ -4261,7 +4184,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'East Anglia One North' (EAST ANGLIA ONE NORTH LIMITED) is contracted to connect at Friston 400kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'East Anglia One North' (EAST ANGLIA ONE NORTH LIMITED) is contracted to connect at Friston 400kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2022-03-31, awaiting construction."
 },
 {
 "ref": "7699",
@@ -4331,7 +4254,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Awel Y Mor' (AWEL Y MOR OFFSHORE WIND FARM LIMITED) is contracted to connect at Bodelwyddan 400kV from 2028-04-01 (status: Scoping). REPD: planning permission granted 2023-09-20, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Awel Y Mor' (AWEL Y MOR OFFSHORE WIND FARM LIMITED) is contracted to connect at Bodelwyddan 400kV from 2028-04-01 (status: Scoping). REPD: planning permission granted 2023-09-20, awaiting construction."
 },
 {
 "ref": "15528",
@@ -4447,18 +4370,7 @@
 "stage_start": "2026-04-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iujQAA",
-"tec_name": "Meridian Solar Farm",
-"tec_customer": "MERIDIAN SOLAR FARM LIMITED",
-"tec_site": "Weston Marsh 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-06-30",
-"tec_mw": 750.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-04-15; Planning Authority: The Planning Inspectorate - National Infrastructure"
 },
@@ -4576,20 +4488,9 @@
 "stage_start": "2026-07-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005izsQAA",
-"tec_name": "One Earth Solar Farm",
-"tec_customer": "ONE EARTH SOLAR FARM LIMITED",
-"tec_site": "High Marnham 400kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 740.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'One Earth Solar Farm' (ONE EARTH SOLAR FARM LIMITED) is contracted to connect at High Marnham 400kV Substation from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-07-08, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15425",
@@ -4646,20 +4547,9 @@
 "stage_start": "2024-09-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000011zs9AAA",
-"tec_name": "Auchentiber Farm 700MW BESS",
-"tec_customer": "GPC 700 Ltd",
-"tec_site": "Auchentiber Farm BESS 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-17",
-"tec_mw": 700.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Auchentiber Farm 700MW BESS' (GPC 700 Ltd) is contracted to connect at Auchentiber Farm BESS 400kV Substation from 2029-10-17 (status: Scoping). REPD: planning permission granted 2024-09-11, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13362",
@@ -4835,19 +4725,19 @@
 }
 ],
 "tec_match": {
-"tec_project_id": "a0l4L0000005iz0QAA",
-"tec_name": "Cottam Solar PV + BESS",
-"tec_customer": "COTTAM SOLAR PROJECT LIMITED",
+"tec_project_id": "a0l4L0000005ielQAA",
+"tec_name": "Cottam",
+"tec_customer": "GATE BURTON ENERGY PARK LIMITED",
 "tec_site": "Cottam 400kV Substation",
 "tec_status": "Consents Approved",
-"tec_first_connection": "2029-09-01",
-"tec_mw": 600.0,
-"confidence": "high",
+"tec_first_connection": "2029-10-31",
+"tec_mw": 500.0,
+"confidence": "medium",
 "name_set": 100.0,
 "org_agree": false
 },
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Cottam Solar PV + BESS' (COTTAM SOLAR PROJECT LIMITED) is contracted to connect at Cottam 400kV Substation from 2029-09-01 (status: Consents Approved). REPD: planning permission granted 2024-09-05, awaiting construction."
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13600",
@@ -4904,18 +4794,7 @@
 "stage_start": "2026-08-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PDtEIAW",
-"tec_name": "The Beacon",
-"tec_customer": "Beacon Solar Limited",
-"tec_site": "West Country Connection Node C 400kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 1200.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -4987,7 +4866,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Daines BESS' (SSE DAINES BESS LIMITED) is contracted to connect at Daines 400kV Substation from 2028-10-27 (status: Scoping). REPD: planning permission granted 2025-05-15, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Daines BESS' (SSE DAINES BESS LIMITED) is contracted to connect at Daines 400kV Substation from 2028-10-27 (status: Scoping). REPD: planning permission granted 2025-05-15, awaiting construction."
 },
 {
 "ref": "18138",
@@ -5103,20 +4982,9 @@
 "stage_start": "2023-07-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iQWQAY",
-"tec_name": "Cruachan Expansion",
-"tec_customer": "Drax Cruachan Expansion Limited",
-"tec_site": "Cruachan 275kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 600.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Cruachan Expansion' (Drax Cruachan Expansion Limited) is contracted to connect at Cruachan 275kV Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2023-07-21, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "9954",
@@ -5245,7 +5113,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Green Volt Offshore Windfarm' (Green Volt Offshore Windfarm Ltd) is contracted to connect at New Deer 400kV from 2029-03-31 (status: Scoping). REPD: planning permission granted 2024-04-19, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Green Volt Offshore Windfarm' (Green Volt Offshore Windfarm Ltd) is contracted to connect at New Deer 400kV from 2029-03-31 (status: Scoping). REPD: planning permission granted 2024-04-19, awaiting construction."
 },
 {
 "ref": "15797",
@@ -5361,20 +5229,9 @@
 "stage_start": "2023-06-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wgUAAQ",
-"tec_name": "Spalding PV and BESS Station",
-"tec_customer": "ETP UK 1 LTD",
-"tec_site": "Weston Marsh 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-07-30",
-"tec_mw": 480.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Spalding PV and BESS Station' (ETP UK 1 LTD) is contracted to connect at Weston Marsh 400kV Substation from 2033-07-30 (status: Scoping). REPD: planning permission granted 2023-06-14, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "17000",
@@ -5431,20 +5288,9 @@
 "stage_start": "2025-05-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ibxQAA",
-"tec_name": "Eggborough",
-"tec_customer": "SSE EGGBOROUGH LIMITED",
-"tec_site": "Eggborough 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-06-16",
-"tec_mw": 550.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Eggborough' (SSE EGGBOROUGH LIMITED) is contracted to connect at Eggborough 400kV Substation from 2032-06-16 (status: Scoping). REPD: planning permission granted 2025-05-30, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "14144",
@@ -5501,18 +5347,7 @@
 "stage_start": "2019-12-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005izHQAQ",
-"tec_name": "Seagreen 1A Offshore Wind Farm",
-"tec_customer": "SEAGREEN 1A LIMITED",
-"tec_site": "Cockenzie 400/275kV",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2028-04-01",
-"tec_mw": 500.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "legal_challenge",
 "blocker_evidence": "REPD Judicial Review field: 19/07/2016 (status: Awaiting Construction)"
 },
@@ -6161,18 +5996,7 @@
 "stage_start": "2025-10-23"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iwIQAQ",
-"tec_name": "Rosefield",
-"tec_customer": "Rosefield Energyfarm Limited",
-"tec_site": "East Claydon 400kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 500.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-10-23; Planning Authority: The Planning Inspectorate - National Infrastructure"
 },
@@ -6290,18 +6114,7 @@
 "stage_start": "2025-04-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iwSQAQ",
-"tec_name": "Kilmarnock BESS",
-"tec_customer": "Kilmarnock Flexpower Ltd",
-"tec_site": "Boydston 400kV substation",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2026-11-30",
-"tec_mw": 350.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -6360,18 +6173,7 @@
 "stage_start": "2025-09-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ivtQAA",
-"tec_name": "East Claydon Storage",
-"tec_customer": "EAST CLAYDON STORAGE LIMITED",
-"tec_site": "East Claydon 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2026-10-01",
-"tec_mw": 500.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -6725,20 +6527,9 @@
 "stage_start": "2025-08-20"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000f6bGAAQ",
-"tec_name": "Redshaw Energy Park",
-"tec_customer": "Redshaw Energy Park Developments LLP",
-"tec_site": "Redshaw Energy Park 132kV substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-30",
-"tec_mw": 500.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Redshaw Energy Park' (Redshaw Energy Park Developments LLP) is contracted to connect at Redshaw Energy Park 132kV substation from 2031-10-30 (status: Scoping). REPD: planning permission granted 2025-08-20, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "16723",
@@ -7090,18 +6881,7 @@
 "stage_start": "2025-12-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000eyK3AAI",
-"tec_name": "The Droves (formerly Swaffham PV & BESS)",
-"tec_customer": "THE DROVES SOLAR FARM LIMITED",
-"tec_site": "Swaffham 400KV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-30",
-"tec_mw": 500.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-12-16; Planning Authority: The Planning Inspectorate - National Infrastructure"
 },
@@ -7632,18 +7412,7 @@
 "stage_start": "2025-07-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000TPSSAA4",
-"tec_name": "Braybrooke",
-"tec_customer": "SSE DE SOLAR HOLDCO LIMITED",
-"tec_site": "Market Harborough 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-07-31",
-"tec_mw": 600.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "planning_consent",
 "blocker_evidence": "REPD Development Status=Application Submitted on 2025-07-16; Planning Authority: North Northamptonshire"
 },
@@ -7702,20 +7471,9 @@
 "stage_start": "2024-07-12"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ilSQAQ",
-"tec_name": "Sunnica",
-"tec_customer": "SUNNICA LIMITED",
-"tec_site": "South Anglia Connection Node D 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 500.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Sunnica' (SUNNICA LIMITED) is contracted to connect at South Anglia Connection Node D 400kV Substation from 2030-10-31 (status: Consents Approved). REPD: planning permission granted 2024-07-12, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8162",
@@ -7785,7 +7543,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Longfield Solar' (LONGFIELD SOLAR ENERGY FARM LIMITED) is contracted to connect at Bulls Lodge 400kV Substation from 2028-10-31 (status: Scoping). REPD: planning permission granted 2023-06-26, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Longfield Solar' (LONGFIELD SOLAR ENERGY FARM LIMITED) is contracted to connect at Bulls Lodge 400kV Substation from 2028-10-31 (status: Scoping). REPD: planning permission granted 2023-06-26, awaiting construction."
 },
 {
 "ref": "9248",
@@ -7901,20 +7659,9 @@
 "stage_start": "2025-01-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixuQAA",
-"tec_name": "Heckington Fen Solar Park",
-"tec_customer": "Ecotricity (Heck Fen Solar) Limited",
-"tec_site": "Bicker Fen 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-10-01",
-"tec_mw": 400.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Heckington Fen Solar Park' (Ecotricity (Heck Fen Solar) Limited) is contracted to connect at Bicker Fen 400kV Substation from 2028-10-01 (status: Scoping). REPD: planning permission granted 2025-01-24, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10916",
@@ -7971,20 +7718,9 @@
 "stage_start": "2025-01-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ipfQAA",
-"tec_name": "West Burton Solar Project",
-"tec_customer": "WEST BURTON SOLAR PROJECT LIMITED",
-"tec_site": "West Burton 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 480.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'West Burton Solar Project' (WEST BURTON SOLAR PROJECT LIMITED) is contracted to connect at West Burton 400kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2025-01-24, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10922",
@@ -8220,18 +7956,7 @@
 "stage_start": "2025-08-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iuPQAQ",
-"tec_name": "Dorenell Windfarm Extension",
-"tec_customer": "DORENELL WINDFARM EXTENSION LIMITED",
-"tec_site": "Dorenell Extension Wind Farm 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-31",
-"tec_mw": 610.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-08-08; Planning Authority: Scottish Government (S36)"
 },
@@ -8419,18 +8144,7 @@
 "stage_start": "2026-10-09"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iwuQAA",
-"tec_name": "Steeple Solar Farm",
-"tec_customer": "Steeple Solar Farm Limited",
-"tec_site": "West Burton 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 600.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -8902,18 +8616,7 @@
 "stage_start": "2025-03-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005idEQAQ",
-"tec_name": "Eccles BESS",
-"tec_customer": "Eccles Energy Centre Limited",
-"tec_site": "Eccles 400kV Substation",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2026-04-12",
-"tec_mw": 500.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -9267,20 +8970,9 @@
 "stage_start": "2025-02-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012eVgAAI",
-"tec_name": "Glenside Farm BESS",
-"tec_customer": "GPC 1211 Ltd",
-"tec_site": "Denny North 275/132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 400.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Glenside Farm BESS' (GPC 1211 Ltd) is contracted to connect at Denny North 275/132kV from 2031-10-31 (status: Scoping). REPD: planning permission granted 2025-02-25, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15005",
@@ -9455,18 +9147,7 @@
 "stage_start": "2025-08-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001HrhiAAC",
-"tec_name": "Lagrae Battery Storage",
-"tec_customer": "LAGRAE BATTERY STORAGE LIMITED",
-"tec_site": "Glenmuckloch 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2036-10-31",
-"tec_mw": 400.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-08-11; Planning Authority: Scottish Government (S36)"
 },
@@ -9820,18 +9501,7 @@
 "stage_start": "2025-02-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PNpYIAW",
-"tec_name": "Vicarage Drove BESS Limited",
-"tec_customer": "VICARAGE DROVE BESS LIMITED",
-"tec_site": "Navenby 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2039-10-30",
-"tec_mw": 160.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -10067,20 +9737,9 @@
 "stage_start": "2025-03-28"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PDxkIAG",
-"tec_name": "Great Oak Solar",
-"tec_customer": "RWE Renewables UK Solar and Storage Limited",
-"tec_site": "South Anglia Connection Node B 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2034-10-31",
-"tec_mw": 700.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Great Oak Solar' (RWE Renewables UK Solar and Storage Limited) is contracted to connect at South Anglia Connection Node B 400kV Substation from 2034-10-31 (status: Scoping). REPD: planning permission granted 2025-03-28, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "17754",
@@ -10867,20 +10526,9 @@
 "stage_start": "2016-11-29"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005isIQAQ",
-"tec_name": "Glenmuckloch Pumped Storage",
-"tec_customer": "GLENMUCKLOCH PUMPED STORAGE HYDRO LIMITED",
-"tec_site": "Glenmuckloch 132kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-05-18",
-"tec_mw": 210.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Glenmuckloch Pumped Storage' (GLENMUCKLOCH PUMPED STORAGE HYDRO LIMITED) is contracted to connect at Glenmuckloch 132kV from 2029-05-18 (status: Consents Approved). REPD: planning permission granted 2016-11-29, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "9427",
@@ -11114,18 +10762,7 @@
 "stage_start": "2025-08-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixDQAQ",
-"tec_name": "Staythorpe (BESS and PV)",
-"tec_customer": "SSE STAYTHORPE POWER LIMITED",
-"tec_site": "Staythorpe 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-09-29",
-"tec_mw": 437.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -11184,18 +10821,7 @@
 "stage_start": "2025-07-09"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ia7QAA",
-"tec_name": "BESS Harker",
-"tec_customer": "REWE 4 LIMITED",
-"tec_site": "Harker 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2031-05-30",
-"tec_mw": 200.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -11608,18 +11234,7 @@
 "stage_start": "2025-12-03"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZ0QAI",
-"tec_name": "Blackhillock Battery",
-"tec_customer": "BLACKHILLOCK FLEXPOWER LTD",
-"tec_site": "Blackhillock 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 349.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -11737,18 +11352,7 @@
 "stage_start": "2025-07-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iORQAY",
-"tec_name": "Kincardine Battery Storage Facility",
-"tec_customer": "KINCARDINE GRID 1 LTD",
-"tec_site": "Fife Grid Services Facility 275kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-12-15",
-"tec_mw": 200.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -11807,20 +11411,9 @@
 "stage_start": "2025-06-19"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wSfAAI",
-"tec_name": "Red Moss Farm",
-"tec_customer": "QAIR RENEWABLES UK LIMITED",
-"tec_site": "Red Moss Farm 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-05-30",
-"tec_mw": 300.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Red Moss Farm' (QAIR RENEWABLES UK LIMITED) is contracted to connect at Red Moss Farm 132kV from 2031-05-30 (status: Scoping). REPD: planning permission granted 2025-06-19, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "14542",
@@ -12054,18 +11647,7 @@
 "stage_start": "2024-04-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixyQAA",
-"tec_name": "Monk Fryston SSE",
-"tec_customer": "SSE BATTERY MONK FRYSTON LIMITED",
-"tec_site": "Monk Fryston 275kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2025-10-31",
-"tec_mw": 320.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -12596,20 +12178,9 @@
 "stage_start": "2025-02-04"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005jACQAY",
-"tec_name": "Newarthill Energy Park",
-"tec_customer": "Dalzell (Newarthill) Ltd",
-"tec_site": "Newarthill Energy Park 275kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 300.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Newarthill Energy Park' (Dalzell (Newarthill) Ltd) is contracted to connect at Newarthill Energy Park 275kV from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-02-04, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "14987",
@@ -13385,18 +12956,7 @@
 "stage_start": "2023-06-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZQQAY",
-"tec_name": "Bodinglee Wind Farm",
-"tec_customer": "Bodinglee Wind Farm Limited",
-"tec_site": "Bodinglee Wind Farm 132kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-04-30",
-"tec_mw": 280.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-06-22; Planning Authority: Scottish Government (S36)"
 },
@@ -13455,18 +13015,7 @@
 "stage_start": "2024-10-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wYEAAY",
-"tec_name": "Bolney Farm",
-"tec_customer": "Dragon Green 2 Renewables Ltd",
-"tec_site": "Bolney 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-30",
-"tec_mw": 200.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -13879,18 +13428,7 @@
 "stage_start": "2022-06-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZZQAY",
-"tec_name": "Lapwing Fen II",
-"tec_customer": "ECLIPSE POWER NETWORKS LIMITED",
-"tec_site": "Lapwing Fen II (Walpole) IDNO Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-30",
-"tec_mw": 249.6,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -14067,20 +13605,9 @@
 "stage_start": "2025-08-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ittQAA",
-"tec_name": "Stracathro BESS",
-"tec_customer": "Opdenergy UK 8 Limited",
-"tec_site": "Stracathro BESS 275kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-06-30",
-"tec_mw": 249.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Stracathro BESS' (Opdenergy UK 8 Limited) is contracted to connect at Stracathro BESS 275kV Substation from 2032-06-30 (status: Scoping). REPD: planning permission granted 2025-08-13, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15779",
@@ -14609,18 +14136,7 @@
 "stage_start": "2026-05-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PDtYIAW",
-"tec_name": "Pollington Hybrid",
-"tec_customer": "EDF ENERGY RENEWABLES LIMITED",
-"tec_site": "Leeds North Connection Node B 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2035-10-30",
-"tec_mw": 440.0,
-"confidence": "medium",
-"name_set": 90.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -14797,20 +14313,9 @@
 "stage_start": "2026-02-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ix1QAA",
-"tec_name": "Fenwick Solar Project",
-"tec_customer": "FENWICK SOLAR PROJECT LIMITED",
-"tec_site": "Thorpe Marsh 400kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-04-16",
-"tec_mw": 237.5,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Fenwick Solar Project' (FENWICK SOLAR PROJECT LIMITED) is contracted to connect at Thorpe Marsh 400kV from 2032-04-16 (status: Scoping). REPD: planning permission granted 2026-02-18, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10936",
@@ -14937,20 +14442,9 @@
 "stage_start": "2024-08-29"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wUMAAY",
-"tec_name": "Smeaton BESS",
-"tec_customer": "SMEATON BESS LIMITED",
-"tec_site": "Smeaton 400kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-07-31",
-"tec_mw": 228.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Smeaton BESS' (SMEATON BESS LIMITED) is contracted to connect at Smeaton 400kV from 2028-07-31 (status: Consents Approved). REPD: planning permission granted 2024-08-29, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "18621",
@@ -15007,18 +14501,7 @@
 "stage_start": "2026-08-17"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012gcDAAQ",
-"tec_name": "Wymondham Road Farm",
-"tec_customer": "QAIR RENEWABLES UK LIMITED",
-"tec_site": "North Anglia Connection Node A 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2034-10-31",
-"tec_mw": 228.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -15195,20 +14678,9 @@
 "stage_start": "2022-04-19"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iaaQAA",
-"tec_name": "Clash Gour",
-"tec_customer": "CLASH GOUR WINDFARM HOLDINGS LIMITED",
-"tec_site": "Clash Gour Wind Farm 132kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-10-30",
-"tec_mw": 210.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Clash Gour' (CLASH GOUR WINDFARM HOLDINGS LIMITED) is contracted to connect at Clash Gour Wind Farm 132kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2022-04-19, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8999",
@@ -15383,18 +14855,7 @@
 "stage_start": "2025-06-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ix6QAA",
-"tec_name": "Strathy South Wind",
-"tec_customer": "SSE GENERATION LIMITED",
-"tec_site": "Strathy South 132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-09-30",
-"tec_mw": 207.6,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -15453,18 +14914,7 @@
 "stage_start": "2023-07-10"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iYSQAY",
-"tec_name": "Rivox Wind Farm",
-"tec_customer": "RIVOX WIND ENERGY HUB LIMITED",
-"tec_site": "Rivox 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-10",
-"tec_mw": 220.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-07-10; Planning Authority: Scottish Government (S36)"
 },
@@ -15582,18 +15032,7 @@
 "stage_start": "2024-10-28"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012jIBAAY",
-"tec_name": "WHITEHILL BESS",
-"tec_customer": "GPC 1210 Ltd",
-"tec_site": "Whitehill Bess 275/132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-01",
-"tec_mw": 500.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -15711,18 +15150,7 @@
 "stage_start": "2026-03-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iesQAA",
-"tec_name": "WindyHill Energy Storage Facility",
-"tec_customer": "Windyhill Grid 1 LTD",
-"tec_site": "Windyhill 132kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-12-31",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -15781,20 +15209,9 @@
 "stage_start": "2023-01-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000ew2xAAA",
-"tec_name": "WORSET LANE BESS",
-"tec_customer": "FIELD HARTMOOR LTD",
-"tec_site": "Hartmoor 275kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-05-31",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'WORSET LANE BESS' (FIELD HARTMOOR LTD) is contracted to connect at Hartmoor 275kV Substation from 2029-05-31 (status: Consents Approved). REPD: planning permission granted 2023-01-18, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "11656",
@@ -15982,7 +15399,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Spennymoor Greener Grid Park' (Spennymoor Grid Solutions Limited) is contracted to connect at Spennymoor 400kV Substation from 2028-10-01 (status: Consents Approved). REPD: planning permission granted 2025-07-14, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Spennymoor Greener Grid Park' (Spennymoor Grid Solutions Limited) is contracted to connect at Spennymoor 400kV Substation from 2028-10-01 (status: Consents Approved). REPD: planning permission granted 2025-07-14, awaiting construction."
 },
 {
 "ref": "13607",
@@ -16157,20 +15574,9 @@
 "stage_start": "2024-09-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wYEAAY",
-"tec_name": "Bolney Farm",
-"tec_customer": "Dragon Green 2 Renewables Ltd",
-"tec_site": "Bolney 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-30",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Bolney Farm' (Dragon Green 2 Renewables Ltd) is contracted to connect at Bolney 400kV Substation from 2037-10-30 (status: Scoping). REPD: planning permission granted 2024-09-05, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "14677",
@@ -16227,18 +15633,7 @@
 "stage_start": "2025-02-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000f6u6AAA",
-"tec_name": "Corriemoillie BESS",
-"tec_customer": "FIELD CORRIEMOILLIE LTD",
-"tec_site": "Corriemoillie 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-09-30",
-"tec_mw": 200.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-02-06; Planning Authority: Scottish Government (S36)"
 },
@@ -16356,20 +15751,9 @@
 "stage_start": "2025-05-12"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001HpjiAAC",
-"tec_name": "Salters Battery Storage",
-"tec_customer": "BUCCLEUCH ESTATES, LTD. (THE)",
-"tec_site": "Dalkeith 400kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Salters Battery Storage' (BUCCLEUCH ESTATES, LTD. (THE)) is contracted to connect at Dalkeith 400kV Substation from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-05-12, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15375",
@@ -16721,20 +16105,9 @@
 "stage_start": "2026-02-04"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000exNNAAY",
-"tec_name": "Knocknagael BESS",
-"tec_customer": "FIELD KNOCKNAGAEL LTD",
-"tec_site": "Knocknagael 132kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-07-30",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Knocknagael BESS' (FIELD KNOCKNAGAEL LTD) is contracted to connect at Knocknagael 132kV Substation from 2029-07-30 (status: Awaiting Consents). REPD: planning permission granted 2026-02-04, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "16212",
@@ -16850,18 +16223,7 @@
 "stage_start": "2024-12-12"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000f6u6AAA",
-"tec_name": "Corriemoillie BESS",
-"tec_customer": "FIELD CORRIEMOILLIE LTD",
-"tec_site": "Corriemoillie 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-09-30",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-12-12; Planning Authority: Scottish Government (S36)"
 },
@@ -16979,20 +16341,9 @@
 "stage_start": "2025-07-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wXzAAI",
-"tec_name": "North Lanrigg Battery Storage",
-"tec_customer": "North Lanrigg Battery Storage Ltd",
-"tec_site": "North Lanrigg Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-10-30",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'North Lanrigg Battery Storage' (North Lanrigg Battery Storage Ltd) is contracted to connect at North Lanrigg Substation from 2028-10-30 (status: Scoping). REPD: planning permission granted 2025-07-24, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "17028",
@@ -17226,20 +16577,9 @@
 "stage_start": "2026-09-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012hngAAA",
-"tec_name": "Fyrish Battery Storage",
-"tec_customer": "Field Fyrish Ltd",
-"tec_site": "Fyrish 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Fyrish Battery Storage' (Field Fyrish Ltd) is contracted to connect at Fyrish 132kV Substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2026-09-07, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "17161",
@@ -17296,20 +16636,9 @@
 "stage_start": "2026-01-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iQRQAY",
-"tec_name": "Sunbury BESS",
-"tec_customer": "SUNBURY BESS LTD",
-"tec_site": "Laleham GSP (SEPD)",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-02-24",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Sunbury BESS' (SUNBURY BESS LTD) is contracted to connect at Laleham GSP (SEPD) from 2031-02-24 (status: Scoping). REPD: planning permission granted 2026-01-16, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "17325",
@@ -17366,18 +16695,7 @@
 "stage_start": "2025-06-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005itjQAA",
-"tec_name": "Womblehill BESS Farm",
-"tec_customer": "RE Projects Development Limited",
-"tec_site": "Womblehill BESS Farm 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-12-31",
-"tec_mw": 200.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-06-27; Planning Authority: Scottish Government (S36)"
 },
@@ -18269,7 +17587,7 @@
 "tec_site": "Drax 132kV Substation",
 "tec_status": "Scoping",
 "tec_first_connection": "2026-06-30",
-"tec_mw": 190.0,
+"tec_mw": 120.0,
 "confidence": "medium",
 "name_set": 100.0,
 "org_agree": false
@@ -18345,7 +17663,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Heysham 200MW BESS' (Decerna Limited) is contracted to connect at Heysham 132kV Substation from 2037-10-31 (status: Scoping). REPD: planning permission granted 2022-05-23, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Heysham 200MW BESS' (Decerna Limited) is contracted to connect at Heysham 132kV Substation from 2037-10-31 (status: Scoping). REPD: planning permission granted 2022-05-23, awaiting construction."
 },
 {
 "ref": "9592",
@@ -18579,20 +17897,9 @@
 "stage_start": "2022-01-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixYQAQ",
-"tec_name": "Stornoway Wind Farm",
-"tec_customer": "STORNOWAY WIND FARM LIMITED",
-"tec_site": "Arnish 275kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 180.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Stornoway Wind Farm' (STORNOWAY WIND FARM LIMITED) is contracted to connect at Arnish 275kV Substation from 2030-10-31 (status: Consents Approved). REPD: planning permission granted 2022-01-05, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13569",
@@ -18778,18 +18085,7 @@
 "stage_start": "2025-03-03"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012j2rAAA",
-"tec_name": "Clune Wind Farm",
-"tec_customer": "Renewable Energy Systems Limited",
-"tec_site": "Clune 132/33 kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-04-30",
-"tec_mw": 187.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-03-03; Planning Authority: Scottish Government (S36)"
 },
@@ -19320,18 +18616,7 @@
 "stage_start": "2024-09-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005itxQAA",
-"tec_name": "M74 West Wind Farm",
-"tec_customer": "RENEWCO POWER LIMITED",
-"tec_site": "M74 West Wind Farm 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 180.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-09-24; Planning Authority: Scottish Government (S36)"
 },
@@ -19449,18 +18734,7 @@
 "stage_start": "2025-06-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wXQAAY",
-"tec_name": "Springfield Solar and Battery",
-"tec_customer": "VOLTALIA UK LTD",
-"tec_site": "Branxton 400/132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 166.61,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-06-06; Planning Authority: Scottish Government (S36)"
 },
@@ -19519,18 +18793,7 @@
 "stage_start": "2025-06-03"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POVhIAO",
-"tec_name": "Achies BESS",
-"tec_customer": "IGP ENERGY STORAGE 5 LIMITED",
-"tec_site": "New Spittal 275kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 200.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-06-03; Planning Authority: Scottish Government (S36)"
 },
@@ -19707,18 +18970,7 @@
 "stage_start": "2026-09-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iz6QAA",
-"tec_name": "Oaklands Farm Solar PV",
-"tec_customer": "OAKLANDS FARM SOLAR LIMITED.",
-"tec_site": "Drakelow 132kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-06-30",
-"tec_mw": 162.3,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -20367,18 +19619,7 @@
 "stage_start": "2025-03-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iyJQAQ",
-"tec_name": "Bishops Dal Energy Park",
-"tec_customer": "Renewable Energy Systems Limited",
-"tec_site": "BISHOPS DAL ENERGY PARK 132kV SUBSTATION",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-29",
-"tec_mw": 150.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-03-05; Planning Authority: Scottish Government (S36)"
 },
@@ -20872,18 +20113,7 @@
 "stage_start": "2025-08-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PNJwIAO",
-"tec_name": "Meall Dearg",
-"tec_customer": "ENERGYFARM UK MEALL DEARG LTD",
-"tec_site": "New North West 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 150.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-08-11; Planning Authority: Scottish Government (S36)"
 },
@@ -20942,18 +20172,7 @@
 "stage_start": "2026-07-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001HxRSAA0",
-"tec_name": "Ravengill Renewable Energy Park",
-"tec_customer": "RENEWCO POWER LIMITED",
-"tec_site": "Elvanfoot 275/132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2036-10-31",
-"tec_mw": 249.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-07-14; Planning Authority: Scottish Government (S36)"
 },
@@ -21012,18 +20231,7 @@
 "stage_start": "2022-03-31"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012hwRAAQ",
-"tec_name": "Grayside Wind Farm",
-"tec_customer": "GRAYSIDE WF LTD",
-"tec_site": "REDSHAW 132kV B BOARD SUBSTATION",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 108.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2022-03-31; Planning Authority: Scottish Government (S36)"
 },
@@ -21082,18 +20290,7 @@
 "stage_start": "2025-03-03"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PDkoIAG",
-"tec_name": "Blair Hill Wind Farm",
-"tec_customer": "Renewable Energy Systems Limited",
-"tec_site": "BLAIR HILL WIND FARM 132KV",
-"tec_status": "Scoping",
-"tec_first_connection": "2036-10-31",
-"tec_mw": 99.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-03-03; Planning Authority: Scottish Government (S36)"
 },
@@ -21152,18 +20349,7 @@
 "stage_start": "2025-08-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PNJcIAO",
-"tec_name": "Ballach",
-"tec_customer": "ENERGYFARM UK BALLACH LTD",
-"tec_site": "New North West 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 149.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-08-06; Planning Authority: Scottish Government (S36)"
 },
@@ -21399,20 +20585,9 @@
 "stage_start": "2025-12-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012kkvAAA",
-"tec_name": "Clashindarroch Windfarm Extension",
-"tec_customer": "CLASHINDARROCH WINDFARM EXTENSION LIMITED",
-"tec_site": "Clashindarroch Windfarm Extension 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-31",
-"tec_mw": 145.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Clashindarroch Windfarm Extension' (CLASHINDARROCH WINDFARM EXTENSION LIMITED) is contracted to connect at Clashindarroch Windfarm Extension 132kV Substation from 2033-10-31 (status: Scoping). REPD: planning permission granted 2025-12-18, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15422",
@@ -21469,18 +20644,7 @@
 "stage_start": "2025-10-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POVwIAO",
-"tec_name": "Beinneun 2 Windfarm",
-"tec_customer": "BEINNEUN 2 LIMITED",
-"tec_site": "Beinneun Windfarm 2",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 144.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-10-22; Planning Authority: Scottish Government (S36)"
 },
@@ -21598,18 +20762,7 @@
 "stage_start": "2023-11-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L000002yQY7QAM",
-"tec_name": "Newlands Hill Wind Energy Hub",
-"tec_customer": "NEWLANDS HILL WIND ENERGY HUB LIMITED",
-"tec_site": "Newlands Hill 132/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2030-10-10",
-"tec_mw": 119.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-11-14; Planning Authority: Scottish Government (S36)"
 },
@@ -21669,16 +20822,16 @@
 }
 ],
 "tec_match": {
-"tec_project_id": "a0l8e0000012ezHAAQ",
+"tec_project_id": "a0l4L0000005ihaQAA",
 "tec_name": "Highland Wind Farm",
-"tec_customer": "HIGHLAND WIND FARM LIMITED",
-"tec_site": "Highland Wind Farm 132/33kV substation",
+"tec_customer": "AMPYR ENERGY UK DEVELOPMENT LIMITED",
+"tec_site": "Tomatin 275/132 kV Substation",
 "tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 168.0,
-"confidence": "high",
+"tec_first_connection": "2028-10-31",
+"tec_mw": 168.2,
+"confidence": "medium",
 "name_set": 100.0,
-"org_agree": true
+"org_agree": false
 },
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-01-31; Planning Authority: Scottish Government (S36)"
@@ -21738,18 +20891,7 @@
 "stage_start": "2026-02-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wmDAAQ",
-"tec_name": "Inveroykel Wind Farm",
-"tec_customer": "RWE RENEWABLES UK SWINDON LIMITED",
-"tec_site": "Inveroykel Wind Farm 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 191.4,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-02-06; Planning Authority: Scottish Government (S36)"
 },
@@ -22105,18 +21247,7 @@
 "stage_start": "2026-01-26"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000f6A6AAI",
-"tec_name": "Hare Hill Repowering",
-"tec_customer": "ScottishPower Renewables (UK) Limited",
-"tec_site": "Hare Hill Repowering 132/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 114.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-01-26; Planning Authority: Scottish Government (S36)"
 },
@@ -22293,18 +21424,7 @@
 "stage_start": "2024-05-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001Hy5OAAS",
-"tec_name": "Brunt Hill Wind Farm",
-"tec_customer": "Brunt Hill Limited",
-"tec_site": "Westfield 132/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 99.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-05-08; Planning Authority: Scottish Government (S36)"
 },
@@ -22363,18 +21483,7 @@
 "stage_start": "2022-11-02"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ivPQAQ",
-"tec_name": "Bloch Energy Park",
-"tec_customer": "Renewable Energy Systems Limited",
-"tec_site": "Bloch Energy Park 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 126.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2022-11-02; Planning Authority: Scottish Government (S36)"
 },
@@ -22433,20 +21542,9 @@
 "stage_start": "2023-10-02"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005imtQAA",
-"tec_name": "Energy Isles",
-"tec_customer": "ENERGY ISLES SHETLAND LIMITED",
-"tec_site": "Energy Isles 132kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2032-10-30",
-"tec_mw": 120.3,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Energy Isles' (ENERGY ISLES SHETLAND LIMITED) is contracted to connect at Energy Isles 132kV Substation from 2032-10-30 (status: Consents Approved). REPD: planning permission granted 2023-10-02, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15544",
@@ -22562,18 +21660,7 @@
 "stage_start": "2023-10-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ix7QAA",
-"tec_name": "Cumberhead West Wind Farm",
-"tec_customer": "CUMBERHEAD WEST WIND FARM LTD.",
-"tec_site": "Cumberhead 33kV",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 114.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -22632,18 +21719,7 @@
 "stage_start": "2020-11-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ibQQAQ",
-"tec_name": "Euchanhead Wind Farm",
-"tec_customer": "ScottishPower Renewables (UK) Limited",
-"tec_site": "Euchanhead 132kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2030-10-29",
-"tec_mw": 112.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2020-11-30; Planning Authority: Scottish Government (S36)"
 },
@@ -22702,18 +21778,7 @@
 "stage_start": "2023-10-31"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wTTAAY",
-"tec_name": "Longcroft Energy Park",
-"tec_customer": "GLENBURNIE ENERGY LIMITED",
-"tec_site": "LONGCROFT ENERGY PARK 132KV SUBSTATION",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-05-30",
-"tec_mw": 156.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-10-31; Planning Authority: Scottish Government (S36)"
 },
@@ -22949,18 +22014,7 @@
 "stage_start": "2023-11-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ilxQAA",
-"tec_name": "Cloiche Wind Farm",
-"tec_customer": "SSE GENERATION LIMITED",
-"tec_site": "Cloiche 132/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-02-01",
-"tec_mw": 200.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -23019,18 +22073,7 @@
 "stage_start": "2024-09-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iqkQAA",
-"tec_name": "Kemsley",
-"tec_customer": "PIVOTED POWER LLP",
-"tec_site": "Kemsley 400kV Substation",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 49.9,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -23266,18 +22309,7 @@
 "stage_start": "2026-03-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012gc8AAA",
-"tec_name": "Wacton Road Farm",
-"tec_customer": "QAIR RENEWABLES UK LIMITED",
-"tec_site": "North Anglia Connection Node A 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2034-10-31",
-"tec_mw": 240.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -23867,18 +22899,7 @@
 "stage_start": "2025-06-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PNK6IAO",
-"tec_name": "Coille Linne",
-"tec_customer": "ENERGYFARM UK COILLE LINNE LTD",
-"tec_site": "Coille Linne 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 113.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-06-18; Planning Authority: Scottish Government (S36)"
 },
@@ -23937,20 +22958,9 @@
 "stage_start": "2026-03-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ipGQAQ",
-"tec_name": "Dunside Wind Farm (Formally Fallago Rig 2 Wind Farm)",
-"tec_customer": "EDF ENERGY RENEWABLES LIMITED",
-"tec_site": "Fallago 400/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-04-30",
-"tec_mw": 100.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Dunside Wind Farm (Formally Fallago Rig 2 Wind Farm)' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at Fallago 400/33kV from 2029-04-30 (status: Awaiting Consents). REPD: planning permission granted 2026-03-24, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13176",
@@ -24302,18 +23312,7 @@
 "stage_start": "2021-06-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZ9QAI",
-"tec_name": "Lethans Wind Farm",
-"tec_customer": "Lethans Wind Farm Limited",
-"tec_site": "Lethans Collector Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 132.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -24431,18 +23430,7 @@
 "stage_start": "2025-05-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ievQAA",
-"tec_name": "Kinmuck PV and BESS Station",
-"tec_customer": "KINMUCK ENERGY STORAGE LIMITED",
-"tec_site": "Kinmuck BESS 132kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2027-05-31",
-"tec_mw": 105.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -24501,20 +23489,9 @@
 "stage_start": "2025-03-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005izDQAQ",
-"tec_name": "Ourack Wind Farm",
-"tec_customer": "OURACK WIND FARM LLP",
-"tec_site": "Ourack 132/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2032-03-31",
-"tec_mw": 105.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Ourack Wind Farm' (OURACK WIND FARM LLP) is contracted to connect at Ourack 132/33kV Substation from 2032-03-31 (status: Consents Approved). REPD: planning permission granted 2025-03-25, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13002",
@@ -24571,18 +23548,7 @@
 "stage_start": "2025-01-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e00000120NhAAI",
-"tec_name": "Glentarken Wind Farm",
-"tec_customer": "SSE Renewables Services (UK) Limited",
-"tec_site": "GLENTARKEN WIND FARM 132/33KV SUBSTATION",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-11-30",
-"tec_mw": 104.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-01-21; Planning Authority: Scottish Government (S36)"
 },
@@ -24877,18 +23843,7 @@
 "stage_start": "2025-05-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001Hr2cAAC",
-"tec_name": "Lynemore Wind Farm",
-"tec_customer": "Galileo Empower UK Limited",
-"tec_site": "Lynemore Windfarm 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 84.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-05-01; Planning Authority: Scottish Government (S36)"
 },
@@ -25065,20 +24020,9 @@
 "stage_start": "2023-03-29"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iY3QAI",
-"tec_name": "Shaftesbury Energy Park",
-"tec_customer": "TAGENERGY DEVELOPMENT UK LIMITED",
-"tec_site": "Shaftesbury 132kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2036-12-06",
-"tec_mw": 99.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Shaftesbury Energy Park' (TAGENERGY DEVELOPMENT UK LIMITED) is contracted to connect at Shaftesbury 132kV Substation from 2036-12-06 (status: Consents Approved). REPD: planning permission granted 2023-03-29, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10876",
@@ -25430,20 +24374,9 @@
 "stage_start": "2023-06-28"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005idGQAQ",
-"tec_name": "Pentland Floating Offshore Wind Farm",
-"tec_customer": "HIGHLAND WIND LIMITED",
-"tec_site": "Pentland Floating Offshore Wind Farm 132/66kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-04-03",
-"tec_mw": 100.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Pentland Floating Offshore Wind Farm' (HIGHLAND WIND LIMITED) is contracted to connect at Pentland Floating Offshore Wind Farm 132/66kV from 2028-04-03 (status: Consents Approved). REPD: planning permission granted 2023-06-28, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "12026",
@@ -26278,20 +25211,9 @@
 "stage_start": "2024-12-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iyIQAQ",
-"tec_name": "Flemyland Battery Storage",
-"tec_customer": "Flemyland Battery Storage Limited",
-"tec_site": "Kilwinning 132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-04-27",
-"tec_mw": 100.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Flemyland Battery Storage' (Flemyland Battery Storage Limited) is contracted to connect at Kilwinning 132/33kV from 2029-04-27 (status: Consents Approved). REPD: planning permission granted 2024-12-06, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13835",
@@ -26772,18 +25694,7 @@
 "stage_start": "2023-05-26"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005inYQAQ",
-"tec_name": "Knockodhar Wind Farm",
-"tec_customer": "REG KNOCKODHAR LIMITED",
-"tec_site": "Knockodhar Wind Farm 132kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 120.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-05-26; Planning Authority: Scottish Government (S36)"
 },
@@ -27314,18 +26225,7 @@
 "stage_start": "2025-03-03"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012j2rAAA",
-"tec_name": "Clune Wind Farm",
-"tec_customer": "Renewable Energy Systems Limited",
-"tec_site": "Clune 132/33 kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-04-30",
-"tec_mw": 187.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-03-03; Planning Authority: Scottish Government (S36)"
 },
@@ -29331,18 +28231,7 @@
 "stage_start": "2021-05-26"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iqVQAQ",
-"tec_name": "Daer Wind Farm",
-"tec_customer": "RWE Renewables UK Onshore Wind Limited",
-"tec_site": "Daer Wind Farm 132/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-08-31",
-"tec_mw": 96.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2021-05-26; Planning Authority: Scottish Government (S36)"
 },
@@ -31184,18 +30073,7 @@
 "stage_start": "2021-05-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ifzQAA",
-"tec_name": "Lakeside Energy Drax",
-"tec_customer": "LAKESIDE ENERGY STORAGE LIMITED",
-"tec_site": "Drax 132kV Substation",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 99.9,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -31313,20 +30191,9 @@
 "stage_start": "2025-01-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000f8Q7AAI",
-"tec_name": "Mid Moile Wind Farm",
-"tec_customer": "ENERGIEKONTOR UK LTD",
-"tec_site": "Mid Moile Wind Farm 275/132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 99.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Mid Moile Wind Farm' (ENERGIEKONTOR UK LTD) is contracted to connect at Mid Moile Wind Farm 275/132kV from 2031-10-31 (status: Scoping). REPD: planning permission granted 2025-01-30, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "20307",
@@ -32563,20 +31430,9 @@
 "stage_start": "2023-12-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iY6QAI",
-"tec_name": "Chleansaid Wind Farm",
-"tec_customer": "ESB ASSET DEVELOPMENT UK LIMITED",
-"tec_site": "Chleansaid Wind Farm 132kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-09-10",
-"tec_mw": 96.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Chleansaid Wind Farm' (ESB ASSET DEVELOPMENT UK LIMITED) is contracted to connect at Chleansaid Wind Farm 132kV Substation from 2028-09-10 (status: Consents Approved). REPD: planning permission granted 2023-12-15, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "11621",
@@ -32810,18 +31666,7 @@
 "stage_start": "2025-11-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PDlIIAW",
-"tec_name": "Mid Hill",
-"tec_customer": "Invenergy Development UK Ltd",
-"tec_site": "Mid Hill 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2034-10-30",
-"tec_mw": 228.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-11-27; Planning Authority: Scottish Government (S36)"
 },
@@ -32998,18 +31843,7 @@
 "stage_start": "2025-05-02"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ivbQAA",
-"tec_name": "South Kyle 2 Wind farm",
-"tec_customer": "VATTENFALL WIND POWER LTD",
-"tec_site": "South Kyle 2 132/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-07-31",
-"tec_mw": 92.4,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-05-02; Planning Authority: Scottish Government (S36)"
 },
@@ -33129,20 +31963,9 @@
 "stage_start": "2025-11-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000f41xAAA",
-"tec_name": "Craiginmoddie Wind Farm",
-"tec_customer": "ENERGYFARM UK CRAIGINMODDIE LLP",
-"tec_site": "Maybole 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-09-30",
-"tec_mw": 92.4,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Craiginmoddie Wind Farm' (ENERGYFARM UK CRAIGINMODDIE LLP) is contracted to connect at Maybole 132/33kV from 2031-09-30 (status: Scoping). REPD: planning permission granted 2025-11-05, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "9468",
@@ -33376,18 +32199,7 @@
 "stage_start": "2023-07-10"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iYSQAY",
-"tec_name": "Rivox Wind Farm",
-"tec_customer": "RIVOX WIND ENERGY HUB LIMITED",
-"tec_site": "Rivox 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-10",
-"tec_mw": 220.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-07-10; Planning Authority: Scottish Government (S36)"
 },
@@ -34106,18 +32918,7 @@
 "stage_start": "2026-08-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POkIIAW",
-"tec_name": "Forsinain Wind Farm",
-"tec_customer": "Forsinain Forest Wind Farm Limited",
-"tec_site": "Connagill 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 99.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-08-27; Planning Authority: Scottish Government (S36)"
 },
@@ -34176,18 +32977,7 @@
 "stage_start": "2024-11-12"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PNJrIAO",
-"tec_name": "Glenvernoch",
-"tec_customer": "ENERGYFARM UK GLENVERNOCH LTD",
-"tec_site": "Glenvernoch 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 95.8,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-11-12; Planning Authority: Scottish Government (S36)"
 },
@@ -34246,18 +33036,7 @@
 "stage_start": "2021-12-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iaWQAQ",
-"tec_name": "Carrick Wind Farm",
-"tec_customer": "ScottishPower Renewables (UK) Limited",
-"tec_site": "Carrick Wind Farm Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2030-04-01",
-"tec_mw": 84.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2021-12-06; Planning Authority: Scottish Government (S36)"
 },
@@ -34316,18 +33095,7 @@
 "stage_start": "2024-04-04"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iRWQAY",
-"tec_name": "Leithenwater Wind Farm",
-"tec_customer": "LEITHENWATER WIND ENERGY HUB LIMITED",
-"tec_site": "Galashiels 132/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-09-05",
-"tec_mw": 72.6,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-04-04; Planning Authority: Scottish Government (S36)"
 },
@@ -34622,18 +33390,7 @@
 "stage_start": "2025-07-09"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iNkQAI",
-"tec_name": "Teindland Wind Farm",
-"tec_customer": "TEINDLAND WIND FARM LIMITED",
-"tec_site": "Teindland 132/33KV Wind Farm Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-09-28",
-"tec_mw": 112.2,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-07-09; Planning Authority: Scottish Government (S36)"
 },
@@ -34692,20 +33449,9 @@
 "stage_start": "2024-10-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iv1QAA",
-"tec_name": "Garn Fach Wind Farm",
-"tec_customer": "EDF ENERGY RENEWABLES LIMITED",
-"tec_site": "MID WALES CONNECTION NODE A 400KV SUBSTATION",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 162.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Garn Fach Wind Farm' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at MID WALES CONNECTION NODE A 400KV SUBSTATION from 2037-10-31 (status: Scoping). REPD: planning permission granted 2024-10-22, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8482",
@@ -34762,18 +33508,7 @@
 "stage_start": "2023-04-28"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005idSQAQ",
-"tec_name": "Loch Liath Wind Farm",
-"tec_customer": "LOCH LIATH WIND FARM LIMITED",
-"tec_site": "Loch Liath 132/33kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2035-10-31",
-"tec_mw": 99.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-04-28; Planning Authority: Scottish Government (S36)"
 },
@@ -34902,18 +33637,7 @@
 "stage_start": "2021-10-29"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005itaQAA",
-"tec_name": "Blarghour Wind",
-"tec_customer": "BLARGHOUR WIND FARM LIMITED",
-"tec_site": "Blarghour Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-04-01",
-"tec_mw": 67.2,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -35031,20 +33755,9 @@
 "stage_start": "2022-08-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ilnQAA",
-"tec_name": "Bhlaraidh Extension Wind Farm",
-"tec_customer": "SSE GENERATION LIMITED",
-"tec_site": "Bhlaraidh 132/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-08-17",
-"tec_mw": 100.8,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Bhlaraidh Extension Wind Farm' (SSE GENERATION LIMITED) is contracted to connect at Bhlaraidh 132/33kV Substation from 2029-08-17 (status: Scoping). REPD: planning permission granted 2022-08-30, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8364",
@@ -35101,20 +33814,9 @@
 "stage_start": "2025-05-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixoQAA",
-"tec_name": "Tomchrasky Wind Farm",
-"tec_customer": "E Power Limited",
-"tec_site": "Tomchrasky Wind Farm 132/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2032-03-31",
-"tec_mw": 63.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Tomchrasky Wind Farm' (E Power Limited) is contracted to connect at Tomchrasky Wind Farm 132/33kV Substation from 2032-03-31 (status: Consents Approved). REPD: planning permission granted 2025-05-06, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "16026",
@@ -35171,18 +33873,7 @@
 "stage_start": "2024-09-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005itxQAA",
-"tec_name": "M74 West Wind Farm",
-"tec_customer": "RENEWCO POWER LIMITED",
-"tec_site": "M74 West Wind Farm 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 180.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-09-24; Planning Authority: Scottish Government (S36)"
 },
@@ -35241,20 +33932,9 @@
 "stage_start": "2023-07-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012g8WAAQ",
-"tec_name": "Kirkan Wind Farm",
-"tec_customer": "KIRKAN WIND FARM LIMITED",
-"tec_site": "Corriemoillie 2 400/132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-31",
-"tec_mw": 81.6,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Kirkan Wind Farm' (KIRKAN WIND FARM LIMITED) is contracted to connect at Corriemoillie 2 400/132kV Substation from 2033-10-31 (status: Scoping). REPD: planning permission granted 2023-07-25, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "3417",
@@ -35548,19 +34228,19 @@
 }
 ],
 "tec_match": {
-"tec_project_id": "a0l4L0000005iU1QAI",
-"tec_name": "Tealing Solar & Storage",
-"tec_customer": "SIRIUS ECODEV (TEALING) LTD",
-"tec_site": "Tealing IDNO 132/33kV",
-"tec_status": "Awaiting Consents",
+"tec_project_id": "a0l4L0000005itbQAA",
+"tec_name": "Tealing BESS (100MW)",
+"tec_customer": "GPC 1039 Ltd",
+"tec_site": "Tealing 132kV Substation",
+"tec_status": "Scoping",
 "tec_first_connection": "2028-10-31",
-"tec_mw": 80.0,
-"confidence": "high",
+"tec_mw": 100.0,
+"confidence": "medium",
 "name_set": 100.0,
-"org_agree": true
+"org_agree": false
 },
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Tealing Solar & Storage' (SIRIUS ECODEV (TEALING) LTD) is contracted to connect at Tealing IDNO 132/33kV from 2028-10-31 (status: Awaiting Consents). REPD: planning permission granted 2023-12-13, awaiting construction."
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "11869",
@@ -36089,18 +34769,7 @@
 "stage_start": "2025-06-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wXQAAY",
-"tec_name": "Springfield Solar and Battery",
-"tec_customer": "VOLTALIA UK LTD",
-"tec_site": "Branxton 400/132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 166.61,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-06-06; Planning Authority: Scottish Government (S36)"
 },
@@ -36159,18 +34828,7 @@
 "stage_start": "2018-03-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005inCQAQ",
-"tec_name": "Chirmorie Wind Farm",
-"tec_customer": "CHIRMORIE WIND FARM LIMITED",
-"tec_site": "Chirmorie Wind Farm substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-04-30",
-"tec_mw": 91.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -36229,20 +34887,9 @@
 "stage_start": "2019-12-20"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iz2QAA",
-"tec_name": "Tangy IV WF",
-"tec_customer": "SSE Renewables Services (UK) Limited",
-"tec_site": "Tangy IV 132KV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-04-30",
-"tec_mw": 96.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Tangy IV WF' (SSE Renewables Services (UK) Limited) is contracted to connect at Tangy IV 132KV Substation from 2029-04-30 (status: Scoping). REPD: planning permission granted 2019-12-20, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7587",
@@ -36299,20 +34946,9 @@
 "stage_start": "2022-02-09"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005igyQAA",
-"tec_name": "Heathland Wind Farm",
-"tec_customer": "EDF ENERGY RENEWABLES LIMITED",
-"tec_site": "Heathland 132/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-09-29",
-"tec_mw": 80.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Heathland Wind Farm' (EDF ENERGY RENEWABLES LIMITED) is contracted to connect at Heathland 132/33kV Substation from 2028-09-29 (status: Scoping). REPD: planning permission granted 2022-02-09, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8455",
@@ -36430,18 +35066,7 @@
 "stage_start": "2020-10-23"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005isfQAA",
-"tec_name": "Hopsrig Wind Farm",
-"tec_customer": "HOPSRIG WIND FARM LIMITED",
-"tec_site": "Hopsrig Collector Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-10-31",
-"tec_mw": 48.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2020-10-23; Planning Authority: Scottish Government (S36)"
 },
@@ -36500,18 +35125,7 @@
 "stage_start": "2024-05-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PDsuIAG",
-"tec_name": "Acheilidh Wind Farm",
-"tec_customer": "ENERGYFARM UK ACHEILIDH LTD",
-"tec_site": "Acheilidh Wind farm 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-31",
-"tec_mw": 84.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-05-07; Planning Authority: Scottish Government (S36)"
 },
@@ -36570,18 +35184,7 @@
 "stage_start": "2025-07-10"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000010wbPAAQ",
-"tec_name": "Coille Beith Wind Farm",
-"tec_customer": "COILLE BEITH WIND FARM LIMITED",
-"tec_site": "Oykel Wind Farm 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-10-31",
-"tec_mw": 79.2,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-07-10; Planning Authority: Scottish Government (S36)"
 },
@@ -36699,18 +35302,7 @@
 "stage_start": "2022-11-28"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iYMQAY",
-"tec_name": "Millmoor Rig Wind Farm",
-"tec_customer": "ESB ASSET DEVELOPMENT UK LIMITED",
-"tec_site": "Hawick GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-30",
-"tec_mw": 92.8,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2022-11-28; Planning Authority: Scottish Government (S36)"
 },
@@ -36828,18 +35420,7 @@
 "stage_start": "2024-06-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005inrQAA",
-"tec_name": "Douglas West",
-"tec_customer": "DOUGLAS WEST WIND FARM LTD",
-"tec_site": "Coalburn 400/132kV",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 45.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -36898,18 +35479,7 @@
 "stage_start": "2022-02-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iePQAQ",
-"tec_name": "Earraghail Renewable Energy Development (formerly Skipness & Corranbuie)",
-"tec_customer": "ScottishPower Renewables (UK) Limited",
-"tec_site": "Earraghail 275/33KV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-04-01",
-"tec_mw": 105.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2022-02-21; Planning Authority: Scottish Government (S36)"
 },
@@ -37027,18 +35597,7 @@
 "stage_start": "2026-03-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000TPK3AAO",
-"tec_name": "Ceislein Wind Farm",
-"tec_customer": "RWE Renewables UK Onshore Wind Limited",
-"tec_site": "Ceislien Wind Farm",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 85.8,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2026-03-13; Planning Authority: Scottish Government (S36)"
 },
@@ -37097,18 +35656,7 @@
 "stage_start": "2023-08-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iV1QAI",
-"tec_name": "Clashindarroch 2",
-"tec_customer": "CLASHINDARROCH II WIND FARM LIMITED",
-"tec_site": "Cairnford 33kV",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2027-06-04",
-"tec_mw": 63.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -37167,20 +35715,9 @@
 "stage_start": "2023-05-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iiYQAQ",
-"tec_name": "Achany Extension Wind Farm",
-"tec_customer": "SSE GENERATION LIMITED",
-"tec_site": "ACHANY EXTENSION WIND FARM 132/33KV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-03-26",
-"tec_mw": 81.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Achany Extension Wind Farm' (SSE GENERATION LIMITED) is contracted to connect at ACHANY EXTENSION WIND FARM 132/33KV Substation from 2029-03-26 (status: Awaiting Consents). REPD: planning permission granted 2023-05-22, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "12117",
@@ -37770,18 +36307,7 @@
 "stage_start": "2021-10-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iXvQAI",
-"tec_name": "Greystone Knowe Windfarm",
-"tec_customer": "GREYSTONE KNOWE WINDFARM LIMITED",
-"tec_site": "GALA NORTH 132KV",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-31",
-"tec_mw": 67.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2021-10-27; Planning Authority: Scottish Government (S36)"
 },
@@ -37958,18 +36484,7 @@
 "stage_start": "2022-06-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iyhQAA",
-"tec_name": "Craig Watch Wind Farm",
-"tec_customer": "Craig Watch Wind Farm Limited",
-"tec_site": "CRAIG WATCH WIND FARM 132KV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-05-15",
-"tec_mw": 72.6,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2022-06-14; Planning Authority: Scottish Government (S36)"
 },
@@ -38028,20 +36543,9 @@
 "stage_start": "2025-01-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012hwbAAA",
-"tec_name": "Strath Oykel Wind Farm",
-"tec_customer": "ENERGYFARM STRATH OYKEL LLP",
-"tec_site": "Shin 1 GSP",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2032-10-31",
-"tec_mw": 74.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Strath Oykel Wind Farm' (ENERGYFARM STRATH OYKEL LLP) is contracted to connect at Shin 1 GSP from 2032-10-31 (status: Awaiting Consents). REPD: planning permission granted 2025-01-08, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "5195",
@@ -38393,18 +36897,7 @@
 "stage_start": "2025-06-04"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L000002yQXEQA2",
-"tec_name": "Persley Croft BESS",
-"tec_customer": "Persley Croft BESS Ltd",
-"tec_site": "Persley 132/33kV GSP Substation",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2026-07-30",
-"tec_mw": 50.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -38522,18 +37015,7 @@
 "stage_start": "2023-10-17"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000TPEZAA4",
-"tec_name": "Vale of Leven Wind Farm",
-"tec_customer": "Vale of Leven Wind Farm Limited",
-"tec_site": "Vale of Leven 132kV substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-31",
-"tec_mw": 72.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-10-17; Planning Authority: Scottish Government (S36)"
 },
@@ -39595,18 +38077,7 @@
 "stage_start": "2020-12-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iffQAA",
-"tec_name": "Troston Wind Farm",
-"tec_customer": "TROSTON WINDFARM LIMITED",
-"tec_site": "Margree 132/33kV Collector Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2031-08-30",
-"tec_mw": 68.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -39665,18 +38136,7 @@
 "stage_start": "2023-04-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012gLdAAI",
-"tec_name": "Greenburn Wind & BESS",
-"tec_customer": "HM GB (WIND) LTD",
-"tec_site": "Coupar Angus 2 GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 49.9,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -39735,20 +38195,9 @@
 "stage_start": "2024-02-02"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iU6QAI",
-"tec_name": "Cairn Duhie Wind Farm",
-"tec_customer": "CAIRN DUHIE ENERGY LIMITED",
-"tec_site": "Berryburn 275/33kV GSP Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 67.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Cairn Duhie Wind Farm' (CAIRN DUHIE ENERGY LIMITED) is contracted to connect at Berryburn 275/33kV GSP Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-02-02, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7871",
@@ -39806,19 +38255,19 @@
 }
 ],
 "tec_match": {
-"tec_project_id": "a0l8e0000011zPNAAY",
-"tec_name": "Artfield Forest Wind Farm",
+"tec_project_id": "a0l4L0000005iREQAY",
+"tec_name": "Artfield Forest Windfarm",
 "tec_customer": "ARTFIELD FOREST WIND FARM LTD",
-"tec_site": "Artfield Forest Wind Farm 132kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-06-28",
-"tec_mw": 85.8,
+"tec_site": "Newton Stewart GSP",
+"tec_status": "Scoping",
+"tec_first_connection": "2026-05-01",
+"tec_mw": 67.2,
 "confidence": "high",
 "name_set": 100.0,
 "org_agree": false
 },
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Artfield Forest Wind Farm' (ARTFIELD FOREST WIND FARM LTD) is contracted to connect at Artfield Forest Wind Farm 132kV Substation from 2030-06-28 (status: Consents Approved). REPD: planning permission granted 2023-02-10, awaiting construction."
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8418",
@@ -39875,18 +38324,7 @@
 "stage_start": "2023-12-20"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005imGQAQ",
-"tec_name": "Corriegarth  2 Wind Farm",
-"tec_customer": "CORRIEGARTH 2 WIND FARM LIMITED",
-"tec_site": "Corriegarth 132/33kV substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2027-07-31",
-"tec_mw": 70.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -40063,20 +38501,9 @@
 "stage_start": "2025-11-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000TPcZAAW",
-"tec_name": "Bankend Rig III Wind Farm",
-"tec_customer": "WILSON RENEWABLES III LLP",
-"tec_site": "Bankend Rig III 132kV Collector Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-04-30",
-"tec_mw": 78.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Bankend Rig III Wind Farm' (WILSON RENEWABLES III LLP) is contracted to connect at Bankend Rig III 132kV Collector Substation from 2030-04-30 (status: Scoping). REPD: planning permission granted 2025-11-21, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15542",
@@ -40251,20 +38678,9 @@
 "stage_start": "2024-08-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000011ywSAAQ",
-"tec_name": "Lethans Wind Farm Extension",
-"tec_customer": "LETHANS EAST WIND FARM LIMITED",
-"tec_site": "Lethans Collector 132kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 85.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Lethans Wind Farm Extension' (LETHANS EAST WIND FARM LIMITED) is contracted to connect at Lethans Collector 132kV Substation from 2029-10-31 (status: Consents Approved). REPD: planning permission granted 2024-08-08, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13625",
@@ -40321,18 +38737,7 @@
 "stage_start": "2025-06-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012kkqAAA",
-"tec_name": "Windburn",
-"tec_customer": "WINDBURN WIND FARM LIMITED",
-"tec_site": "Braco West GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2035-10-31",
-"tec_mw": 75.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-06-05; Planning Authority: Scottish Government (S36)"
 },
@@ -40568,20 +38973,9 @@
 "stage_start": "2026-08-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ivTQAQ",
-"tec_name": "Carn Fearna Wind Farm",
-"tec_customer": "Carn Fearna Wind Farm Limited",
-"tec_site": "Carn Fearna Wind Farm 132/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-06-30",
-"tec_mw": 85.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Carn Fearna Wind Farm' (Carn Fearna Wind Farm Limited) is contracted to connect at Carn Fearna Wind Farm 132/33kV Substation from 2030-06-30 (status: Scoping). REPD: planning permission granted 2026-08-06, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "19493",
@@ -40697,20 +39091,9 @@
 "stage_start": "2026-01-20"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ikXQAQ",
-"tec_name": "Lorg Wind Farm",
-"tec_customer": "RWE Renewables UK Onshore Wind Limited",
-"tec_site": "Lorg Wind Farm 132/32kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2028-04-07",
-"tec_mw": 69.5,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Lorg Wind Farm' (RWE Renewables UK Onshore Wind Limited) is contracted to connect at Lorg Wind Farm 132/32kV from 2028-04-07 (status: Awaiting Consents). REPD: planning permission granted 2026-01-20, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10541",
@@ -40767,18 +39150,7 @@
 "stage_start": "2023-08-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iQPQAY",
-"tec_name": "Benthead Solar",
-"tec_customer": "BENTHEAD SOLAR LIMITED",
-"tec_site": "Kilwinning 132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2025-04-03",
-"tec_mw": 63.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -40837,20 +39209,9 @@
 "stage_start": "2025-07-04"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUdQAI",
-"tec_name": "Dolphingstone Farm",
-"tec_customer": "BSSL EAST LOTHIAN 1 LTD",
-"tec_site": "Cockenzie 275/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 63.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Dolphingstone Farm' (BSSL EAST LOTHIAN 1 LTD) is contracted to connect at Cockenzie 275/33kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2025-07-04, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7582",
@@ -40907,18 +39268,7 @@
 "stage_start": "2021-06-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZoQAI",
-"tec_name": "Cloich Forest Wind Farm",
-"tec_customer": "EDF ENERGY RENEWABLES LIMITED",
-"tec_site": "Cloich 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-07-31",
-"tec_mw": 67.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2021-06-30; Planning Authority: Scottish Government (S36)"
 },
@@ -41106,18 +39456,7 @@
 "stage_start": "2021-03-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005isgQAA",
-"tec_name": "Kennoxhead Wind Farm",
-"tec_customer": "PERIGUS ENERGY UK LIMITED",
-"tec_site": "Coalburn 132kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-04-28",
-"tec_mw": 112.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -41471,20 +39810,9 @@
 "stage_start": "2025-04-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iXoQAI",
-"tec_name": "Knockkippen Energy Park",
-"tec_customer": "KNOCKKIPPEN WIND ENERGY LIMITED",
-"tec_site": "Ayr GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-08-30",
-"tec_mw": 60.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Knockkippen Energy Park' (KNOCKKIPPEN WIND ENERGY LIMITED) is contracted to connect at Ayr GSP from 2028-08-30 (status: Scoping). REPD: planning permission granted 2025-04-30, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "11864",
@@ -41541,18 +39869,7 @@
 "stage_start": "2024-04-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PMekIAG",
-"tec_name": "Lees Hill Renewable Energy Park",
-"tec_customer": "FRED OLSEN RENEWABLES LIMITED",
-"tec_site": "Kelloe Mains 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-04-15",
-"tec_mw": 54.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-04-16; Planning Authority: Scottish Government (S36)"
 },
@@ -41611,18 +39928,7 @@
 "stage_start": "2024-04-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PMekIAG",
-"tec_name": "Lees Hill Renewable Energy Park",
-"tec_customer": "FRED OLSEN RENEWABLES LIMITED",
-"tec_site": "Kelloe Mains 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-04-15",
-"tec_mw": 54.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-04-16; Planning Authority: Scottish Government (S36)"
 },
@@ -42035,18 +40341,7 @@
 "stage_start": "2025-05-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000eytlAAA",
-"tec_name": "Lairdmannoch Energy Park",
-"tec_customer": "LAIRDMANNOCH ENERGY PARK LIMITED",
-"tec_site": "Lairdmannoch Energy Park 132kV substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2030-06-28",
-"tec_mw": 100.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-05-27; Planning Authority: Scottish Government (S36)"
 },
@@ -42931,20 +41226,9 @@
 "stage_start": "2017-11-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iyaQAA",
-"tec_name": "Beaw Field Wind Farm",
-"tec_customer": "BEAW FIELD SHETLAND LIMITED",
-"tec_site": "Beaw Field 132/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2032-10-29",
-"tec_mw": 102.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Beaw Field Wind Farm' (BEAW FIELD SHETLAND LIMITED) is contracted to connect at Beaw Field 132/33kV Substation from 2032-10-29 (status: Consents Approved). REPD: planning permission granted 2017-11-30, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10774",
@@ -43180,18 +41464,7 @@
 "stage_start": "2024-08-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POB6IAO",
-"tec_name": "Killean Wind Farm",
-"tec_customer": "Renewable Energy Systems Limited",
-"tec_site": "CARRADALE 3 132/33KV",
-"tec_status": "Scoping",
-"tec_first_connection": "2034-10-31",
-"tec_mw": 60.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-08-15; Planning Authority: Scottish Government (S36)"
 },
@@ -43250,18 +41523,7 @@
 "stage_start": "2025-02-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iNjQAI",
-"tec_name": "Allt an Tuir Renewable Energy Park",
-"tec_customer": "ALLT AN TUIR RENEWABLE ENERGY PARK LIMITED",
-"tec_site": "Shin 1 GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-06-30",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-02-06; Planning Authority: Scottish Government (S36)"
 },
@@ -43320,20 +41582,9 @@
 "stage_start": "2025-11-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ikKQAQ",
-"tec_name": "Knockcronal Wind Farm",
-"tec_customer": "Knockcronal Wind Farm Limited",
-"tec_site": "Knockcronal Wind Farm 33kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-10-30",
-"tec_mw": 59.4,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Knockcronal Wind Farm' (Knockcronal Wind Farm Limited) is contracted to connect at Knockcronal Wind Farm 33kV Substation from 2029-10-30 (status: Awaiting Consents). REPD: planning permission granted 2025-11-05, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "9980",
@@ -43390,18 +41641,7 @@
 "stage_start": "2025-07-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ihPQAQ",
-"tec_name": "Gaerwen Wind Farm",
-"tec_customer": "RWE Renewables UK Onshore Wind Limited",
-"tec_site": "Gwyddelwern 400kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2027-06-01",
-"tec_mw": 67.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-07-30; Planning Authority: Welsh Government (NSIP)"
 },
@@ -43519,18 +41759,7 @@
 "stage_start": "2023-05-19"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ivFQAQ",
-"tec_name": "Abhainn Dubh Wind Farm",
-"tec_customer": "E Power Limited",
-"tec_site": "Abhainn Dubh Wind Farm 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-05-31",
-"tec_mw": 75.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-05-19; Planning Authority: Scottish Government (S36)"
 },
@@ -44133,7 +42362,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Penwortham BESS' (PENWORTHAM (BES) LTD) is contracted to connect at Penwortham 400kV from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2022-04-29, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Penwortham BESS' (PENWORTHAM (BES) LTD) is contracted to connect at Penwortham 400kV from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2022-04-29, awaiting construction."
 },
 {
 "ref": "11559",
@@ -44662,20 +42891,9 @@
 "stage_start": "2024-09-09"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixKQAQ",
-"tec_name": "Fferm Solar Pentir",
-"tec_customer": "LIGHTSOURCE SPV 191 LIMITED",
-"tec_site": "Pentir 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 57.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Fferm Solar Pentir' (LIGHTSOURCE SPV 191 LIMITED) is contracted to connect at Pentir 400kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-09-09, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "16131",
@@ -45145,18 +43363,7 @@
 "stage_start": "2025-10-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005isxQAA",
-"tec_name": "Whitelaw Brae Windfarm",
-"tec_customer": "WHITELAW BRAE WINDFARM LIMITED",
-"tec_site": "Whitelaw Brae 'A' and 'B' 33kV Substations",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2026-07-31",
-"tec_mw": 57.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -45464,7 +43671,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Cloud Hill Windfarm' (Cloud Hill Windfarm Limited) is contracted to connect at Glenglass 132/33kV from 2030-05-31 (status: Awaiting Consents). REPD: planning permission granted 2025-12-16, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Cloud Hill Windfarm' (Cloud Hill Windfarm Limited) is contracted to connect at Glenglass 132/33kV from 2030-05-31 (status: Awaiting Consents). REPD: planning permission granted 2025-12-16, awaiting construction."
 },
 {
 "ref": "20388",
@@ -45580,18 +43787,7 @@
 "stage_start": "2025-02-20"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PDv0IAG",
-"tec_name": "Balnespick Wind Farm",
-"tec_customer": "FRED OLSEN RENEWABLES LIMITED",
-"tec_site": "Balnespick Wind Farm 132kV/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-10-31",
-"tec_mw": 58.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-02-20; Planning Authority: Scottish Government (S36)"
 },
@@ -46063,18 +44259,7 @@
 "stage_start": "2025-01-06"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iT2QAI",
-"tec_name": "West Torrisdale",
-"tec_customer": "ESB ASSET DEVELOPMENT UK LIMITED",
-"tec_site": "Carradale 2 132/33kV GSP Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-05-31",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-01-06; Planning Authority: Scottish Government (S36)"
 },
@@ -46133,20 +44318,9 @@
 "stage_start": "2025-12-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iuvQAA",
-"tec_name": "Sclenteuch Energy Park",
-"tec_customer": "SCLENTEUCH ENERGY LIMITED",
-"tec_site": "Sclenteuch Energy Park 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 54.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Sclenteuch Energy Park' (SCLENTEUCH ENERGY LIMITED) is contracted to connect at Sclenteuch Energy Park 132kV from 2029-10-31 (status: Scoping). REPD: planning permission granted 2025-12-16, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "17154",
@@ -46380,18 +44554,7 @@
 "stage_start": "2026-09-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005isNQAQ",
-"tec_name": "Loganhead Windfarm",
-"tec_customer": "LOGANHEAD WF LIMITED",
-"tec_site": "Hopsrig Collector Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-10-31",
-"tec_mw": 36.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -46450,20 +44613,9 @@
 "stage_start": "2026-02-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POiVIAW",
-"tec_name": "Ditcher Law",
-"tec_customer": "E Power Limited",
-"tec_site": "Dunlaw Extension 132/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 53.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Ditcher Law' (E Power Limited) is contracted to connect at Dunlaw Extension 132/33kV from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-02-13, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "17593",
@@ -46756,18 +44908,7 @@
 "stage_start": "2025-07-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iWyQAI",
-"tec_name": "Giants Burn Wind Farm",
-"tec_customer": "GB WIND FARM LIMITED",
-"tec_site": "New Dunoon 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-05-31",
-"tec_mw": 44.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-07-15; Planning Authority: Scottish Government (S36)"
 },
@@ -47593,18 +45734,7 @@
 "stage_start": "2024-05-31"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixgQAA",
-"tec_name": "Fairholme BESS",
-"tec_customer": "HB411MIN Limited",
-"tec_site": "Minety 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2025-02-28",
-"tec_mw": 47.5,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -48078,18 +46208,7 @@
 "stage_start": "2025-03-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005izDQAQ",
-"tec_name": "Ourack Wind Farm",
-"tec_customer": "OURACK WIND FARM LLP",
-"tec_site": "Ourack 132/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2032-03-31",
-"tec_mw": 105.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -48325,18 +46444,7 @@
 "stage_start": "2024-05-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001Hy5OAAS",
-"tec_name": "Brunt Hill Wind Farm",
-"tec_customer": "Brunt Hill Limited",
-"tec_site": "Westfield 132/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 99.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-05-08; Planning Authority: Scottish Government (S36)"
 },
@@ -48631,18 +46739,7 @@
 "stage_start": "2023-01-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iOeQAI",
-"tec_name": "Quantans Hill Wind Farm",
-"tec_customer": "VATTENFALL WIND POWER LTD",
-"tec_site": "Quantans Hill 132kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-08-29",
-"tec_mw": 95.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2023-01-27; Planning Authority: Scottish Government (S36)"
 },
@@ -50412,18 +48509,7 @@
 "stage_start": "2025-03-28"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005icgQAA",
-"tec_name": "Monets Garden",
-"tec_customer": "MONETS GARDEN BATTERY LTD",
-"tec_site": "Osbaldwick 400kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-06-08",
-"tec_mw": 57.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -51426,18 +49512,7 @@
 "stage_start": "2025-05-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ivbQAA",
-"tec_name": "South Kyle 2 Wind farm",
-"tec_customer": "VATTENFALL WIND POWER LTD",
-"tec_site": "South Kyle 2 132/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-07-31",
-"tec_mw": 92.4,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-05-01; Planning Authority: Scottish Government (S36)"
 },
@@ -52381,20 +50456,9 @@
 "stage_start": "2024-09-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ibYQAQ",
-"tec_name": "Hollandmey Renewable Energy Development",
-"tec_customer": "ScottishPower Renewables (UK) Limited",
-"tec_site": "Hollandmey Renewable Energy Development132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-05-31",
-"tec_mw": 49.5,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Hollandmey Renewable Energy Development' (ScottishPower Renewables (UK) Limited) is contracted to connect at Hollandmey Renewable Energy Development132/33kV from 2030-05-31 (status: Consents Approved). REPD: planning permission granted 2024-09-16, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8278",
@@ -53041,18 +51105,7 @@
 "stage_start": "2021-11-10"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ifQQAQ",
-"tec_name": "Sundon",
-"tec_customer": "SUNDON BATTERY STORAGE LIMITED",
-"tec_site": "Sundon 400kV",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2027-04-30",
-"tec_mw": 50.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -53819,18 +51872,7 @@
 "stage_start": "2021-08-26"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ieLQAQ",
-"tec_name": "Worset PV & BESS Park",
-"tec_customer": "Worcestershire Solar 1 Limited",
-"tec_site": "Hartmoor 275kV Substation",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2027-10-30",
-"tec_mw": 37.5,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -56190,18 +54232,7 @@
 "stage_start": "2022-11-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iWjQAI",
-"tec_name": "Rothienorman 50MW BESS",
-"tec_customer": "ROTHIENORMAN FLEXPOWER LTD",
-"tec_site": "Rothienorman 400/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-07-31",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -57145,18 +55176,7 @@
 "stage_start": "2024-12-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001HoTYAA0",
-"tec_name": "Harrington Franklin Limited",
-"tec_customer": "EDP RENEWABLES UK LIMITED",
-"tec_site": "Richborough GSP",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2025-10-31",
-"tec_mw": 49.95,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -57333,18 +55353,7 @@
 "stage_start": "2025-09-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iWjQAI",
-"tec_name": "Rothienorman 50MW BESS",
-"tec_customer": "ROTHIENORMAN FLEXPOWER LTD",
-"tec_site": "Rothienorman 400/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-07-31",
-"tec_mw": 50.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -57639,18 +55648,7 @@
 "stage_start": "2025-07-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iXiQAI",
-"tec_name": "Holmston Farm Battery Energy Storage System",
-"tec_customer": "Field Holmston Ltd",
-"tec_site": "Ayr 275/33kV",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -59715,20 +57713,9 @@
 "stage_start": "2024-12-19"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iXzQAI",
-"tec_name": "Corshellach Battery Energy Storage System",
-"tec_customer": "Corshellach Energy Storage Limited",
-"tec_site": "Berryburn 275/33kV GSP Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Corshellach Battery Energy Storage System' (Corshellach Energy Storage Limited) is contracted to connect at Berryburn 275/33kV GSP Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2024-12-19, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "13369",
@@ -60257,18 +58244,7 @@
 "stage_start": "2024-08-29"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L000002yQXEQA2",
-"tec_name": "Persley Croft BESS",
-"tec_customer": "Persley Croft BESS Ltd",
-"tec_site": "Persley 132/33kV GSP Substation",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2026-07-30",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -62108,18 +60084,7 @@
 "stage_start": "2024-08-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000011xZWAAY",
-"tec_name": "Dunmill Energy Storage",
-"tec_customer": "Dunmill Energy Storage Limited",
-"tec_site": "Bridge of Dun GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-06-30",
-"tec_mw": 49.9,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -62591,20 +60556,9 @@
 "stage_start": "2025-06-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000TPASAA4",
-"tec_name": "Carseview Road BESS",
-"tec_customer": "Vital Energi Solutions Limited",
-"tec_site": "Lunanhead 2 GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-10-31",
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Carseview Road BESS' (Vital Energi Solutions Limited) is contracted to connect at Lunanhead 2 GSP from 2032-10-31 (status: Scoping). REPD: planning permission granted 2025-06-11, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15548",
@@ -65034,7 +62988,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'BLINDWELLS FARM BESS' (OPDE UK LIMITED) is contracted to connect at Arbroath GSP from 2032-06-30 (status: Awaiting Consents). REPD: planning permission granted 2026-02-04, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'BLINDWELLS FARM BESS' (OPDE UK LIMITED) is contracted to connect at Arbroath GSP from 2032-06-30 (status: Awaiting Consents). REPD: planning permission granted 2026-02-04, awaiting construction."
 },
 {
 "ref": "18150",
@@ -67392,20 +65346,9 @@
 "stage_start": "2015-03-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005isHQAQ",
-"tec_name": "Glen Ullinish Wind Farm",
-"tec_customer": "GLEN ULLINISH WF LIMITED",
-"tec_site": "Glen Ullinish 132/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2031-11-25",
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Glen Ullinish Wind Farm' (GLEN ULLINISH WF LIMITED) is contracted to connect at Glen Ullinish 132/33kV Substation from 2031-11-25 (status: Consents Approved). REPD: planning permission granted 2015-03-24, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "3371",
@@ -67462,18 +65405,7 @@
 "stage_start": "2023-03-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ilHQAQ",
-"tec_name": "Aberarder Wind Farm",
-"tec_customer": "ABERARDER WIND FARM LLP",
-"tec_site": "Aberarder Wind Farm 132/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2026-08-31",
-"tec_mw": 49.99,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -67532,18 +65464,7 @@
 "stage_start": "2020-02-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUvQAI",
-"tec_name": "Beinn an Tuirc 3",
-"tec_customer": "ScottishPower Renewables (UK) Limited",
-"tec_site": "Carradale 1 GSP",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -67897,18 +65818,7 @@
 "stage_start": "2018-11-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iXNQAY",
-"tec_name": "Norwich 100MW BESS",
-"tec_customer": "FLEXION ENERGY SPV 2 LTD",
-"tec_site": "Norwich Main 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 99.9,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -68382,18 +66292,7 @@
 "stage_start": "2022-07-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iQLQAY",
-"tec_name": "Bradford West 100MW",
-"tec_customer": "OLD ALLEN ROAD BESS LIMITED",
-"tec_site": "Bradford West 275kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-05-31",
-"tec_mw": 100.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -68631,20 +66530,9 @@
 "stage_start": "2022-03-24"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iutQAA",
-"tec_name": "EMERGE Centre",
-"tec_customer": "Uniper UK Limited",
-"tec_site": "Ratcliffe-On-Soar 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-06-29",
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'EMERGE Centre' (Uniper UK Limited) is contracted to connect at Ratcliffe-On-Soar 132kV Substation from 2029-06-29 (status: Scoping). REPD: planning permission granted 2022-03-24, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7767",
@@ -68760,18 +66648,7 @@
 "stage_start": "2020-10-28"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001HpwkAAC",
-"tec_name": "Newtonwood BESS",
-"tec_customer": "CARE POWER (NEWTONWOOD) LIMITED",
-"tec_site": "Chesterfield GSP",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 49.9,
-"confidence": "medium",
-"name_set": 95.23809814453125,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -68948,20 +66825,9 @@
 "stage_start": "2022-03-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ij9QAA",
-"tec_name": "Margree Wind Farm",
-"tec_customer": "ENERGYFARM UK MARGREE LLP",
-"tec_site": "SPT Margree collector substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Margree Wind Farm' (ENERGYFARM UK MARGREE LLP) is contracted to connect at SPT Margree collector substation from 2029-10-31 (status: Awaiting Consents). REPD: planning permission granted 2022-03-21, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7887",
@@ -70211,18 +68077,7 @@
 "stage_start": "2023-02-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ilOQAQ",
-"tec_name": "Bramley (tertiary)",
-"tec_customer": "BRAMLEY SOLAR  LIMITED",
-"tec_site": "Bramley 400kV Substation",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2027-10-30",
-"tec_mw": 57.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -71876,18 +69731,7 @@
 "stage_start": "2025-04-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ibaQAA",
-"tec_name": "Mannington Solar",
-"tec_customer": "Woodlands Mannington Solar Limited",
-"tec_site": "Mannington 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-04-28",
-"tec_mw": 47.5,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -72123,18 +69967,7 @@
 "stage_start": "2025-01-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ibkQAA",
-"tec_name": "Lairg II Wind Farm",
-"tec_customer": "LAIRG II LLP",
-"tec_site": "Lairg GSP",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-07-16",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -72311,18 +70144,7 @@
 "stage_start": "2024-02-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000TPRoAAO",
-"tec_name": "Whitehill 60MW BESS",
-"tec_customer": "GPC 013 LTD",
-"tec_site": "Drumchapel 275/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-10-16",
-"tec_mw": 60.0,
-"confidence": "medium",
-"name_set": 94.7368392944336,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -74092,18 +71914,7 @@
 "stage_start": "2023-03-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZgQAI",
-"tec_name": "Bredbury",
-"tec_customer": "PIVOTED POWER LLP",
-"tec_site": "Bredbury 275kV Substation",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -74457,18 +72268,7 @@
 "stage_start": "2023-05-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000eySmAAI",
-"tec_name": "Noventum Hawthorn Pit",
-"tec_customer": "NOVENTUM POWER SOLAR 2 LIMITED",
-"tec_site": "Wearside Connection Node B 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2035-10-30",
-"tec_mw": 57.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -74704,18 +72504,7 @@
 "stage_start": "2022-10-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUAQAY",
-"tec_name": "Drum Farm Energy Storage Facility",
-"tec_customer": "Field Drum Farm Ltd",
-"tec_site": "Keith 2 132/33kV GSP Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2026-10-31",
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -75010,20 +72799,9 @@
 "stage_start": "2025-08-26"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POfqIAG",
-"tec_name": "Windy Standard 1 Repower",
-"tec_customer": "FRED OLSEN RENEWABLES LIMITED",
-"tec_site": "Dun Hill 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-06-30",
-"tec_mw": 21.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Windy Standard 1 Repower' (FRED OLSEN RENEWABLES LIMITED) is contracted to connect at Dun Hill 132/33kV from 2031-06-30 (status: Scoping). REPD: planning permission granted 2025-08-26, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15787",
@@ -75080,18 +72858,7 @@
 "stage_start": "2025-08-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000f7gMAAQ",
-"tec_name": "Millennium East",
-"tec_customer": "Renantis UK Limited",
-"tec_site": "FORT AUGUSTUS 2 400/33kV GRID SUPPLY POINT SUBSTATION",
-"tec_status": "Scoping",
-"tec_first_connection": "2035-10-31",
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-08-13; Planning Authority: Scottish Government (S36)"
 },
@@ -75209,18 +72976,7 @@
 "stage_start": "2023-05-23"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iWqQAI",
-"tec_name": "Well Street Paisley",
-"tec_customer": "Gas Generation Property Limited",
-"tec_site": "Elderslie 132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-06-28",
-"tec_mw": 49.9,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -76046,18 +73802,7 @@
 "stage_start": "2022-02-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iM3QAI",
-"tec_name": "Tollgate 49.5MW BESS",
-"tec_customer": "TOLLGATE ENERGY STORAGE LIMITED",
-"tec_site": "Hatfield 33kV Substation",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 49.5,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -76234,20 +73979,9 @@
 "stage_start": "2024-12-20"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POPHIA4",
-"tec_name": "Glasvaar",
-"tec_customer": "E Power Limited",
-"tec_site": "Craig Murrail GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2037-10-31",
-"tec_mw": 36.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Glasvaar' (E Power Limited) is contracted to connect at Craig Murrail GSP from 2037-10-31 (status: Scoping). REPD: planning permission granted 2024-12-20, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15308",
@@ -76304,18 +74038,7 @@
 "stage_start": "2025-01-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUIQAY",
-"tec_name": "Chapel Farm Battery Storage Project",
-"tec_customer": "HARMONY CF LIMITED",
-"tec_site": "Sundon GSP",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 49.5,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -76905,20 +74628,9 @@
 "stage_start": "2021-11-02"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005izPQAQ",
-"tec_name": "Fell Wind Farm",
-"tec_customer": "ENERGYFARM UK FELL LLP",
-"tec_site": "SPT Margree collector substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Fell Wind Farm' (ENERGYFARM UK FELL LLP) is contracted to connect at SPT Margree collector substation from 2029-10-31 (status: Scoping). REPD: planning permission granted 2021-11-02, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7828",
@@ -77211,18 +74923,7 @@
 "stage_start": "2022-06-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iSXQAY",
-"tec_name": "Druim Leathann BEGA",
-"tec_customer": "DRUIM LEATHANN WINDFARM LIMITED",
-"tec_site": "Stornoway GSP",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2031-12-31",
-"tec_mw": 49.7,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -77635,18 +75336,7 @@
 "stage_start": "2024-08-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ipMQAQ",
-"tec_name": "Crystal Rig IV Wind Farm",
-"tec_customer": "CRYSTAL RIG IV LIMITED",
-"tec_site": "Crystal Rig 400kV substation",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 48.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -77764,20 +75454,9 @@
 "stage_start": "2020-06-26"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005imKQAQ",
-"tec_name": "High Constellation Windfarm",
-"tec_customer": "HIGH CONSTELLATION WINDFARM LIMITED",
-"tec_site": "High Constellation 132/33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 50.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'High Constellation Windfarm' (HIGH CONSTELLATION WINDFARM LIMITED) is contracted to connect at High Constellation 132/33kV Substation from 2028-10-31 (status: Consents Approved). REPD: planning permission granted 2020-06-26, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8002",
@@ -77834,18 +75513,7 @@
 "stage_start": "2022-12-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PF4WIAW",
-"tec_name": "Scawd Law Wind Farm",
-"tec_customer": "FRED OLSEN RENEWABLES LIMITED",
-"tec_site": "Gala North 400/132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-04-30",
-"tec_mw": 64.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2022-12-22; Planning Authority: Scottish Government (S36)"
 },
@@ -78081,18 +75749,7 @@
 "stage_start": "2022-10-17"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZCQAY",
-"tec_name": "Indian Queens Energy Centre",
-"tec_customer": "IQ ENERGY CENTRE LIMITED",
-"tec_site": "Indian Queens 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2027-05-30",
-"tec_mw": 47.5,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -78564,20 +76221,9 @@
 "stage_start": "2019-05-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iwmQAA",
-"tec_name": "Mossy Hill Wind Farm",
-"tec_customer": "MOSSY HILL SHETLAND LIMITED",
-"tec_site": "Mossy Hill 132kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-06-29",
-"tec_mw": 40.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Mossy Hill Wind Farm' (MOSSY HILL SHETLAND LIMITED) is contracted to connect at Mossy Hill 132kV Substation from 2029-06-29 (status: Consents Approved). REPD: planning permission granted 2019-05-27, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7406",
@@ -78752,18 +76398,7 @@
 "stage_start": "2025-09-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005imsQAA",
-"tec_name": "Priestgill Wind Farm",
-"tec_customer": "PRIESTGILL WIND FARM LIMITED",
-"tec_site": "Elvanfoot substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2026-11-30",
-"tec_mw": 43.63,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -78822,18 +76457,7 @@
 "stage_start": "2025-03-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iXVQAY",
-"tec_name": "Garbet Wind Farm",
-"tec_customer": "GARBET WIND FARM LLP",
-"tec_site": "Keith 2 132/33kV GSP Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2026-10-31",
-"tec_mw": 46.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -79659,18 +77283,7 @@
 "stage_start": "2025-12-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iuvQAA",
-"tec_name": "Sclenteuch Energy Park",
-"tec_customer": "SCLENTEUCH ENERGY LIMITED",
-"tec_site": "Sclenteuch Energy Park 132kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 54.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -81323,19 +78936,19 @@
 }
 ],
 "tec_match": {
-"tec_project_id": "a0l4L0000005iY7QAI",
-"tec_name": "High Marnham Solar Farm",
-"tec_customer": "ANESCO LIMITED",
+"tec_project_id": "a0l4L0000005ip9QAA",
+"tec_name": "High Marnham (Tertiary)",
+"tec_customer": "ENSO GREEN HOLDINGS K LIMITED",
 "tec_site": "High Marnham 400kV Substation",
 "tec_status": "Scoping",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 99.9,
+"tec_first_connection": "2026-10-31",
+"tec_mw": 57.0,
 "confidence": "high",
 "name_set": 100.0,
 "org_agree": false
 },
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'High Marnham Solar Farm' (ANESCO LIMITED) is contracted to connect at High Marnham 400kV Substation from 2031-10-31 (status: Scoping). REPD: planning permission granted 2023-01-05, awaiting construction."
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10483",
@@ -81451,18 +79064,7 @@
 "stage_start": "2022-12-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iPGQAY",
-"tec_name": "Montreathmont Moor Forest",
-"tec_customer": "Montreathmont Energy Centre Limited",
-"tec_site": "Lunanhead GSP",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2026-10-31",
-"tec_mw": 34.38,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -81816,18 +79418,7 @@
 "stage_start": "2026-01-29"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ik6QAA",
-"tec_name": "Glentaggart 42MW BESS",
-"tec_customer": "GLENTAGGART WIND LIMITED",
-"tec_site": "Glentaggart WF 33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2027-10-31",
-"tec_mw": 42.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -82417,18 +80008,7 @@
 "stage_start": "2025-05-02"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ia0QAA",
-"tec_name": "Ladyfield Renewable Energy Park",
-"tec_customer": "Ladyfield Renewable Energy Park Ltd",
-"tec_site": "Creag Dhubh 275/132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 68.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -82487,20 +80067,9 @@
 "stage_start": "2025-10-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PGEgIAO",
-"tec_name": "Gladsmuir Wind Farm",
-"tec_customer": "WIND ESTATE (UK) LIMITED",
-"tec_site": "Harburn 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-10-29",
-"tec_mw": 43.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Gladsmuir Wind Farm' (WIND ESTATE (UK) LIMITED) is contracted to connect at Harburn 132/33kV from 2032-10-29 (status: Scoping). REPD: planning permission granted 2025-10-13, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15085",
@@ -85214,20 +82783,9 @@
 "stage_start": "2025-04-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000000exN8AAI",
-"tec_name": "Kellwood Road BESS",
-"tec_customer": "Geocore (Kellwood) Ltd",
-"tec_site": "Dumfries 132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-07-30",
-"tec_mw": 40.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Kellwood Road BESS' (Geocore (Kellwood) Ltd) is contracted to connect at Dumfries 132/33kV from 2030-07-30 (status: Consents Approved). REPD: planning permission granted 2025-04-15, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "16562",
@@ -85815,20 +83373,9 @@
 "stage_start": "2025-04-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000011z3PAAQ",
-"tec_name": "Glasgow Road 40MW BESS",
-"tec_customer": "GPC 1137 Ltd",
-"tec_site": "Giffnock 275/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-10-31",
-"tec_mw": 40.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Glasgow Road 40MW BESS' (GPC 1137 Ltd) is contracted to connect at Giffnock 275/33kV from 2028-10-31 (status: Scoping). REPD: planning permission granted 2025-04-15, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "18215",
@@ -86947,18 +84494,7 @@
 "stage_start": "2017-08-15"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005ixlQAA",
-"tec_name": "Breach Solar Farm",
-"tec_customer": "Burwell 11 Solar Limited",
-"tec_site": "Burwell 400kV Substation",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 49.9,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -87382,20 +84918,9 @@
 "stage_start": "2022-04-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005inQQAQ",
-"tec_name": "JBM Solar -Minety",
-"tec_customer": "JBM SOLAR PROJECTS 14 LTD",
-"tec_site": "Minety 400kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-12-07",
-"tec_mw": 47.5,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'JBM Solar -Minety' (JBM SOLAR PROJECTS 14 LTD) is contracted to connect at Minety 400kV Substation from 2030-12-07 (status: Consents Approved). REPD: planning permission granted 2022-04-07, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7969",
@@ -87570,20 +85095,9 @@
 "stage_start": "2023-06-14"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001HrCyAAK",
-"tec_name": "Meall Buidhe Wind Farm",
-"tec_customer": "MUIRDEN ENERGY LLP",
-"tec_site": "Shin 1 GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2032-10-31",
-"tec_mw": 40.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Meall Buidhe Wind Farm' (MUIRDEN ENERGY LLP) is contracted to connect at Shin 1 GSP from 2032-10-31 (status: Scoping). REPD: planning permission granted 2023-06-14, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8115",
@@ -87876,18 +85390,7 @@
 "stage_start": "2022-02-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005idKQAQ",
-"tec_name": "Dalmarnock Road BESS",
-"tec_customer": "DALMARNOCK BESS LTD",
-"tec_site": "DALMARNOCK 132/33KV SUBSTATION",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2024-02-23",
-"tec_mw": 40.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -89255,20 +86758,9 @@
 "stage_start": "2026-01-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iuZQAQ",
-"tec_name": "Kellas Wind Farm",
-"tec_customer": "E Power Limited",
-"tec_site": "Kellas Wind Farm 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 90.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Kellas Wind Farm' (E Power Limited) is contracted to connect at Kellas Wind Farm 132kV Substation from 2030-10-31 (status: Scoping). REPD: planning permission granted 2026-01-22, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7204",
@@ -89325,18 +86817,7 @@
 "stage_start": "2021-03-10"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005inZQAQ",
-"tec_name": "Kennoxhead Wind Farm Extension",
-"tec_customer": "KENNOXHEAD WIND FARM LIMITED",
-"tec_site": "Middlemuir Wind Farm Collector Substation",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 60.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -89395,18 +86876,7 @@
 "stage_start": "2022-03-21"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005if2QAA",
-"tec_name": "Cornharrow Wind Farm",
-"tec_customer": "ENERGYFARM UK CORNHARROW LLP",
-"tec_site": "Quantans Hill 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 50.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -89878,18 +87348,7 @@
 "stage_start": "2021-12-08"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUxQAI",
-"tec_name": "Berry Burn Wind Farm",
-"tec_customer": "BERRY BURN WIND FARM LIMITED",
-"tec_site": "Berry Burn GSP",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 67.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -89948,18 +87407,7 @@
 "stage_start": "2020-07-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iZ7QAI",
-"tec_name": "Twentyshilling Wind Farm",
-"tec_customer": "TWENTYSHILLING LIMITED",
-"tec_site": "Glenglass 132/33kV",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 37.8,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -90372,20 +87820,9 @@
 "stage_start": "2026-06-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005j9nQAA",
-"tec_name": "STOR Field 9 BESS",
-"tec_customer": "EKU ENERGY FAUNE PROJECTS (UK) LIMITED",
-"tec_site": "Inverkeithing GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2029-07-30",
-"tec_mw": 49.9,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'STOR Field 9 BESS' (EKU ENERGY FAUNE PROJECTS (UK) LIMITED) is contracted to connect at Inverkeithing GSP from 2029-07-30 (status: Scoping). REPD: planning permission granted 2026-06-05, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8910",
@@ -90807,18 +88244,7 @@
 "stage_start": "2024-04-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000PMekIAG",
-"tec_name": "Lees Hill Renewable Energy Park",
-"tec_customer": "FRED OLSEN RENEWABLES LIMITED",
-"tec_site": "Kelloe Mains 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-04-15",
-"tec_mw": 54.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2024-04-16; Planning Authority: Scottish Government (S36)"
 },
@@ -91408,18 +88834,7 @@
 "stage_start": "2019-09-04"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005in1QAA",
-"tec_name": "Glenshimmeroch Windfarm",
-"tec_customer": "ENERGYFARM UK GLENSHIMMEROCH LLP",
-"tec_site": "SPT Margree collector substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-10-31",
-"tec_mw": 45.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -91478,20 +88893,9 @@
 "stage_start": "2022-07-12"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iysQAA",
-"tec_name": "Hare Craig Wind Farm",
-"tec_customer": "HARE CRAIG WINDFARM LLP",
-"tec_site": "Hare Craig 33kV Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 46.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Hare Craig Wind Farm' (HARE CRAIG WINDFARM LLP) is contracted to connect at Hare Craig 33kV Substation from 2030-10-31 (status: Consents Approved). REPD: planning permission granted 2022-07-12, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7476",
@@ -91548,18 +88952,7 @@
 "stage_start": "2022-01-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUPQAY",
-"tec_name": "Strathrory Wind Farm",
-"tec_customer": "STRATHRORY WIND FARM LLP",
-"tec_site": "Alness GSP",
-"tec_status": "Built",
-"tec_first_connection": null,
-"tec_mw": 36.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -92444,18 +89837,7 @@
 "stage_start": "2025-06-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012kkqAAA",
-"tec_name": "Windburn",
-"tec_customer": "WINDBURN WIND FARM LIMITED",
-"tec_site": "Braco West GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2035-10-31",
-"tec_mw": 75.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "ministerial_decision",
 "blocker_evidence": "REPD Development Status=Application Submitted since 2025-06-05; Planning Authority: Scottish Government (S36)"
 },
@@ -93757,20 +91139,9 @@
 "stage_start": "2022-09-29"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000012jL5AAI",
-"tec_name": "Craigneil Wind Farm",
-"tec_customer": "ESB ASSET DEVELOPMENT UK LIMITED",
-"tec_site": "Fetteresso 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-10-31",
-"tec_mw": 42.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Craigneil Wind Farm' (ESB ASSET DEVELOPMENT UK LIMITED) is contracted to connect at Fetteresso 132/33kV from 2030-10-31 (status: Scoping). REPD: planning permission granted 2022-09-29, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "7471",
@@ -93945,20 +91316,9 @@
 "stage_start": "2021-06-25"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iU0QAI",
-"tec_name": "Thainstone Energy Park",
-"tec_customer": "AGILE ENERGY RECOVERY (INVERURIE) LIMITED",
-"tec_site": "Kintore GSP",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-10-30",
-"tec_mw": 40.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Thainstone Energy Park' (AGILE ENERGY RECOVERY (INVERURIE) LIMITED) is contracted to connect at Kintore GSP from 2029-10-30 (status: Consents Approved). REPD: planning permission granted 2021-06-25, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "8485",
@@ -95077,20 +92437,9 @@
 "stage_start": "2017-05-16"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iwRQAQ",
-"tec_name": "Glenmuckloch Wind Farm",
-"tec_customer": "GLENMUCKLOCH RENEWABLE ENERGY LIMITED",
-"tec_site": "Glenmuckloch 132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2029-05-31",
-"tec_mw": 33.6,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Glenmuckloch Wind Farm' (GLENMUCKLOCH RENEWABLE ENERGY LIMITED) is contracted to connect at Glenmuckloch 132/33kV from 2029-05-31 (status: Consents Approved). REPD: planning permission granted 2017-05-16, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "11652",
@@ -95265,18 +92614,7 @@
 "stage_start": "2024-12-20"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUeQAI",
-"tec_name": "Craig Nab Wind Energy Hub",
-"tec_customer": "Craig Nab Wind Energy Hub Limited",
-"tec_site": "Ladyburn 132kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2031-08-29",
-"tec_mw": 36.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "planning_consent",
 "blocker_evidence": "REPD Development Status=Application Submitted on 2024-12-20; Planning Authority: Dumfries and Galloway"
 },
@@ -96161,18 +93499,7 @@
 "stage_start": "2023-08-11"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iQPQAY",
-"tec_name": "Benthead Solar",
-"tec_customer": "BENTHEAD SOLAR LIMITED",
-"tec_site": "Kilwinning 132/33kV",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2025-04-03",
-"tec_mw": 63.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -98829,20 +96156,9 @@
 "stage_start": "2023-12-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e00000120O1AAI",
-"tec_name": "Meiklelaught Farm BESS",
-"tec_customer": "GPC 1127 Ltd",
-"tec_site": "Saltcoats 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2028-08-21",
-"tec_mw": 30.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Meiklelaught Farm BESS' (GPC 1127 Ltd) is contracted to connect at Saltcoats 132/33kV from 2028-08-21 (status: Scoping). REPD: planning permission granted 2023-12-13, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "14795",
@@ -99076,20 +96392,9 @@
 "stage_start": "2026-02-13"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000POiVIAW",
-"tec_name": "Ditcher Law",
-"tec_customer": "E Power Limited",
-"tec_site": "Dunlaw Extension 132/33kV",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2031-10-31",
-"tec_mw": 53.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Ditcher Law' (E Power Limited) is contracted to connect at Dunlaw Extension 132/33kV from 2031-10-31 (status: Awaiting Consents). REPD: planning permission granted 2026-02-13, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "15013",
@@ -106114,18 +103419,7 @@
 "stage_start": "2019-12-05"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e000001HrDhAAK",
-"tec_name": "Creag Dhubh",
-"tec_customer": "MUIRDEN ENERGY LLP",
-"tec_site": "Clachan 2 132/33kV GSP Substation",
-"tec_status": "Consents Approved",
-"tec_first_connection": "2032-10-31",
-"tec_mw": 27.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "planning_consent",
 "blocker_evidence": "REPD Development Status=Application Submitted on 2019-12-05; Planning Authority: Argyll and Bute"
 },
@@ -108662,20 +105956,9 @@
 "stage_start": "2024-05-02"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l8e0000011zKlAAI",
-"tec_name": "Bankhead 25MW BESS",
-"tec_customer": "GPC 1169 Ltd",
-"tec_site": "Devonside 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2030-04-30",
-"tec_mw": 25.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Bankhead 25MW BESS' (GPC 1169 Ltd) is contracted to connect at Devonside 132/33kV from 2030-04-30 (status: Scoping). REPD: planning permission granted 2024-05-02, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "14541",
@@ -112154,18 +109437,7 @@
 "stage_start": "2023-01-30"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005inUQAQ",
-"tec_name": "Loch Luichart Extension II",
-"tec_customer": "BLUEBELL WIND FARM LIMITED",
-"tec_site": "Loch Luichart Extension II Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2024-10-31",
-"tec_mw": 36.0,
-"confidence": "high",
-"name_set": 97.95918273925781,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -112460,18 +109732,7 @@
 "stage_start": "2022-10-22"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005icfQAA",
-"tec_name": "Kirkby (Tertiary)",
-"tec_customer": "PIVOTED POWER LLP",
-"tec_site": "Kirkby 275/33kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2027-08-30",
-"tec_mw": 57.0,
-"confidence": "medium",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -114665,20 +111926,9 @@
 "stage_start": "2026-07-27"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iRLQAY",
-"tec_name": "Cairnmore Hill Wind Farm",
-"tec_customer": "Cairnmore Hill Energy Limited",
-"tec_site": "Thurso South GSP",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2028-05-31",
-"tec_mw": 36.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Cairnmore Hill Wind Farm' (Cairnmore Hill Energy Limited) is contracted to connect at Thurso South GSP from 2028-05-31 (status: Awaiting Consents). REPD: planning permission granted 2026-07-27, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "10656",
@@ -114912,18 +112162,7 @@
 "stage_start": "2024-10-01"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUaQAI",
-"tec_name": "Kincraig Energy Centre",
-"tec_customer": "KINCRAIG ENERGY CENTRE LIMITED",
-"tec_site": "Dyce 132/33kV GSP",
-"tec_status": "Under Construction/Commissioning",
-"tec_first_connection": "2025-04-30",
-"tec_mw": 20.62,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -115572,20 +112811,9 @@
 "stage_start": "2025-07-07"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000Pa9MIAS",
-"tec_name": "Frome Valley Energy Park",
-"tec_customer": "BIOSOUTH ENERGY LIMITED",
-"tec_site": "Chickerell-Mannington 400kV Substation",
-"tec_status": "Scoping",
-"tec_first_connection": "2039-10-31",
-"tec_mw": 43.2,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": false
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Frome Valley Energy Park' (BIOSOUTH ENERGY LIMITED) is contracted to connect at Chickerell-Mannington 400kV Substation from 2039-10-31 (status: Scoping). REPD: planning permission granted 2025-07-07, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "18327",
@@ -115832,7 +113060,7 @@
 "org_agree": true
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Hesta Head Wind Farm' (HESTA HEAD WIND FARM LIMITED) is contracted to connect at Hesta Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Hesta Head Wind Farm' (HESTA HEAD WIND FARM LIMITED) is contracted to connect at Hesta Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
 },
 {
 "ref": "17395",
@@ -120139,18 +117367,7 @@
 "stage_start": "2025-03-19"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005iUVQAY",
-"tec_name": "Ardoch Farm Battery Storage",
-"tec_customer": "CAPBAL (KILWINNING) LIMITED",
-"tec_site": "Kilwinning 132/33kV",
-"tec_status": "Scoping",
-"tec_first_connection": "2026-04-30",
-"tec_mw": 27.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
@@ -127122,20 +124339,9 @@
 "stage_start": "2016-02-18"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0lJ9000000blamIAA",
-"tec_name": "Shire End Solar Farm",
-"tec_customer": "QAIR SCOTLAND LIMITED",
-"tec_site": "Abernethy 2 GSP",
-"tec_status": "Scoping",
-"tec_first_connection": "2033-10-31",
-"tec_mw": 20.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
-"blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Shire End Solar Farm' (QAIR SCOTLAND LIMITED) is contracted to connect at Abernethy 2 GSP from 2033-10-31 (status: Scoping). REPD: planning permission granted 2016-02-18, awaiting construction."
+"tec_match": null,
+"blocker": "unknown",
+"blocker_evidence": null
 },
 {
 "ref": "5603",
@@ -127797,7 +125003,7 @@
 "org_agree": false
 },
 "blocker": "grid_connection",
-"blocker_evidence": "NESO TEC register (2026-12-17): 'Costa Head Wind Farm' (COSTA HEAD WIND FARM LIMITED) is contracted to connect at Costa Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
+"blocker_evidence": "NESO TEC register (2026-12-29): 'Costa Head Wind Farm' (COSTA HEAD WIND FARM LIMITED) is contracted to connect at Costa Head 132/33kV Substation from 2028-10-30 (status: Consents Approved). REPD: planning permission granted 2019-04-18, awaiting construction."
 },
 {
 "ref": "12861",
@@ -142204,18 +139410,7 @@
 "stage_start": "2025-07-17"
 }
 ],
-"tec_match": {
-"tec_project_id": "a0l4L0000005indQAA",
-"tec_name": "Enoch Hill 2 Wind Farm",
-"tec_customer": "RWE Renewables UK Onshore Wind Limited",
-"tec_site": "Enoch Hill 2 Wind Farm 33kV Substation",
-"tec_status": "Awaiting Consents",
-"tec_first_connection": "2027-04-30",
-"tec_mw": 10.0,
-"confidence": "high",
-"name_set": 100.0,
-"org_agree": true
-},
+"tec_match": null,
 "blocker": "unknown",
 "blocker_evidence": null
 },
